@@ -1,0 +1,22 @@
+{
+  "tickMm": 500,
+  "majorTicks": 2,
+  "storeyMm": 3000,
+  "outerMm": 300,
+  "partitionMm": 100,
+  "slabMm": 250,
+  "doorWidthTicks": 2,
+  "doorHeightMm": 2100,
+  "garageWidthTicks": 6,
+  "garageHeightMm": 2500,
+  "bodyWidthMm": 480,
+  "bodyHeightMm": 1780,
+  "eyeMm": 1650,
+  "stepMm": 240,
+  "maxFoundationMm": 3000,
+  "embedMm": 120,
+  "cantileverTicks": 2,
+  "maxRoofSpanTicks": 28,
+  "maxLevel": 6,
+  "limitTicks": 160
+}

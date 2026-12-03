@@ -1,0 +1,4 @@
+Mesa Intel(R) Graphics (RPL-P)
+4.6 (Compatibility Profile) Mesa 25.3.6
+1280 x 720
+24 warmup, 100 measured frames per camera; glFinish per frame, VSync and frame limit disabled.

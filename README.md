@@ -41,6 +41,8 @@ python3 tools/assets/pipeline.py prepare --blender /путь/к/blender
 
 Building Kit Lab показывает три эталонных дома и полный модульный набор в отдельном режиме. [Команды, галерея и кадры](BUILDING_KIT.md)
 
+Для технического редактора строительства запусти `./gradlew :lwjgl3:runBuildingCore`. [Команды, контрольные дома и замеры](BUILDING_SYSTEM.md).
+
 ## Контрольные кадры
 
 ```bash

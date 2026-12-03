@@ -101,3 +101,8 @@ captureTask('runBuildingArt', 'Review the three Building Kit art presets.',
     ['--scene=building-art', '--quality=high'])
 captureTask('captureBuildingArt', 'Capture matched architectural presets, interiors and opening details.',
     ['--scene=building-art', '--quality=high', '--size=1440x810', '--capture=game/captures/building-art'])
+
+captureTask('runBuildingCore', 'Open the interactive construction prototype.',
+    ['--scene=building-core'])
+captureTask('captureBuildingCore', 'Verify and profile the five construction prototypes and interactive operations.',
+    ['--scene=building-core', '--capture=game/captures/building-core'])

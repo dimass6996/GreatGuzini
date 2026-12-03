@@ -4,6 +4,7 @@ import com.badlogic.gdx.ApplicationListener;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Application;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration;
 import village.building.BuildingKitLab;
+import village.building.core.BuildingCoreLab;
 import village.gallery.AssetGallery;
 import village.nature.NaturePrototype;
 import village.nature.NatureQuality;
@@ -96,15 +97,17 @@ public final class DesktopLauncher {
         NatureQuality quality = NatureQuality.load(qualityName);
         ApplicationListener testScene = switch (scene) {
             case "gallery" -> new AssetGallery(models, captures, category, detailCaptures);
+            case "building-core" -> new BuildingCoreLab(captures, view);
             case "building" -> new BuildingKitLab(models, captures, view);
             case "building-art" -> new BuildingKitLab(models, captures, view, true);
             case "nature" -> new NaturePrototype(models, captures, view, quality);
             case "region" -> new RegionReview(models, captures, view, quality, regionTours, forestStudy, cliffPreset,
                 cliffBaseline, cliffDebug, geologyReview, geologyBaseline, geologyDebug, terrainReview, bareTerrain, artMode);
-            default -> throw new IllegalArgumentException("Expected --scene=gallery, nature, region, building or building-art");
+            default -> throw new IllegalArgumentException("Expected --scene=gallery, nature, region, building, building-art or building-core");
         };
         Lwjgl3ApplicationConfiguration config = new Lwjgl3ApplicationConfiguration();
-        config.setTitle(scene.startsWith("building") ? "VILLAGE | Building Kit Lab" : "VILLAGE");
+        config.setTitle(scene.equals("building-core") ? "VILLAGE | Building Core Lab"
+            : scene.startsWith("building") ? "VILLAGE | Building Kit Lab" : "VILLAGE");
         if (scene.equals("region")) {
             config.setOpenGLEmulation(Lwjgl3ApplicationConfiguration.GLEmulation.GL30, 3, 2);
         }
