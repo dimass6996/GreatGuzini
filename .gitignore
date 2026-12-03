@@ -1,0 +1,10 @@
+.gradle/
+**/build/
+.idea/
+*.iml
+**/__pycache__/
+/Legacy/
+/game/References/
+/game/asset Library/
+/game/assets/processed/
+/game/assets/unpacked/

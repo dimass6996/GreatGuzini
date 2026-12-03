@@ -1,0 +1,40 @@
+{
+  "seed": 5284703,
+  "summitRadius": 0.17,
+  "ridgeContrast": 0.22,
+  "lowlandRelief": 1.65,
+  "uplandRelief": 8.5,
+  "ridgeDetail": 4.0,
+  "heightChangeLimit": 24,
+  "structureFade": 34,
+  "roadFade": 27,
+  "erosionDepth": 3.8,
+  "ravines": [
+    {"name":"Northwest cirque","width":55,"depth":13,"path":[[270,69],[288,141],[319,208],[340,258],[338,315],[365,359]]},
+    {"name":"Conifer Ridge hollow","width":53,"depth":12,"path":[[1006,229],[941,292],[927,352],[902,406],[932,474]]},
+    {"name":"North Ridge eastern gully","width":48,"depth":16,"path":[[1552,68],[1527,125],[1545,183],[1592,234],[1630,282]]},
+    {"name":"High Plateau shoulder","width":42,"depth":11,"path":[[1291,407],[1250,440],[1202,494],[1209,551],[1235,582]]},
+    {"name":"Western Boulders ravine","width":47,"depth":8,"path":[[143,1597],[174,1547],[213,1500],[259,1454],[306,1441]]},
+    {"name":"Southwest spur hollow","width":56,"depth":17,"path":[[269,2453],[329,2417],[380,2378],[393,2322],[420,2286]]},
+    {"name":"Panorama inner saddle","width":42,"depth":9,"path":[[1838,2404],[1866,2359],[1883,2315],[1915,2261],[1947,2254]]},
+    {"name":"South Ridge cirque","width":63,"depth":17,"path":[[2460,2610],[2410,2571],[2392,2521],[2363,2464],[2333,2407]]},
+    {"name":"Eastern escarpment","width":39,"depth":9,"path":[[2829,1142],[2809,1092],[2799,1047],[2759,1005],[2724,973]]}
+  ],
+  "rivers": {
+    "west-river": {"depth":4.3,"bankWidth":25,"roughness":0.55,"sand":0.62,"canyon":false},
+    "east-canyon": {"depth":3.6,"bankWidth":18,"roughness":0.86,"sand":0.23,"canyon":true},
+    "ridge-creek": {"depth":2.5,"bankWidth":17,"roughness":0.73,"sand":0.41,"canyon":false}
+  },
+  "views": [
+    {"id":"terrain-river-valley","eye":"fly","position":[1900,2567.5,690],"target":[1432.5,1132.5,93]},
+    {"id":"terrain-north-ridge","eye":"fly","position":[1402.1,388.9,194.5],"target":[1411.9,219.5,174.5]},
+    {"id":"terrain-plateau","eye":"fly","position":[1430,751.4,113.4],"target":[1456.5,604.7,93.4]},
+    {"id":"terrain-silver-cascade","eye":"fly","position":[686,739,66],"target":[621,608,94]},
+    {"id":"terrain-stone-canyon","eye":"fly","position":[2463,688,125],"target":[2474,560,141]},
+    {"id":"terrain-river-terrace","eye":"fly","position":[815.4,1400.9,53.1],"target":[688.2,1419.7,33.1]},
+    {"id":"terrain-southwestern-ravine","eye":"fly","position":[439,2242,142],"target":[329,2417,139]},
+    {"id":"terrain-rock-and-meadow","eye":"eye","position":[1483,1057,0],"target":[1511,1000,81]},
+    {"id":"terrain-river-bank","eye":"eye","position":[870,1317,0],"target":[883,1401,26]},
+    {"id":"terrain-map","eye":"map","position":[1460,1360,1300],"target":[1460,1360,0]}
+  ]
+}

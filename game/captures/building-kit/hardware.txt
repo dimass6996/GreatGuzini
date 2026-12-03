@@ -1,0 +1,5 @@
+Mesa Intel(R) Graphics (RPL-P)
+4.6 (Compatibility Profile) Mesa 25.3.6
+1280 × 720
+VSync and FPS limit disabled, 38 warmup, 84 measured frames per camera.
+Shadow buffer budget estimate 33554432 bytes; cached between edits.

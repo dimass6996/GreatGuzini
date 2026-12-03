@@ -1,0 +1,101 @@
+{
+  "granite-wall": {
+    "incline": 0.12,
+    "step": 2.7,
+    "shelves": [
+      {"height": 9, "width": 4.2, "epsilon": 1.1, "tilt": -0.003},
+      {"height": 20, "width": 5.2, "epsilon": 1.3, "tilt": 0.004}
+    ],
+    "noise": {"large": 4.4, "largePeriod": 42, "fine": 0.22, "finePeriod": 15},
+    "stone": {"type": "granite", "face": "89939a", "seam": "5e727c", "sun": "b9c5c6", "turf": "819d63", "fracturePeriod": 18},
+    "modules": ["cliff-corner", "cliff-fracture", "cliff-corner"],
+    "moduleOverlap": 0.21,
+    "scree": {"model": "river-boulder", "chance": 0.38, "decay": 4.5, "attempts": 370},
+    "style": {"terraceContinuity": 0.31, "terraceVariation": 0.66, "rockScale": 1.58, "fractureDensity": 0.72,
+      "edgeBevel": 0.95, "geologicalTilt": -2, "vegetationCoverage": 0.21, "terrainBlending": 0.4}
+  },
+  "natural-terrace": {
+    "incline": 0.17,
+    "step": 2.65,
+    "shelves": [
+      {"height": 5.6, "width": 4.6, "epsilon": 0.95, "tilt": -0.005},
+      {"height": 12.5, "width": 6.7, "epsilon": 1.13, "tilt": 0.008},
+      {"height": 20, "width": 7.3, "epsilon": 1.23, "tilt": -0.010}
+    ],
+    "noise": {"large": 5.6, "largePeriod": 47, "fine": 0.31, "finePeriod": 15},
+    "stone": {"type": "weathered-sandstone", "face": "929589", "seam": "646f65", "sun": "b7b6a0", "turf": "819d63", "fracturePeriod": 20},
+    "modules": ["cliff-corner", "cliff-ledge", "cliff-module-bench", "cliff-fracture"],
+    "moduleOverlap": 0.19,
+    "style": {"terraceContinuity": 0.64, "terraceVariation": 0.83, "rockScale": 1.41, "fractureDensity": 0.48,
+      "edgeBevel": 1.55, "geologicalTilt": 2.4, "vegetationCoverage": 0.93, "terrainBlending": 0.68}
+  },
+  "rocky-hill": {
+    "knots": [[2552, 886, 43, 49], [2535, 915, 42, 55], [2518, 943, 39, 62], [2500, 971, 37, 64],
+      [2491, 1002, 35, 58], [2484, 1031, 34, 50], [2478, 1062, 33, 44], [2474, 1087, 33, 39]],
+    "incline": 0.94,
+    "step": 3.2,
+    "shelves": [
+      {"height": 4.2, "width": 4.8, "epsilon": 2.1, "tilt": 0},
+      {"height": 10.1, "width": 4.9, "epsilon": 3.2, "tilt": 0}
+    ],
+    "noise": {"large": 1.55, "largePeriod": 46, "fine": 0.08, "finePeriod": 17},
+    "stone": {"type": "weathered-granite", "face": "929787", "seam": "75796f", "sun": "bbb5a2", "turf": "829d61", "fracturePeriod": 24},
+    "plateauDepth": 22,
+    "modules": ["cliff-module-bench"],
+    "moduleOverlap": 0.02,
+    "scree": {"model": "river-boulder", "chance": 0.35, "decay": 5.2, "attempts": 350},
+    "style": {"terraceContinuity": 0.42, "terraceVariation": 0.42, "rockScale": 1.63, "fractureDensity": 0.23,
+      "edgeBevel": 4.8, "geologicalTilt": 0.5, "vegetationCoverage": 1.0, "terrainBlending": 1.0}
+  },
+  "narrow-gorge": {
+    "knots": [[2541, 887, 44, 67], [2523, 915, 42, 84], [2507, 943, 39, 88], [2489, 971, 37, 81],
+      [2480, 1002, 35, 76], [2474, 1031, 34, 67], [2468, 1062, 33, 61], [2464, 1087, 33, 56]],
+    "incline": 0.15,
+    "step": 2.35,
+    "shelves": [
+      {"height": 8, "width": 6, "epsilon": 1.1, "tilt": 0.007},
+      {"height": 18, "width": 4.8, "epsilon": 1.65, "tilt": -0.01}
+    ],
+    "noise": {"large": 3.1, "largePeriod": 41, "fine": 0.22, "finePeriod": 13},
+    "stone": {"type": "fissured-gneiss", "face": "818f94", "seam": "53686f", "sun": "a9b5b5", "turf": "819963", "fracturePeriod": 16},
+    "modules": ["cliff-fracture", "cliff-corner"],
+    "moduleOverlap": 0.22,
+    "scree": {"model": "river-boulder", "chance": 0.36, "decay": 3.3, "attempts": 350},
+    "style": {"terraceContinuity": 0.45, "terraceVariation": 0.78, "rockScale": 1.36, "fractureDensity": 0.88,
+      "edgeBevel": 0.68, "geologicalTilt": -3.4, "vegetationCoverage": 0.35, "terrainBlending": 0.41}
+  },
+  "rocky-riverbank": {
+    "knots": [[2539, 886, 43, 50], [2523, 915, 42, 55], [2506, 943, 39, 53], [2488, 971, 37, 49],
+      [2479, 1002, 35, 45], [2472, 1031, 34, 46], [2466, 1062, 33, 43], [2462, 1087, 33, 39]],
+    "incline": 0.28,
+    "step": 2.75,
+    "shelves": [
+      {"height": 2.6, "width": 3.2, "epsilon": 0.75, "tilt": -0.004},
+      {"height": 5.6, "width": 4.4, "epsilon": 0.90, "tilt": 0.012}
+    ],
+    "noise": {"large": 2.85, "largePeriod": 32, "fine": 0.2, "finePeriod": 11},
+    "stone": {"type": "river-limestone", "face": "a3a59b", "seam": "737f76", "sun": "ccc8ad", "turf": "8ba470", "fracturePeriod": 19},
+    "plateauDepth": 21,
+    "modules": ["cliff-module-bench", "cliff-ledge", "cliff-module-bench"],
+    "moduleOverlap": 0.15,
+    "scree": {"model": "river-boulder", "chance": 0.87, "decay": 6.8, "attempts": 520},
+    "style": {"terraceContinuity": 0.49, "terraceVariation": 0.66, "rockScale": 0.88, "fractureDensity": 0.34,
+      "edgeBevel": 1.6, "geologicalTilt": 1.1, "vegetationCoverage": 0.65, "terrainBlending": 0.8}
+  },
+  "stepped-quarry": {
+    "incline": 0.095,
+    "step": 2.6,
+    "shelves": [
+      {"height": 5.3, "width": 5.3, "epsilon": 0.68, "tilt": 0},
+      {"height": 10.9, "width": 5.3, "epsilon": 0.68, "tilt": 0},
+      {"height": 16.5, "width": 5.3, "epsilon": 0.68, "tilt": 0},
+      {"height": 22.1, "width": 5.3, "epsilon": 0.68, "tilt": 0}
+    ],
+    "noise": {"large": 0.34, "largePeriod": 60, "fine": 0.1, "finePeriod": 12},
+    "stone": {"type": "quarried-limestone", "face": "a4a39c", "seam": "81847c", "sun": "ccc8b7", "turf": "819963", "fracturePeriod": 25},
+    "modules": [],
+    "scree": {"model": "river-boulder", "chance": 0.12, "decay": 3, "attempts": 240},
+    "style": {"terraceContinuity": 1, "terraceVariation": 0.04, "rockScale": 1.12, "fractureDensity": 0.10,
+      "edgeBevel": 0.26, "geologicalTilt": 0, "vegetationCoverage": 0, "terrainBlending": 0.14}
+  }
+}

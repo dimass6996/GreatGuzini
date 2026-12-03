@@ -1,0 +1,727 @@
+{
+  "bedrock": {"bedAmplitude": 2.1, "outcropAmplitude": 1.65, "bedPeriod": 24, "lateralPeriod": 118, "outcropXPeriod": 43, "outcropZPeriod": 53, "dipX": 0.076, "dipZ": -0.048},
+  "coverage": {
+    "Northwest Massif": ["northwest-massif-1", "northwest-massif-2", "northwest-massif-3", "northwest-massif-4", "northwest-massif-5"],
+    "West Silver Wall": ["silver-granite-wall", "west-silver-wall-1", "west-silver-wall-2", "west-silver-wall-3", "west-silver-wall-4"],
+    "Silver Upper Shelf": ["silver-granite-wall", "silver-upper-shelf-1", "silver-upper-shelf-2"],
+    "Northern Conifer Ridge": ["northern-conifer-ridge-1", "northern-conifer-ridge-2", "northern-conifer-ridge-3", "northern-conifer-ridge-4", "northern-conifer-ridge-5"],
+    "North Mountain Ridge": ["north-mountain-ridge-1", "north-mountain-ridge-2", "north-mountain-ridge-3"],
+    "High Plateau": ["high-plateau-1", "high-plateau-2", "high-plateau-3", "high-plateau-4"],
+    "Ridge Lookout Escarpment": ["ridge-lookout-escarpment-1", "ridge-lookout-escarpment-2", "ridge-lookout-escarpment-3", "ridge-lookout-escarpment-4", "ridge-lookout-escarpment-5"],
+    "Stone Terrace Lower Step": ["r6-natural-shelf", "stone-terrace-lower-step-1", "stone-terrace-lower-step-2", "stone-terrace-lower-step-3"],
+    "Stone Terrace Upper Step": ["r6-natural-shelf", "stone-terrace-upper-step-1", "stone-terrace-upper-step-2", "stone-terrace-upper-step-3"],
+    "Canyon West Wall": ["r10-canyon-rim", "canyon-west-wall-1", "canyon-west-wall-2", "canyon-west-wall-3"],
+    "Canyon East Wall": ["canyon-inner-wall", "canyon-east-wall-1", "canyon-east-wall-2", "canyon-east-wall-3"],
+    "Quarry Headwall": ["b4-quarry-headwall", "quarry-headwall-1"],
+    "Canyon Escarpment": ["r10-canyon-rim", "canyon-escarpment-1", "canyon-escarpment-2", "canyon-escarpment-3"],
+    "R8 Foothills": ["r8-foothills-1", "r8-foothills-2", "r8-foothills-3"],
+    "Giant Boulders Slope": ["giant-boulders-shoulder", "giant-boulders-slope-1", "giant-boulders-slope-2"],
+    "R4 River Terrace": ["r4-river-terrace-1", "r4-river-terrace-2", "r4-river-terrace-3"],
+    "Southwest Mountain Spur": ["southwest-mountain-spur-1", "southwest-mountain-spur-2", "southwest-mountain-spur-3", "southwest-mountain-spur-4", "southwest-mountain-spur-5", "southwest-mountain-spur-6", "southwest-mountain-spur-7"],
+    "Panorama Lower Terrace": ["panorama-lower-terrace-1", "panorama-lower-terrace-2", "panorama-lower-terrace-3", "panorama-lower-terrace-4", "panorama-lower-terrace-5"],
+    "Panorama Upper Terrace": ["panorama-upper-terrace-1", "panorama-upper-terrace-2", "panorama-upper-terrace-3", "panorama-upper-terrace-4", "panorama-upper-terrace-5"],
+    "South Ridge": ["south-ridge-1", "south-ridge-2", "south-ridge-3", "south-ridge-4", "south-ridge-5"],
+    "Southeast Escarpment": ["southeast-escarpment-1", "southeast-escarpment-2", "southeast-escarpment-3", "southeast-escarpment-4", "southeast-escarpment-5"],
+    "East Boundary Ridge": ["east-boundary-ridge-1", "east-boundary-ridge-2", "east-boundary-ridge-3"],
+    "Northwest Shoulder": ["northwest-shoulder-1"],
+    "North Dividing Summit": ["north-dividing-summit-1", "north-dividing-summit-2"],
+    "North Eastern Summit": ["north-eastern-summit-1", "north-eastern-summit-2"],
+    "Canyon Ridge Spur": ["canyon-ridge-spur-1", "canyon-ridge-spur-2", "canyon-ridge-spur-3", "canyon-ridge-spur-4", "canyon-ridge-spur-5"],
+    "South Mountain Shoulder": ["south-mountain-shoulder-1", "south-mountain-shoulder-2", "south-mountain-shoulder-3"],
+    "Canyon Source Shoulder": ["canyon-source-shoulder-1", "canyon-source-shoulder-2"]
+  },
+  "cliffs": [
+    {
+      "id": "northwest-massif-1", "source": "Northwest Massif", "preset": "granite-wall", "seed": 91023, "outside": "right",
+      "knots": [[520.9, 316.7, 151.1, 161.9], [491.5, 314.3, 160.2, 178.5], [462.1, 316.7, 164.0, 184.5], [432.9, 320.6, 164.5, 185.5], [403.6, 324.1, 163.1, 184.7], [374.2, 324.8, 161.4, 183.8], [344.8, 322.7, 160.0, 183.1], [315.6, 318.6, 158.4, 182.4], [286.6, 313.3, 156.4, 178.6], [257.6, 307.8, 153.2, 166.6]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "northwest-massif-2", "source": "Northwest Massif", "preset": "granite-wall", "seed": 91060, "outside": "right",
+      "knots": [[231.3, 305.8, 146.8, 160.4], [199.9, 309.2, 133.8, 157.1], [168.6, 314.2, 119.1, 144.8], [137.1, 315.4, 103.7, 131.8], [105.9, 310.9, 91.6, 122.6], [76.6, 299.8, 86.2, 118.3], [52.7, 279.7, 92.9, 122.1], [43.8, 250.2, 115.0, 135.7], [47.9, 218.9, 138.2, 149.7]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 170},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "northwest-massif-3", "source": "Northwest Massif", "preset": "rocky-hill", "seed": 91097, "outside": "right",
+      "knots": [[50.1, 194.9, 154.9, 165.8], [38.1, 168.6, 165.8, 182.8], [23.7, 143.4, 173.6, 190.9], [19.4, 114.8, 185.7, 201.3], [21.6, 85.8, 197.9, 211.8], [22.5, 56.7, 205.8, 218.5], [36.4, 32.8, 214.2, 226.2], [64.0, 24.7, 224.6, 236.2], [93.0, 22.5, 234.8, 246.2], [122.2, 23.1, 244.7, 256.4], [151.3, 23.9, 254.5, 265.3], [179.0, 17.9, 262.2, 268.9]],
+      "step": 3.85, "plateauDepth": 12, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 190},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "northwest-massif-4", "source": "Northwest Massif", "preset": "granite-wall", "seed": 91134, "outside": "right",
+      "knots": [[447.6, 18.3, 249.2, 258.1], [462.7, 39.6, 250.0, 264.4], [473.7, 64.4, 251.6, 266.9], [486.2, 89.3, 248.2, 263.3], [504.6, 110.9, 238.8, 254.0], [526.9, 129.4, 225.9, 241.9], [550.5, 146.5, 211.6, 228.3], [574.4, 163.3, 195.2, 212.4], [598.3, 180.2, 176.6, 193.4], [622.0, 197.2, 156.6, 167.6]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "northwest-massif-5", "source": "Northwest Massif", "preset": "granite-wall", "seed": 91171, "outside": "right",
+      "knots": [[655.1, 227.3, 126.1, 137.9], [669.9, 250.7, 108.2, 129.3], [671.7, 277.6, 94.5, 121.1], [661.7, 303.3, 88.7, 116.8], [646.3, 326.1, 86.9, 115.2], [621.0, 335.8, 98.6, 120.5], [593.3, 334.9, 116.9, 126.8]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 142},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "west-silver-wall-1", "source": "West Silver Wall", "preset": "granite-wall", "seed": 94389, "outside": "right",
+      "knots": [[18.1, 477.3, 172.2, 178.9], [20.2, 445.8, 141.5, 180.2], [30.8, 416.2, 113.8, 169.8], [50.7, 391.8, 100.8, 156.8], [77.0, 374.4, 99.1, 155.1], [107.6, 366.8, 117.6, 173.6], [139.2, 366.3, 154.9, 181.8], [170.9, 365.7, 177.7, 184.4]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 156},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "west-silver-wall-2", "source": "West Silver Wall", "preset": "granite-wall", "seed": 94426, "outside": "right",
+      "knots": [[334.1, 372.1, 173.8, 180.5], [362.6, 378.1, 144.5, 180.6], [384.1, 396.4, 131.8, 184.5], [392.1, 424.3, 150.9, 184.6], [397.1, 453.1, 155.4, 184.6], [400.9, 482.0, 135.0, 184.6], [401.2, 511.2, 108.6, 164.6], [398.1, 540.3, 95.2, 151.2], [391.6, 568.7, 85.5, 135.9], [380.5, 595.7, 84.3, 114.0]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "west-silver-wall-3", "source": "West Silver Wall", "preset": "granite-wall", "seed": 94463, "outside": "right",
+      "knots": [[373.0, 608.8, 85.6, 115.3], [357.4, 635.1, 86.6, 137.0], [342.5, 661.7, 85.4, 141.4], [326.0, 687.3, 84.9, 140.9], [306.6, 710.9, 85.8, 141.8], [285.7, 733.0, 87.2, 143.2], [262.7, 753.0, 90.4, 146.4], [237.4, 770.1, 95.0, 151.0], [210.4, 784.2, 98.9, 149.3], [181.8, 794.6, 98.7, 128.3]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "west-silver-wall-4", "source": "West Silver Wall", "preset": "granite-wall", "seed": 94500, "outside": "right",
+      "knots": [[167.3, 797.5, 98.2, 127.9], [138.7, 796.4, 99.0, 149.4], [111.8, 786.4, 102.3, 158.3], [87.0, 772.1, 100.1, 156.1], [65.6, 753.0, 99.0, 155.0], [45.8, 732.2, 93.9, 149.9], [28.9, 708.9, 91.1, 147.1], [19.5, 682.0, 101.2, 157.2], [18.4, 653.3, 135.2, 179.6], [19.6, 624.6, 169.1, 177.4]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "silver-upper-shelf-1", "source": "Silver Upper Shelf", "preset": "granite-wall", "seed": 97718, "outside": "right",
+      "knots": [[507.3, 562.2, 104.5, 134.2], [483.9, 566.5, 103.6, 159.6], [463.4, 559.5, 112.6, 168.6], [448.2, 541.5, 145.4, 158.2]],
+      "step": 3.2, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "silver-upper-shelf-2", "source": "Silver Upper Shelf", "preset": "granite-wall", "seed": 97755, "outside": "right",
+      "knots": [[604.0, 384.9, 149.0, 160.0], [615.4, 407.7, 95.8, 146.2], [619.4, 434.0, 93.6, 149.6], [620.7, 462.4, 72.7, 123.1], [624.5, 490.9, 59.5, 89.2]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 114},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "northern-conifer-ridge-1", "source": "Northern Conifer Ridge", "preset": "granite-wall", "seed": 100973, "outside": "right",
+      "knots": [[1158.4, 202.7, 143.1, 156.7], [1179.2, 226.2, 127.7, 152.2], [1194.9, 251.3, 114.6, 142.6], [1198.4, 278.2, 111.3, 138.5], [1188.3, 305.1, 119.3, 144.4], [1172.9, 331.9, 127.3, 150.3], [1159.6, 360.1, 128.3, 149.8], [1152.0, 390.1, 120.9, 139.8], [1149.4, 421.2, 107.3, 118.4]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 170},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "northern-conifer-ridge-2", "source": "Northern Conifer Ridge", "preset": "granite-wall", "seed": 101010, "outside": "right",
+      "knots": [[1150.9, 451.7, 90.9, 101.8], [1146.4, 480.2, 73.0, 94.6], [1128.6, 502.3, 60.3, 88.0], [1102.3, 513.9, 55.9, 84.8], [1073.8, 518.3, 54.9, 84.5], [1044.9, 518.9, 54.5, 85.0], [1016.0, 516.7, 54.5, 85.7], [987.3, 513.2, 54.2, 85.9], [958.7, 509.0, 53.3, 82.1], [930.4, 503.1, 53.3, 70.2]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "northern-conifer-ridge-3", "source": "Northern Conifer Ridge", "preset": "granite-wall", "seed": 101047, "outside": "right",
+      "knots": [[912.5, 498.4, 53.9, 70.6], [884.1, 490.3, 54.9, 82.4], [855.8, 481.9, 55.9, 85.1], [828.1, 472.2, 57.5, 85.0], [803.3, 459.1, 61.7, 87.3], [786.8, 439.7, 72.5, 94.7], [783.6, 414.9, 88.1, 106.1], [791.5, 388.4, 104.5, 121.1], [805.1, 362.6, 120.2, 135.3], [820.4, 337.4, 135.8, 144.7]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "northern-conifer-ridge-4", "source": "Northern Conifer Ridge", "preset": "granite-wall", "seed": 101084, "outside": "right",
+      "knots": [[826.6, 319.1, 144.4, 153.1], [819.8, 289.5, 148.1, 162.5], [811.2, 260.3, 146.3, 162.7], [805.3, 230.5, 141.0, 158.4], [806.3, 200.1, 134.6, 153.8], [813.6, 170.7, 128.2, 149.4], [830.0, 145.0, 125.5, 148.6], [847.7, 120.3, 121.8, 146.6], [865.2, 95.3, 115.8, 139.2], [879.5, 68.4, 105.1, 119.3]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "northern-conifer-ridge-5", "source": "Northern Conifer Ridge", "preset": "granite-wall", "seed": 101121, "outside": "right",
+      "knots": [[887.5, 56.0, 100.3, 114.6], [913.8, 44.3, 104.5, 128.2], [943.1, 49.1, 120.2, 145.2], [971.6, 57.2, 135.3, 158.5], [998.8, 69.2, 149.2, 170.5], [1024.7, 83.6, 160.2, 179.9], [1049.2, 100.4, 167.8, 186.4], [1072.8, 118.5, 170.9, 189.7], [1092.7, 140.4, 172.1, 189.7], [1114.4, 160.5, 166.7, 177.9]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "north-mountain-ridge-1", "source": "North Mountain Ridge", "preset": "granite-wall", "seed": 104339, "outside": "right",
+      "knots": [[1642.2, 16.5, 294.9, 303.7], [1662.7, 27.9, 290.0, 304.5], [1671.9, 47.9, 290.3, 306.0], [1671.1, 74.2, 289.8, 305.5], [1666.2, 102.0, 282.9, 299.6], [1657.2, 128.7, 270.2, 290.4], [1642.4, 152.6, 253.9, 280.6], [1622.5, 172.9, 236.4, 269.9], [1599.1, 189.6, 218.6, 254.5], [1574.0, 203.9, 200.8, 224.8]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "north-mountain-ridge-2", "source": "North Mountain Ridge", "preset": "granite-wall", "seed": 104376, "outside": "right",
+      "knots": [[1554.5, 211.3, 190.2, 215.8], [1526.4, 219.9, 175.8, 221.8], [1497.8, 226.7, 162.4, 214.8], [1468.7, 230.8, 152.3, 204.1], [1439.3, 231.1, 147.6, 197.7], [1410.3, 226.3, 150.5, 197.5], [1382.3, 217.4, 159.9, 203.1], [1357.5, 201.9, 179.6, 217.5], [1335.0, 182.9, 203.1, 231.6], [1311.9, 164.8, 220.8, 234.5]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "north-mountain-ridge-3", "source": "North Mountain Ridge", "preset": "granite-wall", "seed": 104413, "outside": "right",
+      "knots": [[1303.4, 157.2, 227.1, 239.7], [1291.6, 133.0, 246.0, 263.1], [1289.9, 107.1, 261.6, 276.5], [1297.2, 80.4, 270.9, 283.8], [1307.7, 54.4, 270.7, 284.9], [1323.2, 33.6, 266.0, 284.4], [1346.5, 22.1, 268.8, 287.4], [1374.5, 18.0, 277.8, 295.5], [1403.5, 17.2, 287.5, 304.2], [1432.7, 17.0, 297.0, 307.8]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "high-plateau-1", "source": "High Plateau", "preset": "granite-wall", "seed": 107631, "outside": "right",
+      "knots": [[1586.5, 555.2, 102.7, 119.2], [1569.3, 576.9, 54.1, 104.5], [1542.1, 588.9, 57.2, 113.2], [1514.7, 600.6, 62.7, 118.7], [1486.2, 609.0, 66.2, 122.2], [1456.7, 611.7, 64.8, 120.8], [1427.0, 610.4, 62.2, 118.2], [1397.5, 606.4, 61.1, 117.1], [1368.4, 600.5, 59.9, 110.3], [1340.0, 591.4, 59.2, 88.9]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "high-plateau-2", "source": "High Plateau", "preset": "granite-wall", "seed": 107668, "outside": "right",
+      "knots": [[1326.3, 586.1, 59.5, 89.1], [1300.8, 575.5, 60.4, 110.8], [1275.8, 563.8, 64.1, 120.1], [1252.2, 549.7, 69.5, 125.5], [1231.4, 532.5, 71.3, 127.3], [1216.1, 511.6, 82.3, 132.7], [1207.2, 487.7, 114.2, 133.2]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 142},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "high-plateau-3", "source": "High Plateau", "preset": "rocky-hill", "seed": 107705, "outside": "right",
+      "knots": [[1248.2, 404.8, 152.1, 158.8], [1261.9, 381.0, 147.3, 159.1], [1283.5, 363.2, 145.0, 157.1], [1298.2, 341.7, 146.0, 152.7]],
+      "step": 3.2, "plateauDepth": 12, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "high-plateau-4", "source": "High Plateau", "preset": "granite-wall", "seed": 107742, "outside": "right",
+      "knots": [[1497.6, 296.6, 121.1, 143.0], [1524.8, 309.5, 112.4, 157.5], [1549.4, 326.8, 84.1, 140.1], [1559.1, 353.8, 91.0, 129.8], [1550.9, 382.8, 102.7, 154.8], [1553.9, 412.6, 102.9, 158.8], [1556.5, 442.6, 102.2, 158.2], [1549.2, 471.4, 109.3, 154.0], [1545.2, 498.4, 132.4, 146.1]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 170},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "ridge-lookout-escarpment-1", "source": "Ridge Lookout Escarpment", "preset": "natural-terrace", "seed": 110960, "outside": "right",
+      "knots": [[2012.4, 488.6, 130.0, 140.4], [2003.0, 507.4, 119.8, 138.4], [2004.2, 531.2, 115.7, 134.4], [1997.3, 553.2, 129.6, 136.9]],
+      "step": 3.2, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "ridge-lookout-escarpment-2", "source": "Ridge Lookout Escarpment", "preset": "granite-wall", "seed": 110997, "outside": "right",
+      "knots": [[1933.1, 527.8, 132.6, 139.5], [1905.5, 527.8, 108.2, 149.3], [1877.4, 517.5, 100.5, 156.5], [1847.9, 511.2, 101.5, 157.5], [1818.8, 503.3, 102.7, 158.7], [1791.1, 491.5, 105.5, 161.5], [1766.1, 474.7, 109.4, 165.4], [1744.5, 453.7, 109.5, 165.5], [1728.3, 428.5, 105.3, 161.3], [1720.9, 399.5, 108.8, 159.2], [1729.0, 370.8, 142.8, 149.5]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 190},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "ridge-lookout-escarpment-3", "source": "Ridge Lookout Escarpment", "preset": "granite-wall", "seed": 111034, "outside": "right",
+      "knots": [[1685.0, 318.1, 138.4, 145.1], [1714.1, 311.3, 126.4, 138.8], [1743.1, 304.4, 117.5, 160.1], [1767.1, 287.1, 103.2, 159.2], [1790.2, 268.1, 121.0, 177.0], [1815.6, 252.3, 141.3, 187.6], [1841.1, 236.6, 152.9, 187.6], [1868.7, 225.5, 153.5, 187.5], [1898.0, 219.8, 144.4, 183.1], [1926.3, 227.3, 157.5, 173.4]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "ridge-lookout-escarpment-4", "source": "Ridge Lookout Escarpment", "preset": "rocky-hill", "seed": 111071, "outside": "right",
+      "knots": [[1933.9, 233.2, 164.8, 176.9], [1944.9, 243.3, 172.5, 187.7], [1955.0, 254.2, 178.2, 187.8], [1964.4, 265.8, 180.6, 187.3]],
+      "step": 3.2, "plateauDepth": 12, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "ridge-lookout-escarpment-5", "source": "Ridge Lookout Escarpment", "preset": "granite-wall", "seed": 111108, "outside": "right",
+      "knots": [[1974.9, 278.0, 179.5, 186.2], [1994.2, 302.9, 171.0, 186.2], [2011.8, 329.0, 151.4, 187.6], [2027.2, 356.5, 124.0, 180.0], [2041.9, 384.3, 104.2, 160.2], [2061.7, 408.8, 90.4, 126.0], [2078.2, 435.5, 72.6, 121.8], [2087.3, 465.5, 81.5, 118.6], [2081.8, 495.4, 112.7, 127.1]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 170},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "stone-terrace-lower-step-1", "source": "Stone Terrace Lower Step", "preset": "natural-terrace", "seed": 114326, "outside": "right",
+      "knots": [[1650.9, 1059.9, 33.9, 40.6], [1622.8, 1068.4, 39.1, 59.2], [1597.6, 1083.4, 39.7, 65.7], [1571.6, 1097.4, 40.0, 65.7], [1543.3, 1105.3, 39.7, 66.0], [1513.9, 1107.6, 39.9, 66.0], [1484.5, 1106.1, 39.5, 66.0], [1455.4, 1101.4, 39.3, 66.0], [1426.9, 1093.5, 39.1, 63.4], [1399.1, 1083.6, 38.9, 53.1]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "stone-terrace-lower-step-2", "source": "Stone Terrace Lower Step", "preset": "natural-terrace", "seed": 114363, "outside": "right",
+      "knots": [[1385.0, 1077.2, 38.9, 53.1], [1359.7, 1062.4, 39.0, 63.2], [1335.5, 1045.7, 39.3, 66.0], [1312.6, 1027.4, 39.6, 65.9], [1289.6, 1009.0, 40.1, 65.9], [1269.9, 987.5, 44.7, 64.0], [1256.5, 961.5, 57.7, 64.4]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 142},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "stone-terrace-lower-step-3", "source": "Stone Terrace Lower Step", "preset": "rocky-hill", "seed": 114400, "outside": "right",
+      "knots": [[1321.4, 934.8, 66.7, 73.4], [1321.7, 916.7, 71.5, 85.4], [1308.2, 899.5, 71.0, 83.6], [1294.3, 882.6, 67.5, 75.1]],
+      "step": 3.2, "plateauDepth": 12, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "stone-terrace-upper-step-1", "source": "Stone Terrace Upper Step", "preset": "natural-terrace", "seed": 117618, "outside": "right",
+      "knots": [[1401.1, 887.9, 72.7, 87.4], [1391.1, 874.2, 72.6, 102.9], [1385.9, 859.3, 76.8, 105.4], [1386.6, 843.4, 85.5, 93.7]],
+      "step": 3.2, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "stone-terrace-upper-step-2", "source": "Stone Terrace Upper Step", "preset": "granite-wall", "seed": 117655, "outside": "right",
+      "knots": [[1342.7, 796.8, 68.1, 76.1], [1358.3, 775.2, 52.8, 73.2], [1381.9, 760.2, 41.9, 70.7], [1411.4, 751.0, 37.2, 72.4], [1442.2, 743.9, 33.2, 77.1], [1473.1, 737.1, 31.1, 84.8], [1504.1, 730.7, 33.6, 84.0], [1535.2, 725.1, 42.1, 70.7]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 156},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "stone-terrace-upper-step-3", "source": "Stone Terrace Upper Step", "preset": "granite-wall", "seed": 117692, "outside": "right",
+      "knots": [[1582.8, 786.0, 93.8, 100.5], [1610.6, 787.1, 76.0, 97.8], [1636.1, 795.7, 66.0, 101.0], [1657.1, 813.1, 66.5, 101.1], [1672.6, 836.4, 66.8, 101.1], [1681.6, 862.8, 66.5, 101.1], [1683.3, 890.7, 65.8, 100.7], [1677.6, 917.8, 65.4, 100.3], [1664.0, 940.4, 66.3, 100.8], [1642.2, 954.7, 72.0, 101.3], [1615.6, 962.3, 91.8, 98.5]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 190},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "canyon-west-wall-1", "source": "Canyon West Wall", "preset": "narrow-gorge", "seed": 120910, "outside": "right",
+      "knots": [[2362.7, 460.9, 182.9, 191.6], [2352.5, 488.5, 172.4, 196.9], [2343.2, 516.6, 160.2, 199.4], [2332.1, 544.2, 146.7, 199.4], [2317.4, 570.0, 135.9, 191.9], [2298.2, 591.3, 134.8, 190.8], [2273.8, 603.6, 146.3, 202.3], [2246.1, 604.6, 151.1, 203.7], [2219.3, 596.1, 139.7, 190.1], [2195.9, 580.2, 127.3, 157.0]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "canyon-west-wall-2", "source": "Canyon West Wall", "preset": "narrow-gorge", "seed": 120947, "outside": "right",
+      "knots": [[2192.1, 573.9, 113.3, 143.0], [2175.8, 548.8, 100.4, 150.8], [2166.9, 520.3, 100.2, 156.2], [2163.0, 490.6, 100.3, 156.3], [2163.4, 460.7, 100.2, 156.2], [2167.2, 431.0, 98.4, 154.4], [2176.5, 402.5, 98.8, 154.8], [2188.9, 375.3, 97.7, 153.7], [2207.1, 351.6, 99.2, 149.6], [2229.4, 331.7, 109.5, 139.2]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "canyon-west-wall-3", "source": "Canyon West Wall", "preset": "narrow-gorge", "seed": 120984, "outside": "right",
+      "knots": [[2235.9, 326.3, 111.8, 141.5], [2259.7, 311.3, 117.3, 167.7], [2284.4, 298.9, 117.3, 173.3], [2310.1, 293.7, 120.0, 176.0], [2334.1, 300.2, 134.8, 190.8], [2352.1, 317.6, 153.2, 200.4], [2362.2, 342.2, 171.5, 196.8], [2367.8, 369.5, 182.0, 191.0]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 156},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "canyon-east-wall-1", "source": "Canyon East Wall", "preset": "granite-wall", "seed": 124202, "outside": "right",
+      "knots": [[2508.8, 217.8, 204.4, 211.1], [2493.9, 192.1, 159.5, 208.4], [2492.7, 162.5, 121.3, 177.3], [2501.6, 134.1, 105.8, 161.8], [2516.9, 108.4, 107.9, 158.3], [2532.0, 82.7, 108.5, 138.2]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 128},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "canyon-east-wall-2", "source": "Canyon East Wall", "preset": "granite-wall", "seed": 124239, "outside": "right",
+      "knots": [[2683.0, 174.9, 206.4, 222.5], [2692.2, 161.1, 210.5, 241.9], [2700.8, 147.0, 215.3, 247.1], [2711.1, 134.0, 235.9, 244.4]],
+      "step": 3.2, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "canyon-east-wall-3", "source": "Canyon East Wall", "preset": "granite-wall", "seed": 124276, "outside": "right",
+      "knots": [[2794.7, 140.6, 229.7, 236.4], [2809.3, 165.7, 162.2, 205.7], [2819.5, 192.3, 106.2, 162.2], [2822.7, 220.5, 83.0, 139.0], [2819.0, 248.9, 94.1, 150.1], [2809.4, 275.6, 120.5, 176.5], [2793.5, 296.7, 153.0, 193.6], [2771.1, 310.2, 187.2, 201.5]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 156},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "quarry-headwall-1", "source": "Quarry Headwall", "preset": "granite-wall", "seed": 127494, "outside": "right",
+      "knots": [[2849.5, 318.3, 161.6, 174.9], [2872.3, 312.3, 138.1, 194.1], [2890.9, 320.5, 145.6, 201.6], [2902.0, 341.7, 175.8, 182.5]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "canyon-escarpment-1", "source": "Canyon Escarpment", "preset": "narrow-gorge", "seed": 130712, "outside": "right",
+      "knots": [[2344.0, 629.3, 128.7, 135.4], [2346.4, 659.2, 127.0, 136.4], [2347.8, 689.2, 124.1, 137.8], [2346.3, 719.1, 116.4, 138.0], [2340.8, 748.6, 100.0, 137.2], [2328.7, 775.9, 81.8, 135.4], [2308.6, 798.0, 76.3, 132.3], [2283.2, 813.9, 76.6, 132.6], [2254.7, 823.1, 76.9, 127.3], [2224.9, 825.1, 76.2, 105.9]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "canyon-escarpment-2", "source": "Canyon Escarpment", "preset": "narrow-gorge", "seed": 130749, "outside": "right",
+      "knots": [[2213.3, 823.5, 77.1, 106.8], [2184.2, 817.6, 76.5, 126.9], [2156.0, 808.4, 76.3, 132.3], [2129.1, 795.6, 76.2, 132.2], [2103.7, 780.3, 76.3, 132.3], [2080.7, 761.6, 76.6, 132.6], [2058.9, 741.3, 77.5, 133.5], [2039.8, 718.6, 80.0, 134.7], [2024.3, 693.3, 82.1, 128.2], [2018.1, 664.5, 84.6, 110.2]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "canyon-escarpment-3", "source": "Canyon Escarpment", "preset": "narrow-gorge", "seed": 130786, "outside": "right",
+      "knots": [[2019.3, 654.9, 85.2, 110.8], [2027.6, 633.4, 85.9, 134.1], [2036.2, 612.1, 87.5, 128.2], [2049.4, 594.5, 111.5, 123.4]],
+      "step": 3.2, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "r8-foothills-1", "source": "R8 Foothills", "preset": "natural-terrace", "seed": 134004, "outside": "right",
+      "knots": [[612.4, 1019.1, 53.7, 62.0], [583.1, 1021.4, 46.7, 76.7], [553.6, 1020.6, 47.0, 81.5], [524.1, 1016.2, 47.3, 82.1], [495.3, 1008.3, 47.8, 82.1], [467.4, 997.5, 48.2, 82.5], [441.0, 983.9, 50.2, 83.4], [419.3, 965.6, 54.4, 85.9], [407.4, 941.6, 56.0, 83.8], [405.5, 913.8, 49.4, 66.7]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "r8-foothills-2", "source": "R8 Foothills", "preset": "natural-terrace", "seed": 134041, "outside": "right",
+      "knots": [[408.8, 906.2, 48.8, 66.3], [409.9, 877.6, 46.5, 67.0], [413.6, 849.7, 44.2, 77.0], [425.0, 824.6, 45.4, 79.4], [444.7, 804.3, 44.5, 76.7], [469.3, 789.2, 41.4, 76.4], [496.6, 779.9, 43.4, 78.5], [525.2, 777.7, 43.9, 76.1], [554.1, 781.6, 41.7, 70.3], [582.7, 788.7, 47.0, 63.2]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "r8-foothills-3", "source": "R8 Foothills", "preset": "natural-terrace", "seed": 134078, "outside": "right",
+      "knots": [[593.3, 790.7, 47.8, 65.1], [623.9, 796.8, 47.7, 78.0], [653.0, 808.1, 47.8, 81.6], [677.9, 826.6, 47.7, 81.6], [696.4, 851.6, 47.5, 81.8], [705.0, 881.4, 47.5, 82.1], [708.2, 912.3, 47.5, 81.6], [702.1, 942.9, 47.6, 81.9], [686.4, 969.6, 47.8, 78.9], [659.8, 982.9, 52.6, 66.0]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "giant-boulders-slope-1", "source": "Giant Boulders Slope", "preset": "granite-wall", "seed": 137296, "outside": "right",
+      "knots": [[264.6, 1663.7, 83.1, 89.8], [271.7, 1692.8, 58.2, 87.5], [263.8, 1721.5, 48.0, 90.6], [245.6, 1745.8, 46.5, 90.6], [223.4, 1766.2, 44.2, 90.1], [194.8, 1776.5, 44.4, 89.5], [164.7, 1776.0, 44.8, 89.8], [135.7, 1766.8, 44.5, 89.9], [110.9, 1749.8, 44.0, 85.3], [91.6, 1726.2, 44.9, 69.0]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "giant-boulders-slope-2", "source": "Giant Boulders Slope", "preset": "granite-wall", "seed": 137333, "outside": "right",
+      "knots": [[87.1, 1720.3, 44.7, 68.9], [72.8, 1693.6, 45.4, 85.8], [62.2, 1665.1, 45.4, 89.5], [61.5, 1635.0, 47.9, 89.9], [66.6, 1605.2, 46.3, 87.7], [86.7, 1583.2, 47.6, 89.4], [112.3, 1567.1, 45.2, 89.3], [141.8, 1560.1, 44.1, 89.8], [171.9, 1558.9, 43.6, 85.3], [201.9, 1563.1, 43.6, 68.1]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "r4-river-terrace-1", "source": "R4 River Terrace", "preset": "rocky-hill", "seed": 140551, "outside": "right",
+      "knots": [[697.5, 1501.1, 27.6, 34.3], [677.9, 1515.4, 27.4, 36.7], [658.9, 1530.5, 27.7, 39.2], [637.6, 1541.6, 27.8, 38.6], [613.6, 1541.2, 30.4, 37.1]],
+      "step": 3.85, "plateauDepth": 12, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 114},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "r4-river-terrace-2", "source": "R4 River Terrace", "preset": "rocky-hill", "seed": 140588, "outside": "right",
+      "knots": [[501.2, 1491.4, 31.6, 38.3], [478.8, 1469.4, 31.2, 42.1], [464.4, 1441.0, 31.6, 43.4], [462.2, 1409.9, 29.4, 42.9], [478.7, 1383.0, 29.2, 39.2], [505.9, 1366.5, 29.0, 39.4], [535.5, 1354.7, 28.8, 39.0], [566.6, 1347.6, 28.6, 36.9], [597.9, 1341.4, 28.5, 35.2]],
+      "step": 3.85, "plateauDepth": 12, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 170},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "r4-river-terrace-3", "source": "R4 River Terrace", "preset": "rocky-hill", "seed": 140625, "outside": "right",
+      "knots": [[667.1, 1362.6, 27.9, 34.6], [683.0, 1389.1, 27.6, 36.7], [694.9, 1417.6, 27.7, 38.2], [701.3, 1447.7, 27.3, 36.2], [708.6, 1477.8, 27.4, 34.1]],
+      "step": 3.85, "plateauDepth": 12, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 114},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "southwest-mountain-spur-1", "source": "Southwest Mountain Spur", "preset": "granite-wall", "seed": 147024, "outside": "right",
+      "knots": [[577.4, 2382.2, 59.6, 73.2], [590.4, 2407.9, 55.9, 80.1], [601.6, 2434.5, 52.8, 80.4], [610.9, 2461.8, 50.2, 77.8], [616.7, 2490.1, 49.3, 76.3], [618.4, 2518.8, 49.9, 76.2], [616.7, 2547.6, 51.4, 76.8], [612.6, 2576.2, 52.2, 76.9], [606.3, 2604.3, 52.2, 73.9], [596.3, 2631.4, 52.7, 65.1]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "southwest-mountain-spur-2", "source": "Southwest Mountain Spur", "preset": "granite-wall", "seed": 147061, "outside": "right",
+      "knots": [[584.8, 2651.5, 53.6, 65.9], [564.2, 2673.6, 56.9, 77.0], [537.5, 2687.0, 65.0, 85.2], [507.6, 2690.0, 76.9, 94.2], [477.5, 2686.1, 89.0, 105.2], [448.1, 2678.3, 100.5, 117.0], [418.3, 2671.9, 110.8, 127.6], [388.5, 2676.1, 114.9, 132.0], [360.0, 2686.7, 113.8, 129.7], [331.0, 2695.9, 112.2, 121.7]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "southwest-mountain-spur-3", "source": "Southwest Mountain Spur", "preset": "granite-wall", "seed": 147098, "outside": "right",
+      "knots": [[314.1, 2699.2, 111.7, 121.3], [283.9, 2700.9, 112.5, 128.7], [253.7, 2700.6, 113.6, 131.2], [223.5, 2700.8, 113.5, 130.5], [193.3, 2699.8, 113.4, 129.5], [164.5, 2691.3, 116.5, 131.4], [137.9, 2676.8, 121.5, 135.1], [112.2, 2661.0, 125.2, 137.7], [88.8, 2641.8, 128.4, 138.7], [69.1, 2619.0, 130.4, 137.1]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "southwest-mountain-spur-4", "source": "Southwest Mountain Spur", "preset": "granite-wall", "seed": 147135, "outside": "right",
+      "knots": [[61.9, 2607.9, 130.9, 137.6], [49.6, 2581.6, 130.6, 140.2], [42.2, 2553.6, 128.5, 139.8], [37.9, 2524.8, 124.2, 136.5], [36.0, 2495.9, 117.7, 131.4], [40.7, 2467.2, 111.7, 126.8], [38.5, 2438.7, 100.4, 117.1], [28.4, 2411.5, 84.2, 102.4], [26.5, 2382.9, 65.2, 87.2], [38.0, 2356.6, 54.0, 69.4]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "southwest-mountain-spur-5", "source": "Southwest Mountain Spur", "preset": "granite-wall", "seed": 147172, "outside": "right",
+      "knots": [[51.2, 2340.9, 51.5, 67.4], [74.0, 2319.5, 50.8, 78.3], [98.0, 2299.4, 51.1, 81.9], [122.4, 2279.8, 51.1, 81.8], [147.2, 2260.6, 50.9, 81.1], [172.9, 2242.9, 51.1, 80.5], [199.6, 2226.5, 51.4, 79.8], [227.1, 2211.5, 51.7, 76.2], [255.8, 2199.0, 52.5, 66.4]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 170},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "southwest-mountain-spur-6", "source": "Southwest Mountain Spur", "preset": "granite-wall", "seed": 147209, "outside": "right",
+      "knots": [[279.5, 2191.5, 53.7, 67.0], [307.7, 2186.3, 55.8, 77.3], [336.3, 2185.0, 58.3, 81.1], [364.8, 2187.6, 61.1, 82.8], [392.8, 2193.6, 63.3, 84.1], [420.0, 2202.6, 64.3, 84.8], [445.8, 2215.0, 64.6, 85.1], [470.0, 2230.4, 64.3, 85.4], [491.8, 2248.9, 63.8, 83.4], [510.4, 2270.7, 64.4, 76.2]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "southwest-mountain-spur-7", "source": "Southwest Mountain Spur", "preset": "granite-wall", "seed": 147246, "outside": "right",
+      "knots": [[520.6, 2285.0, 64.9, 76.8], [534.1, 2305.1, 64.7, 85.3], [547.0, 2325.6, 63.8, 87.4], [558.2, 2347.1, 63.4, 85.1], [569.4, 2368.6, 62.0, 75.1]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 114},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "panorama-lower-terrace-1", "source": "Panorama Lower Terrace", "preset": "natural-terrace", "seed": 153645, "outside": "right",
+      "knots": [[1967.7, 2240.4, 75.5, 88.3], [1995.7, 2234.8, 60.3, 95.2], [2023.9, 2240.9, 57.7, 97.6], [2050.9, 2251.3, 57.1, 94.3], [2078.4, 2260.2, 58.5, 81.2], [2105.5, 2270.0, 69.2, 75.9]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 128},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "panorama-lower-terrace-2", "source": "Panorama Lower Terrace", "preset": "granite-wall", "seed": 153682, "outside": "right",
+      "knots": [[2097.5, 2321.4, 77.7, 87.5], [2115.2, 2345.5, 60.5, 95.6], [2128.2, 2372.4, 55.8, 97.8], [2133.9, 2401.9, 55.6, 97.9], [2137.0, 2431.8, 55.4, 97.1], [2134.8, 2461.7, 55.9, 97.7], [2128.3, 2491.1, 57.0, 97.9], [2118.0, 2519.3, 57.2, 97.5], [2102.9, 2545.2, 57.6, 93.5], [2083.5, 2568.1, 58.0, 79.0]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "panorama-lower-terrace-3", "source": "Panorama Lower Terrace", "preset": "granite-wall", "seed": 153719, "outside": "right",
+      "knots": [[2070.3, 2580.2, 57.7, 78.8], [2045.0, 2597.4, 57.9, 94.1], [2017.9, 2611.4, 57.4, 98.3], [1989.5, 2622.5, 56.3, 98.3], [1960.1, 2630.6, 55.4, 98.4], [1930.0, 2635.7, 55.3, 98.6], [1899.6, 2638.8, 54.8, 98.8], [1869.1, 2640.0, 54.2, 98.9], [1838.6, 2639.5, 54.1, 94.1], [1808.2, 2636.3, 55.3, 78.2]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "panorama-lower-terrace-4", "source": "Panorama Lower Terrace", "preset": "granite-wall", "seed": 153756, "outside": "right",
+      "knots": [[1790.6, 2633.5, 56.4, 78.9], [1760.4, 2629.7, 56.9, 94.4], [1730.2, 2625.4, 57.2, 97.3], [1700.5, 2619.2, 58.7, 96.6], [1671.0, 2611.5, 60.8, 96.1], [1641.7, 2603.4, 61.9, 94.5], [1612.8, 2593.8, 62.7, 92.7], [1585.8, 2580.0, 64.9, 92.3], [1561.2, 2562.0, 66.7, 89.4], [1541.8, 2538.8, 66.9, 79.7]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "panorama-lower-terrace-5", "source": "Panorama Lower Terrace", "preset": "natural-terrace", "seed": 153793, "outside": "right",
+      "knots": [[1536.4, 2524.0, 66.7, 79.6], [1536.5, 2500.1, 66.5, 89.3], [1543.2, 2477.0, 66.3, 93.1], [1550.6, 2454.1, 61.2, 87.3], [1551.5, 2430.1, 54.5, 70.6]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 114},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "panorama-upper-terrace-1", "source": "Panorama Upper Terrace", "preset": "natural-terrace", "seed": 157011, "outside": "right",
+      "knots": [[1525.1, 2377.6, 87.1, 96.2], [1532.1, 2347.2, 100.7, 121.9], [1523.8, 2317.3, 99.2, 118.7], [1525.2, 2289.1, 76.4, 95.3]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "panorama-upper-terrace-2", "source": "Panorama Upper Terrace", "preset": "granite-wall", "seed": 157048, "outside": "right",
+      "knots": [[1557.5, 2279.3, 61.6, 91.3], [1584.0, 2272.1, 77.7, 126.0], [1609.8, 2262.7, 79.9, 126.2], [1635.2, 2252.3, 74.0, 101.7]],
+      "step": 3.2, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "panorama-upper-terrace-3", "source": "Panorama Upper Terrace", "preset": "granite-wall", "seed": 157085, "outside": "right",
+      "knots": [[1662.9, 2222.1, 46.3, 76.0], [1690.6, 2212.2, 43.1, 93.0], [1719.9, 2207.2, 38.2, 94.2], [1750.3, 2206.2, 37.5, 93.5], [1780.7, 2208.2, 39.2, 94.2], [1810.2, 2213.8, 43.3, 95.3], [1836.5, 2225.4, 53.6, 95.0], [1858.3, 2243.3, 73.9, 83.2]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 156},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "panorama-upper-terrace-4", "source": "Panorama Upper Terrace", "preset": "natural-terrace", "seed": 157122, "outside": "right",
+      "knots": [[1893.4, 2324.5, 112.3, 119.0], [1905.8, 2347.2, 103.8, 126.0], [1909.6, 2373.5, 102.3, 126.3], [1905.7, 2401.7, 102.9, 126.2], [1897.1, 2429.4, 103.6, 126.1], [1883.8, 2455.0, 103.4, 126.1], [1865.2, 2476.8, 102.7, 126.1], [1842.1, 2493.6, 102.6, 126.5], [1815.6, 2504.6, 102.0, 123.4], [1787.4, 2510.8, 101.2, 114.3]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "panorama-upper-terrace-5", "source": "Panorama Upper Terrace", "preset": "natural-terrace", "seed": 157159, "outside": "right",
+      "knots": [[1774.8, 2510.5, 101.1, 114.3], [1744.5, 2506.5, 100.8, 123.6], [1715.3, 2497.5, 100.5, 126.2], [1687.4, 2485.0, 100.2, 126.2], [1660.7, 2470.3, 99.9, 126.2], [1634.8, 2453.9, 99.3, 126.1], [1611.5, 2434.3, 99.3, 123.3], [1594.4, 2409.0, 108.8, 118.1]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 156},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "south-ridge-1", "source": "South Ridge", "preset": "granite-wall", "seed": 160377, "outside": "right",
+      "knots": [[2366.6, 2702.9, 199.4, 206.1], [2338.7, 2694.3, 191.8, 202.7], [2307.5, 2697.4, 180.5, 192.4], [2276.3, 2700.6, 168.7, 180.8], [2245.0, 2702.6, 155.7, 168.5], [2213.6, 2703.3, 141.9, 155.3], [2182.3, 2702.9, 127.3, 141.2], [2151.1, 2699.9, 111.4, 124.3], [2120.0, 2695.4, 94.8, 102.6]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 170},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "south-ridge-2", "source": "South Ridge", "preset": "granite-wall", "seed": 160414, "outside": "right",
+      "knots": [[2092.1, 2680.9, 71.7, 81.8], [2094.4, 2652.9, 54.9, 76.9], [2111.6, 2629.0, 50.9, 77.6], [2131.7, 2607.3, 50.0, 78.8], [2153.0, 2586.8, 50.2, 80.9], [2174.7, 2566.5, 50.3, 82.9], [2196.4, 2546.5, 50.1, 84.5], [2218.3, 2526.5, 49.5, 85.4], [2240.5, 2506.9, 48.9, 82.3], [2263.6, 2488.4, 49.6, 69.6]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "south-ridge-3", "source": "South Ridge", "preset": "granite-wall", "seed": 160451, "outside": "right",
+      "knots": [[2281.9, 2476.0, 51.6, 71.7], [2308.2, 2461.1, 56.9, 89.7], [2335.2, 2447.7, 63.3, 97.4], [2362.8, 2435.6, 70.1, 101.4], [2391.1, 2425.1, 76.9, 105.2], [2420.6, 2419.4, 86.1, 111.2], [2450.2, 2424.0, 99.3, 122.7], [2478.0, 2435.8, 114.3, 136.3], [2506.9, 2443.7, 124.0, 142.6], [2537.0, 2445.5, 126.3, 136.7]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "south-ridge-4", "source": "South Ridge", "preset": "granite-wall", "seed": 160488, "outside": "right",
+      "knots": [[2553.5, 2446.3, 126.1, 136.3], [2582.8, 2451.4, 125.2, 142.3], [2603.0, 2471.6, 131.9, 150.5], [2604.1, 2501.2, 146.6, 164.4], [2601.3, 2530.8, 160.9, 177.7], [2601.7, 2560.6, 171.7, 187.4], [2602.8, 2590.3, 179.0, 194.2], [2609.3, 2619.3, 179.9, 195.1], [2618.8, 2647.5, 175.3, 189.1], [2627.3, 2676.0, 167.4, 175.9]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "south-ridge-5", "source": "South Ridge", "preset": "granite-wall", "seed": 160525, "outside": "right",
+      "knots": [[2627.9, 2686.1, 165.0, 173.6], [2606.8, 2700.9, 170.8, 186.8], [2579.9, 2703.4, 180.9, 196.9], [2553.0, 2703.8, 190.7, 199.5]],
+      "step": 3.2, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "southeast-escarpment-1", "source": "Southeast Escarpment", "preset": "rocky-hill", "seed": 163743, "outside": "right",
+      "knots": [[2902.1, 2421.6, 129.3, 136.0], [2898.9, 2450.2, 124.5, 133.0], [2889.3, 2472.6, 120.3, 130.1], [2869.0, 2481.7, 120.8, 131.1], [2842.0, 2479.4, 124.7, 135.5], [2813.1, 2474.7, 128.5, 139.7], [2783.5, 2472.3, 129.8, 140.9], [2754.1, 2468.9, 130.2, 139.6], [2725.3, 2461.9, 130.1, 138.5], [2697.2, 2452.2, 129.4, 136.1]],
+      "step": 3.85, "plateauDepth": 8, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "southeast-escarpment-2", "source": "Southeast Escarpment", "preset": "rocky-hill", "seed": 163780, "outside": "right",
+      "knots": [[2687.0, 2451.1, 128.2, 134.9], [2663.2, 2448.4, 125.1, 132.6], [2642.9, 2436.6, 123.1, 130.3], [2624.3, 2421.8, 120.6, 127.3]],
+      "step": 3.2, "plateauDepth": 12, "grove": [], "modules": ["kaykit-rock-outcrop"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 100},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "southeast-escarpment-3", "source": "Southeast Escarpment", "preset": "granite-wall", "seed": 163817, "outside": "right",
+      "knots": [[2387.1, 2376.1, 58.7, 65.4], [2393.5, 2351.3, 51.4, 62.8], [2408.1, 2329.0, 47.7, 61.6], [2428.6, 2309.1, 46.2, 61.2], [2450.7, 2290.2, 45.2, 61.4], [2473.2, 2271.7, 44.2, 61.4], [2496.2, 2253.9, 43.2, 61.5], [2519.9, 2237.0, 42.7, 61.8], [2544.0, 2220.6, 42.4, 60.4], [2568.2, 2204.5, 42.0, 52.9]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "southeast-escarpment-4", "source": "Southeast Escarpment", "preset": "granite-wall", "seed": 163854, "outside": "right",
+      "knots": [[2587.8, 2192.3, 41.9, 53.1], [2615.1, 2176.8, 42.3, 61.6], [2642.8, 2162.0, 42.8, 64.3], [2670.6, 2147.3, 43.0, 64.4], [2698.8, 2133.6, 43.3, 64.3], [2727.8, 2121.6, 44.0, 64.4], [2757.4, 2111.0, 44.9, 64.5], [2787.4, 2101.8, 45.8, 62.7], [2817.9, 2094.1, 46.6, 56.1]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 170},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "southeast-escarpment-5", "source": "Southeast Escarpment", "preset": "rocky-hill", "seed": 163891, "outside": "right",
+      "knots": [[2844.7, 2091.3, 48.5, 57.4], [2871.3, 2100.5, 55.7, 68.6], [2888.5, 2123.1, 67.1, 78.6], [2896.4, 2150.7, 77.0, 88.4], [2900.3, 2179.0, 86.9, 98.1], [2902.5, 2207.5, 96.6, 107.4], [2903.5, 2236.1, 105.8, 116.0], [2903.4, 2264.8, 114.1, 123.6], [2903.9, 2293.4, 121.2, 129.5], [2902.8, 2322.0, 127.2, 133.9]],
+      "step": 3.85, "plateauDepth": 12, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "east-boundary-ridge-1", "source": "East Boundary Ridge", "preset": "granite-wall", "seed": 179833, "outside": "right",
+      "knots": [[2903.3, 1199.6, 88.2, 94.9], [2892.5, 1176.8, 84.0, 123.6], [2883.3, 1152.7, 85.5, 141.5], [2877.7, 1127.5, 93.0, 136.2], [2874.6, 1101.9, 96.8, 123.0]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 114},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "east-boundary-ridge-2", "source": "East Boundary Ridge", "preset": "granite-wall", "seed": 179870, "outside": "right",
+      "knots": [[2866.8, 1090.1, 97.8, 126.5], [2842.8, 1081.4, 102.8, 153.2], [2826.4, 1062.5, 97.1, 153.1], [2817.6, 1035.9, 94.1, 150.1], [2813.3, 1006.9, 93.6, 149.6], [2812.5, 977.4, 93.2, 149.2], [2815.0, 948.1, 91.8, 147.8], [2820.7, 919.2, 91.8, 147.8], [2829.7, 891.2, 91.1, 141.5], [2841.1, 864.0, 90.4, 120.1]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "east-boundary-ridge-3", "source": "East Boundary Ridge", "preset": "granite-wall", "seed": 179907, "outside": "right",
+      "knots": [[2848.2, 851.1, 90.5, 120.1], [2862.1, 829.5, 90.2, 140.6], [2878.0, 809.2, 90.1, 146.1], [2891.0, 787.1, 88.5, 139.8], [2895.5, 761.7, 85.6, 101.2], [2898.6, 736.1, 69.9, 80.3]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 128},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "northwest-shoulder-1", "source": "Northwest Shoulder", "preset": "granite-wall", "seed": 186306, "outside": "right",
+      "knots": [[804.0, 18.2, 152.4, 165.8], [820.5, 33.1, 138.1, 162.5], [822.2, 53.9, 137.7, 164.5], [811.0, 78.3, 145.1, 170.9], [795.8, 103.5, 150.4, 175.5], [780.9, 129.1, 149.5, 174.8], [765.7, 154.1, 143.2, 169.5], [746.8, 174.1, 137.3, 164.9], [722.4, 183.4, 140.6, 169.2], [694.9, 181.1, 154.0, 179.7], [667.2, 172.0, 172.3, 186.9]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 190},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "north-dividing-summit-1", "source": "North Dividing Summit", "preset": "granite-wall", "seed": 189524, "outside": "right",
+      "knots": [[1345.2, 254.7, 125.4, 138.7], [1317.3, 243.8, 132.4, 163.2], [1288.0, 238.6, 137.4, 172.7], [1259.4, 230.5, 141.1, 177.9], [1235.6, 212.6, 154.6, 191.7], [1215.0, 191.0, 171.4, 207.4], [1194.2, 169.5, 184.6, 218.7], [1171.0, 150.6, 190.6, 223.0], [1152.5, 127.2, 201.1, 226.2], [1131.6, 105.9, 205.1, 218.1]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "north-dividing-summit-2", "source": "North Dividing Summit", "preset": "granite-wall", "seed": 189561, "outside": "right",
+      "knots": [[1124.6, 99.0, 205.6, 218.1], [1103.2, 80.4, 203.9, 223.3], [1083.3, 62.5, 200.1, 220.9], [1069.6, 45.9, 197.1, 217.7], [1068.4, 32.6, 200.1, 218.9], [1081.7, 24.6, 211.1, 227.0], [1105.1, 21.2, 223.9, 237.7], [1132.4, 20.0, 235.6, 247.8], [1160.3, 18.8, 246.1, 253.6]],
+      "step": 3.85, "plateauDepth": 6, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 170},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.48999999999999994}
+    },
+    {
+      "id": "north-eastern-summit-1", "source": "North Eastern Summit", "preset": "granite-wall", "seed": 192779, "outside": "right",
+      "knots": [[1974.6, 17.9, 197.5, 214.2], [1994.7, 32.6, 175.0, 206.4], [2002.6, 53.4, 165.9, 200.8], [1996.5, 78.1, 170.3, 203.8], [1982.6, 102.8, 177.0, 209.5], [1965.9, 126.3, 181.0, 213.2], [1946.3, 146.9, 183.4, 216.1], [1922.9, 161.7, 188.6, 221.9], [1895.9, 169.7, 199.2, 228.6], [1867.5, 173.8, 211.1, 227.8]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "north-eastern-summit-2", "source": "North Eastern Summit", "preset": "granite-wall", "seed": 192816, "outside": "right",
+      "knots": [[1852.8, 176.5, 215.1, 231.6], [1826.6, 188.5, 212.5, 241.5], [1801.5, 202.7, 203.5, 238.0], [1777.2, 218.4, 189.6, 226.3], [1752.7, 233.8, 174.0, 211.8], [1727.3, 247.3, 159.5, 197.4], [1700.6, 258.0, 148.3, 184.8], [1673.3, 267.1, 138.9, 173.5], [1646.2, 274.3, 130.7, 163.2], [1620.9, 274.2, 130.1, 157.2], [1598.7, 264.1, 142.3, 157.0]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 190},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "canyon-ridge-spur-1", "source": "Canyon Ridge Spur", "preset": "granite-wall", "seed": 196034, "outside": "right",
+      "knots": [[2060.6, 35.3, 153.3, 171.9], [2082.2, 19.6, 150.2, 180.6], [2109.7, 17.6, 159.8, 190.6], [2137.3, 18.0, 165.9, 194.6], [2164.9, 18.0, 165.0, 193.3], [2192.5, 17.7, 157.3, 183.7], [2220.1, 16.6, 142.8, 159.4]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 142},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "canyon-ridge-spur-2", "source": "Canyon Ridge Spur", "preset": "granite-wall", "seed": 196071, "outside": "right",
+      "knots": [[2261.8, 16.2, 112.2, 130.5], [2289.6, 21.9, 88.2, 123.8], [2313.4, 34.5, 67.5, 113.6], [2331.5, 55.4, 60.8, 107.5], [2345.5, 80.7, 58.8, 105.5], [2356.6, 107.5, 58.3, 104.4], [2363.7, 135.6, 60.5, 105.1], [2365.6, 164.2, 65.7, 108.1], [2361.3, 192.3, 73.9, 109.4], [2351.7, 219.2, 84.5, 102.8]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "canyon-ridge-spur-3", "source": "Canyon Ridge Spur", "preset": "granite-wall", "seed": 196108, "outside": "right",
+      "knots": [[2334.4, 230.5, 101.8, 118.2], [2306.9, 239.7, 123.7, 151.1], [2279.0, 247.6, 143.6, 173.3], [2252.0, 258.1, 157.6, 186.6], [2226.2, 271.4, 164.1, 193.4], [2202.7, 288.4, 161.4, 192.2], [2181.0, 307.6, 151.2, 184.3], [2161.7, 329.2, 134.0, 169.1], [2144.5, 352.5, 111.9, 144.3], [2123.4, 372.2, 92.9, 112.4]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "canyon-ridge-spur-4", "source": "Canyon Ridge Spur", "preset": "granite-wall", "seed": 196145, "outside": "right",
+      "knots": [[2107.8, 374.0, 94.1, 113.2], [2087.3, 352.9, 122.1, 152.4], [2069.9, 329.1, 151.0, 181.2], [2055.2, 303.2, 177.9, 202.6], [2044.1, 276.8, 198.8, 217.9], [2040.5, 250.4, 214.1, 230.4], [2037.9, 228.7, 223.6, 240.2], [2023.5, 216.3, 220.5, 236.6], [2000.4, 207.9, 208.9, 223.6], [1977.8, 195.5, 193.5, 204.0]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "canyon-ridge-spur-5", "source": "Canyon Ridge Spur", "preset": "granite-wall", "seed": 196182, "outside": "right",
+      "knots": [[1981.7, 187.0, 194.6, 205.4], [2002.8, 163.1, 203.3, 222.0], [2022.1, 137.8, 206.5, 229.2], [2039.2, 110.9, 203.2, 225.6], [2051.3, 81.5, 190.0, 204.9]],
+      "step": 3.85, "plateauDepth": 16, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 114},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    },
+    {
+      "id": "south-mountain-shoulder-1", "source": "South Mountain Shoulder", "preset": "granite-wall", "seed": 199400, "outside": "right",
+      "knots": [[2649.2, 2541.9, 171.7, 179.1], [2662.4, 2520.5, 163.0, 177.0], [2683.5, 2510.9, 159.5, 176.8], [2710.5, 2512.9, 161.7, 179.8], [2739.3, 2518.3, 163.1, 181.6], [2768.7, 2521.9, 160.5, 178.6], [2798.2, 2524.6, 154.6, 172.2], [2827.4, 2529.1, 147.2, 164.7], [2856.3, 2535.7, 138.2, 154.2], [2885.1, 2543.3, 127.3, 137.0]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "south-mountain-shoulder-2", "source": "South Mountain Shoulder", "preset": "granite-wall", "seed": 199437, "outside": "right",
+      "knots": [[2895.2, 2552.0, 124.4, 134.2], [2899.1, 2581.7, 127.8, 144.5], [2900.4, 2611.7, 129.2, 148.0], [2899.8, 2641.8, 127.8, 147.2], [2895.8, 2670.1, 125.2, 145.4], [2882.7, 2691.0, 127.4, 147.7], [2858.8, 2700.2, 138.7, 157.1], [2829.5, 2701.6, 152.1, 168.3], [2799.2, 2701.2, 162.8, 176.6], [2768.9, 2700.8, 169.6, 177.8]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 184},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "south-mountain-shoulder-3", "source": "South Mountain Shoulder", "preset": "granite-wall", "seed": 199474, "outside": "right",
+      "knots": [[2762.0, 2701.4, 170.3, 178.5], [2737.6, 2700.4, 171.9, 186.4], [2713.8, 2699.2, 170.3, 187.1], [2692.7, 2693.0, 169.0, 184.5], [2675.9, 2679.2, 171.8, 181.1]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 114},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "canyon-source-shoulder-1", "source": "Canyon Source Shoulder", "preset": "granite-wall", "seed": 202692, "outside": "right",
+      "knots": [[2843.2, 17.5, 169.5, 199.2], [2857.4, 40.2, 108.7, 159.1], [2862.4, 66.9, 90.2, 146.2], [2857.8, 94.7, 95.4, 145.8], [2846.6, 120.5, 114.6, 144.3]],
+      "step": 3.85, "plateauDepth": 10, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.16,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 114},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22, "horizontalScale": 0.7}
+    },
+    {
+      "id": "canyon-source-shoulder-2", "source": "Canyon Source Shoulder", "preset": "rocky-hill", "seed": 202729, "outside": "right",
+      "knots": [[2609.4, 116.0, 256.9, 263.7], [2592.1, 98.2, 262.4, 272.0], [2583.9, 74.7, 257.0, 277.1], [2581.3, 49.9, 247.9, 277.1], [2590.3, 27.6, 260.3, 272.2]],
+      "step": 3.85, "plateauDepth": 12, "grove": [], "modules": ["kaykit-rock-outcrop", "cliff-corner", "kaykit-rock-slab"], "incline": 0.34,
+      "scree": {"model": "river-boulder", "chance": 0.43, "decay": 5, "attempts": 114},
+      "relief": {"heightVariation": 2.3, "inclineVariation": 0.22, "ledgeLength": 107, "protrusion": 0.76, "massEmbed": 0.33, "startBlend": 28, "endBlend": 29, "replaceRockMargin": 22}
+    }
+  ],
+  "views": [
+    {"id":"regional-cliffs-map","eye":"map","position":[1460,1360,1300],"target":[1460,1360,0]},
+    {"id":"regional-northwest","eye":"fly","position":[68.2,425.1,205.3],"target":[107.6,304.1,107.4]},
+    {"id":"regional-north-ridge","eye":"fly","position":[1402.1,388.9,194.5],"target":[1411.9,219.5,174.5]},
+    {"id":"regional-plateau-flank","eye":"fly","position":[1430.0,751.4,113.4],"target":[1456.5,604.7,93.4]},
+    {"id":"regional-r8-foothills","eye":"fly","position":[815.8,875.1,85.1],"target":[698.1,882.7,65.1]},
+    {"id":"regional-r4-river-terrace","eye":"fly","position":[815.4,1400.9,53.1],"target":[688.2,1419.7,33.1]},
+    {"id":"regional-southwest","eye":"fly","position":[434.3,2075.3,93.9],"target":[391.0,2200.4,73.9]},
+    {"id":"regional-southern-panorama","eye":"fly","position":[1747.3,2073.9,87.2],"target":[1779.8,2215.1,67.2]},
+    {"id":"regional-southeast","eye":"fly","position":[2668.3,2026.7,74.0],"target":[2701.7,2140.0,54.0]},
+    {"id":"regional-east-border","eye":"fly","position":[2676.7,968.5,141.8],"target":[2819.5,977.6,121.8]},
+    {"id":"regional-canyon-source","eye":"fly","position":[2490,194,249],"target":[2642,91,242]}
+  ]
+}

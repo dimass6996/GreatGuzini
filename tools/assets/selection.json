@@ -1,0 +1,637 @@
+{
+  "sources": {
+    "Stylized Nature MegaKit[Standard] (1).zip": {
+      "name": "Quaternius · Stylized Nature MegaKit Standard",
+      "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+      "license": "CC0-1.0",
+      "notice": "License_Standard.txt"
+    },
+    "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip": {
+      "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+      "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+      "license": "Cenji Asset License",
+      "notice": "LICENSE.txt"
+    },
+    "KayKit_Furniture_Bits_1.0_FREE.zip": {
+      "name": "KayKit · Furniture Bits",
+      "url": "https://kaylousberg.itch.io/furniture-bits",
+      "license": "CC0-1.0",
+      "notice": "KayKit_Furniture_Bits_1.0_FREE/License.txt"
+    },
+    "KayKit_Restaurant_Bits_1.0_FREE.zip": {
+      "name": "KayKit · Restaurant Bits",
+      "url": "https://kaylousberg.itch.io/restaurant-bits",
+      "license": "CC0-1.0",
+      "notice": "KayKit_Restaurant_Bits_1.0_FREE/License.txt"
+    },
+    "SimplePolygon_LayeredCliffs.fbx": {
+      "name": "SimplePolygon · Layered Cliffs",
+      "url": "https://simplepolygon.itch.io/layered-cliffs",
+      "license": "SimplePolygon · attribution required",
+      "notice": null
+    },
+    "SimplePolygon_ModularCliffs.fbx": {
+      "name": "SimplePolygon · Modular Cliffs",
+      "url": "https://simplepolygon.itch.io/modular-cliffs",
+      "license": "SimplePolygon · attribution required",
+      "notice": null
+    },
+    "SimplePolygon_ModularCliffsV2.fbx": {
+      "name": "SimplePolygon · Cliffs 2",
+      "url": "https://simplepolygon.itch.io/modular-cliffs-v2",
+      "license": "SimplePolygon · attribution required",
+      "notice": null
+    },
+    "kenney_city-kit-suburban_20.zip": {
+      "name": "Kenney · City Kit Suburban",
+      "url": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "notice": "License.txt"
+    },
+    "kenney_city-kit-industrial_2.0.zip": {
+      "name": "Kenney · City Kit Industrial",
+      "url": "https://kenney.nl/assets/city-kit-industrial",
+      "license": "CC0-1.0",
+      "notice": "License.txt"
+    },
+    "kenney_city-kit-commercial_2.1.zip": {
+      "name": "Kenney · City Kit Commercial",
+      "url": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "notice": "License.txt"
+    },
+    "kenney_food-kit.zip": {
+      "name": "Kenney · Food Kit",
+      "url": "https://kenney.nl/assets/food-kit",
+      "license": "CC0-1.0",
+      "notice": "License.txt"
+    },
+    "kenney_furniture-kit.zip": {
+      "name": "Kenney · Furniture Kit",
+      "url": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0-1.0",
+      "notice": "License.txt"
+    },
+    "kenney_car_kit_hatchback_sports.glb": {
+      "name": "Kenney · Car Kit (local library mirror)",
+      "url": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "notice": null
+    },
+    "KayKit_Forest_Nature_Pack_1.0_FREE.zip": {
+      "name": "KayKit · Forest Nature Pack Free",
+      "url": "https://kaylousberg.itch.io/kaykit-forest",
+      "license": "CC0-1.0",
+      "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+    }
+  },
+  "assets": [
+    {
+      "id": "pine-tall",
+      "name": "Tall pine",
+      "category": "Trees",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Pine_1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.6,
+        0.2
+      ],
+      "maxTextureSide": 768
+    },
+    {
+      "id": "pine-spreading",
+      "name": "Narrow pine",
+      "category": "Trees",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Pine_4.gltf",
+      "heightMeters": 15,
+      "lodRatios": [
+        0.6,
+        0.2
+      ],
+      "maxTextureSide": 768
+    },
+    {
+      "id": "birch",
+      "name": "Birch",
+      "category": "Trees",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/TREE_07_Birch.glb",
+      "heightMeters": 12,
+      "lodRatios": [
+        0.45,
+        0.19
+      ]
+    },
+    {
+      "id": "fern",
+      "name": "Woodland fern",
+      "category": "Understory",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Fern_1.gltf",
+      "heightMeters": 0.62
+    },
+    {
+      "id": "grass",
+      "name": "Short grass",
+      "category": "Understory",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Grass_Common_Short.gltf",
+      "heightMeters": 0.34
+    },
+    {
+      "id": "flower-bush",
+      "name": "Flowering shrub",
+      "category": "Understory",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Bush_Common_Flowers.gltf",
+      "heightMeters": 0.95
+    },
+    {
+      "id": "cliff-wall",
+      "name": "Layered cliff wall",
+      "category": "Stone",
+      "sourceFile": "SimplePolygon_LayeredCliffs.fbx",
+      "member": null,
+      "heightMeters": 18,
+      "objects": [
+        "Plane.018"
+      ],
+      "palette": "SimplePolygon_MultiColorPalette.png"
+    },
+    {
+      "id": "cliff-ledge",
+      "name": "Layered cliff ledge",
+      "category": "Stone",
+      "sourceFile": "SimplePolygon_LayeredCliffs.fbx",
+      "member": null,
+      "heightMeters": 10,
+      "objects": [
+        "Plane.004"
+      ],
+      "palette": "SimplePolygon_MultiColorPalette.png"
+    },
+    {
+      "id": "river-boulder",
+      "name": "River boulder",
+      "category": "Stone",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Rock_Medium_2.gltf",
+      "heightMeters": 1.85
+    },
+    {
+      "id": "footbridge",
+      "name": "Wooden footbridge",
+      "category": "Footbridge",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/PROP_01_WoodenFootbridge.glb",
+      "heightMeters": 1.35
+    },
+    {
+      "id": "armchair",
+      "name": "Armchair",
+      "category": "Interiors",
+      "sourceFile": "KayKit_Furniture_Bits_1.0_FREE.zip",
+      "member": "KayKit_Furniture_Bits_1.0_FREE/Assets/gltf/armchair.gltf",
+      "heightMeters": 0.96
+    },
+    {
+      "id": "kitchen-counter",
+      "name": "Kitchen cabinet",
+      "category": "Interiors",
+      "sourceFile": "KayKit_Restaurant_Bits_1.0_FREE.zip",
+      "member": "KayKit_Restaurant_Bits_1.0_FREE/Assets/gltf/kitchencabinet.gltf",
+      "heightMeters": 0.95
+    },
+    {
+      "id": "floor-lamp",
+      "name": "Floor lamp",
+      "category": "Interiors",
+      "sourceFile": "kenney_furniture-kit.zip",
+      "member": "Models/GLTF format/lampRoundFloor.glb",
+      "heightMeters": 1.66
+    },
+    {
+      "id": "suburban-house",
+      "name": "Suburban house study",
+      "category": "Buildings",
+      "sourceFile": "kenney_city-kit-suburban_20.zip",
+      "member": "Models/GLB format/building-type-a.glb",
+      "heightMeters": 7.4
+    },
+    {
+      "id": "industrial-building",
+      "name": "Industrial building study",
+      "category": "Buildings",
+      "sourceFile": "kenney_city-kit-industrial_2.0.zip",
+      "member": "Models/GLB format/building-a.glb",
+      "heightMeters": 8,
+      "rotateYDegrees": 180
+    },
+    {
+      "id": "spruce-broad",
+      "name": "Broad spruce form",
+      "category": "Trees",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Pine_2.gltf",
+      "heightMeters": 23,
+      "lodRatios": [
+        0.48,
+        0.19
+      ],
+      "maxTextureSide": 768
+    },
+    {
+      "id": "spruce-column",
+      "name": "Columnar spruce form",
+      "category": "Trees",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Pine_3.gltf",
+      "heightMeters": 24,
+      "lodRatios": [
+        0.48,
+        0.19
+      ],
+      "maxTextureSide": 768
+    },
+    {
+      "id": "pine-crown",
+      "name": "Crown pine form",
+      "category": "Trees",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Pine_5.gltf",
+      "heightMeters": 24,
+      "lodRatios": [
+        0.48,
+        0.19
+      ],
+      "maxTextureSide": 768
+    },
+    {
+      "id": "pine-ridge",
+      "name": "Ridge pine form",
+      "category": "Trees",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/TREE_04_PineLarge.glb",
+      "heightMeters": 23,
+      "lodRatios": [
+        0.48,
+        0.19
+      ],
+      "maxTextureSide": 768
+    },
+    {
+      "id": "pine-young",
+      "name": "Sapling pine form",
+      "category": "Trees",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/TREE_06_PineSmall.glb",
+      "heightMeters": 6,
+      "lodRatios": [
+        0.48,
+        0.19
+      ],
+      "maxTextureSide": 768
+    },
+    {
+      "id": "broadleaf-round",
+      "name": "Round broadleaf",
+      "category": "Trees",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/CommonTree_1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.48,
+        0.19
+      ],
+      "maxTextureSide": 768
+    },
+    {
+      "id": "broadleaf-spread",
+      "name": "Spreading broadleaf",
+      "category": "Trees",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/CommonTree_2.gltf",
+      "heightMeters": 20,
+      "lodRatios": [
+        0.48,
+        0.19
+      ],
+      "maxTextureSide": 768
+    },
+    {
+      "id": "broadleaf-tall",
+      "name": "Tall broadleaf",
+      "category": "Trees",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/CommonTree_3.gltf",
+      "heightMeters": 17,
+      "lodRatios": [
+        0.48,
+        0.19
+      ],
+      "maxTextureSide": 768
+    },
+    {
+      "id": "cliff-fracture",
+      "name": "Fractured rock wall",
+      "category": "Stone",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/ROCK_11_CliffLarge.glb",
+      "heightMeters": 14
+    },
+    {
+      "id": "cliff-corner",
+      "name": "Rock buttress",
+      "category": "Stone",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/ROCK_12_CliffCorner.glb",
+      "heightMeters": 12
+    },
+    {
+      "id": "forest-log",
+      "name": "Fallen trunk",
+      "category": "Understory",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/TREE_17_FallenLogMossy.glb",
+      "heightMeters": 0.9
+    },
+    {
+      "id": "scale-car",
+      "name": "Hatchback (scale reference)",
+      "category": "Vehicles",
+      "sourceFile": "kenney_car_kit_hatchback_sports.glb",
+      "member": null,
+      "heightMeters": 1.48
+    },
+    {
+      "id": "kaykit-tree-1-a",
+      "name": "KayKit Tree 1 A",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_A_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-1-b",
+      "name": "KayKit Tree 1 B",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_B_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-1-c",
+      "name": "KayKit Tree 1 C",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_C_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-2-a",
+      "name": "KayKit Tree 2 A",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_A_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-2-b",
+      "name": "KayKit Tree 2 B",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_B_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-2-c",
+      "name": "KayKit Tree 2 C",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_C_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-2-d",
+      "name": "KayKit Tree 2 D",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_D_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-2-e",
+      "name": "KayKit Tree 2 E",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_E_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-3-a",
+      "name": "KayKit Tree 3 A",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_3_A_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-3-b",
+      "name": "KayKit Tree 3 B",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_3_B_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-3-c",
+      "name": "KayKit Tree 3 C",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_3_C_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-4-a",
+      "name": "KayKit Tree 4 A",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_A_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-4-b",
+      "name": "KayKit Tree 4 B",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_B_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-tree-4-c",
+      "name": "KayKit Tree 4 C",
+      "category": "Trees",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_C_Color1.gltf",
+      "heightMeters": 18,
+      "lodRatios": [
+        0.57,
+        0.28
+      ]
+    },
+    {
+      "id": "kaykit-woodland-bush",
+      "name": "KayKit Round Woodland Bush",
+      "category": "Understory",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_1_D_Color1.gltf",
+      "heightMeters": 0.84
+    },
+    {
+      "id": "kaykit-woodland-grass",
+      "name": "KayKit Woodland Grass Clump",
+      "category": "Understory",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Grass_1_C_Color1.gltf",
+      "heightMeters": 0.44
+    },
+    {
+      "id": "cliff-module-bench",
+      "name": "Modular cliff bench",
+      "sourceFile": "SimplePolygon_ModularCliffs.fbx",
+      "member": null,
+      "category": "Stone",
+      "heightMeters": 5.0,
+      "objects": [
+        "Plane.038"
+      ],
+      "palette": "SimplePolygon_MultiColorPalette.png"
+    },
+    {
+      "id": "kaykit-rock-outcrop",
+      "name": "KayKit Rock Outcrop",
+      "category": "Stone",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_3_A_Color1.gltf",
+      "heightMeters": 7.5
+    },
+    {
+      "id": "kaykit-rock-slab",
+      "name": "KayKit Broad Rock",
+      "category": "Stone",
+      "sourceFile": "KayKit_Forest_Nature_Pack_1.0_FREE.zip",
+      "member": "KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_2_D_Color1.gltf",
+      "heightMeters": 6
+    },
+    {
+      "id": "meadow-grass-fine",
+      "name": "Fine meadow grass",
+      "category": "Understory",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Grass_Wispy_Short.gltf",
+      "heightMeters": 0.33
+    },
+    {
+      "id": "meadow-blossom-white",
+      "name": "White flower group",
+      "category": "Understory",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/FLOWER_01_WhiteCluster.glb",
+      "heightMeters": 0.48
+    },
+    {
+      "id": "meadow-blossom-blue",
+      "name": "Bluebell group",
+      "category": "Understory",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/FLOWER_04_BlueBells.glb",
+      "heightMeters": 0.56
+    },
+    {
+      "id": "meadow-shore-grass",
+      "name": "Tall bankside grass",
+      "category": "Understory",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Grass_Wispy_Tall.gltf",
+      "heightMeters": 0.88
+    },
+    {
+      "id": "woodland-stump",
+      "name": "Woodland stump",
+      "category": "Understory",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/TREE_14_Stump.glb",
+      "heightMeters": 0.66
+    },
+    {
+      "id": "woodland-moss",
+      "name": "Woodland moss",
+      "category": "Understory",
+      "sourceFile": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip",
+      "member": "GLB/PLANT_11_MossPatch.glb",
+      "heightMeters": 0.12
+    },
+    {
+      "id": "shore-pebbles",
+      "name": "Water-worn pebble",
+      "category": "Stone",
+      "sourceFile": "Stylized Nature MegaKit[Standard] (1).zip",
+      "member": "glTF/Pebble_Round_4.gltf",
+      "heightMeters": 0.22
+    }
+  ]
+}

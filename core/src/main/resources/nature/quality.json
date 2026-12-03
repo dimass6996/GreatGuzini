@@ -1,0 +1,5 @@
+{
+  "low": {"shadowResolution": 2048, "shadowExtent": 280, "treeLodDistance": 42, "msaa": 0},
+  "medium": {"shadowResolution": 3072, "shadowExtent": 280, "treeLodDistance": 72, "msaa": 4},
+  "high": {"shadowResolution": 4096, "shadowExtent": 280, "treeLodDistance": 110, "msaa": 4}
+}

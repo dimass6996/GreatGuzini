@@ -1,0 +1,38 @@
+{
+  "id": "lower-stone-canyon",
+  "seed": 628153,
+  "outside": "left",
+  "knots": [
+    [2552, 886, 43, 61],
+    [2535, 915, 42, 75],
+    [2518, 943, 39, 78],
+    [2500, 971, 37, 75],
+    [2491, 1002, 35, 69],
+    [2484, 1031, 34, 64],
+    [2478, 1062, 33, 59],
+    [2474, 1087, 33, 52]
+  ],
+  "incline": 0.13,
+  "step": 1.65,
+  "shelves": [
+    {"height": 5.2, "width": 3.5, "epsilon": 0.72, "tilt": 0.009},
+    {"height": 11.6, "width": 6.8, "epsilon": 0.86, "tilt": -0.006},
+    {"height": 17.8, "width": 4.1, "epsilon": 1.05, "tilt": 0.008},
+    {"height": 23.8, "width": 7.4, "epsilon": 0.88, "tilt": 0.004}
+  ],
+  "noise": {"large": 5.2, "largePeriod": 53, "fine": 0.80, "finePeriod": 12},
+  "stone": {"type": "layered-sandstone", "face": "89918d", "seam": "626f68", "sun": "a9aea0", "turf": "819d63", "fracturePeriod": 22},
+  "protection": {"road": 5.0, "bank": 1.8, "structure": 7, "fade": 13},
+  "plateauDepth": 25,
+  "moduleOverlap": 0.28,
+  "modules": ["cliff-fracture", "cliff-ledge", "cliff-module-bench", "cliff-fracture", "cliff-ledge"],
+  "scree": {"model": "river-boulder", "chance": 0.71, "decay": 6.2, "attempts": 570},
+  "grove": [[2550, 922], [2598, 934], [2603, 961], [2578, 992], [2539, 994], [2530, 965]],
+  "views": [
+    {"id": "cliff-overview", "eye": "fly", "position": [2319, 1073, 144], "target": [2523, 966, 53]},
+    {"id": "cliff-foot", "eye": "eye", "position": [2484, 969, 0], "target": [2511, 945, 56]},
+    {"id": "cliff-across", "eye": "eye", "position": [2420, 945, 0], "target": [2513, 953, 56]},
+    {"id": "cliff-quarry-road", "eye": "eye", "position": [2536, 1020, 0], "target": [2531, 954, 70]},
+    {"id": "cliff-road-side", "eye": "eye", "position": [2585, 977, 0], "target": [2533, 956, 65]}
+  ]
+}

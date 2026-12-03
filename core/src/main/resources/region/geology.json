@@ -1,0 +1,78 @@
+{
+  "placement": {
+    "smallEmbed": 0.16, "mediumEmbed": 0.21, "largeEmbed": 0.29,
+    "wallNormalEmbed": 0.24, "contactTolerance": 0.09, "minGroundContact": 0.88,
+    "minWallContact": 0.72, "maxGap": 0.17, "maxBoulderTilt": 12
+  },
+  "cascadeBed": {"river": "west-river", "fromZ": 533, "toZ": 674, "lookAhead": 8.5, "depth": 2.4, "bankFade": 10},
+  "cliffs": [
+    {
+      "id": "lower-canyon-terraces", "preset": "natural-terrace", "seed": 628153, "outside": "left",
+      "modules": ["cliff-corner", "kaykit-rock-outcrop", "cliff-fracture", "kaykit-rock-slab"],
+      "knots": [[2552,886,43,59],[2535,915,42,72],[2518,943,39,78],[2500,971,37,75],[2491,1002,35,69],[2484,1031,34,63],[2478,1062,33,55],[2474,1087,33,47]],
+      "relief": {"heightVariation": 4.5, "inclineVariation": 0.33, "ledgeLength": 85, "protrusion": 0.92, "massEmbed": 0.3, "startBlend": 15, "endBlend": 35}
+    },
+    {
+      "id": "canyon-inner-wall", "preset": "narrow-gorge", "seed": 47219, "outside": "left",
+      "knots": [[2480,505,154,176],[2471,548,133,168],[2472,590,115,157],[2479,628,110,150],[2495,660,106,146],[2513,683,96,134],[2530,706,77,105]],
+      "plateauDepth": 26, "grove": [[2501,578],[2541,577],[2563,617],[2536,653],[2508,636]],
+      "relief": {"heightVariation": 4.8, "inclineVariation": 0.32, "ledgeLength": 94, "protrusion": 0.90, "massEmbed": 0.32, "startBlend": 30, "endBlend": 23}
+    },
+    {
+      "id": "silver-granite-wall", "preset": "granite-wall", "seed": 71881, "outside": "right",
+      "knots": [[521,488,151,170],[542,521,135,166],[558,549,110,148],[570,575,78,129],[574,608,55,105],[581,634,42,73],[599,659,39,54]],
+      "plateauDepth": 21, "grove": [],
+      "relief": {"heightVariation": 3.8, "inclineVariation": 0.19, "ledgeLength": 98, "protrusion": 0.92, "massEmbed": 0.34, "startBlend": 36, "endBlend": 16}
+    },
+    {
+      "id": "r10-canyon-rim", "preset": "natural-terrace", "seed": 36854, "outside": "right",
+      "knots": [[2422,498,122,160],[2412,535,118,154],[2418,570,107,149],[2421,605,104,145],[2427,642,97,143],[2437,678,96,143],[2453,710,99,140]],
+      "plateauDepth": 24, "grove": [],
+      "modules": ["cliff-corner", "kaykit-rock-outcrop", "cliff-fracture"],
+      "relief": {"heightVariation": 4.1, "inclineVariation": 0.30, "ledgeLength": 94, "protrusion": 0.83, "massEmbed": 0.34, "startBlend": 28, "endBlend": 34, "replaceRockMargin": 16}
+    },
+    {
+      "id": "silver-lower-bank", "preset": "rocky-riverbank", "seed": 71889, "outside": "left",
+      "modules": ["kaykit-rock-slab", "kaykit-rock-outcrop", "cliff-module-bench"],
+      "knots": [[679,623,37,48],[692,643,39,53],[715,656,39,51],[741,668,40,52],[768,685,37,45],[789,703,36,43]],
+      "plateauDepth": 15, "grove": [],
+      "relief": {"heightVariation": 2.2, "inclineVariation": 0.26, "ledgeLength": 65, "protrusion": 0.79, "massEmbed": 0.3, "startBlend": 13, "endBlend": 32}
+    },
+    {
+      "id": "r6-natural-shelf", "preset": "natural-terrace", "seed": 60812, "outside": "left",
+      "modules": ["cliff-corner", "kaykit-rock-slab", "cliff-fracture", "kaykit-rock-outcrop"],
+      "knots": [[1350,978,66,79],[1395,991,67,86],[1444,1005,68,95],[1492,1021,67,95],[1544,1027,68,95],[1595,1020,68,90],[1638,1008,66,79]],
+      "plateauDepth": 28, "grove": [[1362,966],[1407,959],[1436,987],[1409,1005],[1369,995]],
+      "relief": {"heightVariation": 4.4, "inclineVariation": 0.30, "ledgeLength": 111, "protrusion": 0.87, "massEmbed": 0.35, "startBlend": 35, "endBlend": 24, "replaceRockMargin": 61}
+    },
+    {
+      "id": "giant-boulders-shoulder", "preset": "rocky-hill", "seed": 65137, "outside": "right",
+      "modules": ["kaykit-rock-slab", "kaykit-rock-outcrop"],
+      "knots": [[279,1588,35,44],[300,1620,35,54],[319,1655,34,56],[326,1691,30,54],[319,1726,30,49],[305,1755,30,43],[282,1783,31,37]],
+      "plateauDepth": 33, "grove": [],
+      "relief": {"heightVariation": 3.3, "inclineVariation": 0.17, "ledgeLength": 112, "protrusion": 0.8, "massEmbed": 0.28, "startBlend": 28, "endBlend": 42}
+    },
+    {
+      "id": "b4-quarry-headwall", "preset": "stepped-quarry", "seed": 72157, "outside": "left",
+      "knots": [[2661,331,130,155],[2700,340,135,182],[2740,352,141,190],[2782,364,143,191],[2824,376,147,190],[2860,388,155,190]],
+      "plateauDepth": 22, "grove": [],
+      "relief": {"heightVariation": 0, "inclineVariation": 0, "ledgeLength": 0, "protrusion": 0.85, "massEmbed": 0.3, "startBlend": 16, "endBlend": 13}
+    }
+  ],
+  "views": [
+    {"id":"geology-overhead","eye":"fly","position":[2319,1073,144],"target":[2523,966,53]},
+    {"id":"geology-opposite-bank","eye":"eye","position":[2420,945,0],"target":[2513,953,56]},
+    {"id":"geology-foot","eye":"eye","position":[2484,969,0],"target":[2511,945,56]},
+    {"id":"geology-underside","eye":"eye","position":[2473,984,0],"target":[2503,963,65]},
+    {"id":"geology-mountain-road","eye":"eye","position":[2536,1020,0],"target":[2531,954,70]},
+    {"id":"geology-terrace-top","eye":"fly","position":[1514,981,106],"target":[1491,1157,48]},
+    {"id":"geology-ground-join","eye":"eye","position":[1483,1057,0],"target":[1511,1000,81]},
+    {"id":"geology-forest-edge","eye":"fly","position":[368,1723,72],"target":[284,1654,50]},
+    {"id":"geology-silver-cascade","eye":"fly","position":[686,739,66],"target":[621,608,94]},
+    {"id":"geology-stone-canyon","eye":"fly","position":[2463,688,125],"target":[2474,560,141]},
+    {"id":"geology-estate-r6","eye":"fly","position":[1478,1060,94],"target":[1511,909,104]},
+    {"id":"geology-forest-interior","eye":"eye","position":[1017,701,0],"target":[1028,673,87]},
+    {"id":"geology-valley","eye":"fly","position":[1900,2567.5,690],"target":[1432.5,1132.5,93]},
+    {"id":"geology-quarry","eye":"fly","position":[2860,622.5,175],"target":[2768,383,151]}
+  ]
+}

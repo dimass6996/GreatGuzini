@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "styles": [
+    {"id":"soft", "label":"Soft Stylized", "roof":1.50, "frame":1.30, "post":1.30, "rail":1.20, "projection":1.34, "bevel":0.012, "materialScale":1.45},
+    {"id":"chunky", "label":"Chunky Cozy", "roof":1.82, "frame":1.49, "post":1.46, "rail":1.39, "projection":1.63, "bevel":0.020, "materialScale":1.77},
+    {"id":"cartoon", "label":"Cartoon", "roof":2.12, "frame":1.66, "post":1.59, "rail":1.53, "projection":1.91, "bevel":0.028, "materialScale":2.02}
+  ]
+}

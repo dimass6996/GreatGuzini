@@ -1,0 +1,3472 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "pine-tall",
+      "name": "Tall pine",
+      "category": "Trees",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Pine_1.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "pine-tall.glb",
+      "dimensionsMeters": [
+        12.1642,
+        18,
+        11.1647
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 3947,
+      "boundsMin": [
+        -6.08211,
+        0,
+        -5.58235
+      ],
+      "boundsMax": [
+        6.08211,
+        18,
+        5.58235
+      ],
+      "materials": [
+        {
+          "name": "Bark_NormalTree",
+          "alphaMode": "MASK"
+        },
+        {
+          "name": "Leaves_Pine",
+          "alphaMode": "MASK"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Bark_NormalTree_Normal",
+          "mimeType": "image/png",
+          "bytes": 778304
+        },
+        {
+          "name": "Bark_NormalTree",
+          "mimeType": "image/png",
+          "bytes": 688908
+        },
+        {
+          "name": "Leaf_Pine_C",
+          "mimeType": "image/png",
+          "bytes": 32569
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "pine-tall.glb",
+          "triangles": 3947,
+          "preview": "game/captures/models/pine-tall-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "pine-tall-lod1.glb",
+          "triangles": 2368,
+          "preview": "game/captures/models/pine-tall-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "pine-tall-lod2.glb",
+          "triangles": 789,
+          "preview": "game/captures/models/pine-tall-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/pine-tall-lod0.png"
+    },
+    {
+      "id": "pine-spreading",
+      "name": "Narrow pine",
+      "category": "Trees",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Pine_4.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "pine-spreading.glb",
+      "dimensionsMeters": [
+        8.502,
+        15,
+        7.8702
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 3370,
+      "boundsMin": [
+        -4.25101,
+        0,
+        -3.9351
+      ],
+      "boundsMax": [
+        4.25101,
+        15,
+        3.9351
+      ],
+      "materials": [
+        {
+          "name": "Bark_NormalTree",
+          "alphaMode": "MASK"
+        },
+        {
+          "name": "Leaves_Pine",
+          "alphaMode": "MASK"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Bark_NormalTree_Normal",
+          "mimeType": "image/png",
+          "bytes": 778304
+        },
+        {
+          "name": "Bark_NormalTree",
+          "mimeType": "image/png",
+          "bytes": 688908
+        },
+        {
+          "name": "Leaf_Pine_C",
+          "mimeType": "image/png",
+          "bytes": 32569
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "pine-spreading.glb",
+          "triangles": 3370,
+          "preview": "game/captures/models/pine-spreading-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "pine-spreading-lod1.glb",
+          "triangles": 2022,
+          "preview": "game/captures/models/pine-spreading-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "pine-spreading-lod2.glb",
+          "triangles": 674,
+          "preview": "game/captures/models/pine-spreading-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/pine-spreading-lod0.png"
+    },
+    {
+      "id": "birch",
+      "name": "Birch",
+      "category": "Trees",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/TREE_07_Birch.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "birch.glb",
+      "dimensionsMeters": [
+        5.9532,
+        12,
+        5.7287
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 2840,
+      "boundsMin": [
+        -2.97661,
+        0,
+        -2.86436
+      ],
+      "boundsMax": [
+        2.97661,
+        12,
+        2.86436
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Birch.001",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | BirchScar.001",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | LeafDark",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | Leaf",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | LeafLight",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "birch.glb",
+          "triangles": 2840,
+          "preview": "game/captures/models/birch-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "birch-lod1.glb",
+          "triangles": 1278,
+          "preview": "game/captures/models/birch-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "birch-lod2.glb",
+          "triangles": 539,
+          "preview": "game/captures/models/birch-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/birch-lod0.png"
+    },
+    {
+      "id": "fern",
+      "name": "Woodland fern",
+      "category": "Understory",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Fern_1.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "fern.glb",
+      "dimensionsMeters": [
+        2.0859,
+        0.62,
+        1.9571
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 288,
+      "boundsMin": [
+        -1.04297,
+        0,
+        -0.97855
+      ],
+      "boundsMax": [
+        1.04297,
+        0.62,
+        0.97855
+      ],
+      "materials": [
+        {
+          "name": "Leaves",
+          "alphaMode": "MASK"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Leaves",
+          "mimeType": "image/png",
+          "bytes": 2586432
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "fern.glb",
+          "triangles": 288,
+          "preview": "game/captures/models/fern-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/fern-lod0.png"
+    },
+    {
+      "id": "grass",
+      "name": "Short grass",
+      "category": "Understory",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Grass_Common_Short.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "grass.glb",
+      "dimensionsMeters": [
+        0.1628,
+        0.34,
+        0.1879
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 155,
+      "boundsMin": [
+        -0.08141,
+        0,
+        -0.09395
+      ],
+      "boundsMax": [
+        0.08141,
+        0.34,
+        0.09395
+      ],
+      "materials": [
+        {
+          "name": "Grass",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Grass",
+          "mimeType": "image/png",
+          "bytes": 33605
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "grass.glb",
+          "triangles": 155,
+          "preview": "game/captures/models/grass-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/grass-lod0.png"
+    },
+    {
+      "id": "flower-bush",
+      "name": "Flowering shrub",
+      "category": "Understory",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Bush_Common_Flowers.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "flower-bush.glb",
+      "dimensionsMeters": [
+        1.15,
+        0.95,
+        1.1802
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 1368,
+      "boundsMin": [
+        -0.57502,
+        0,
+        -0.59012
+      ],
+      "boundsMax": [
+        0.57502,
+        0.95,
+        0.59012
+      ],
+      "materials": [
+        {
+          "name": "Leaves_NormalTree",
+          "alphaMode": "MASK"
+        },
+        {
+          "name": "Flowers",
+          "alphaMode": "MASK"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Leaves_NormalTree_C",
+          "mimeType": "image/png",
+          "bytes": 158796
+        },
+        {
+          "name": "Flowers",
+          "mimeType": "image/png",
+          "bytes": 444609
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "flower-bush.glb",
+          "triangles": 1368,
+          "preview": "game/captures/models/flower-bush-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/flower-bush-lod0.png"
+    },
+    {
+      "id": "cliff-wall",
+      "name": "Layered cliff wall",
+      "category": "Stone",
+      "source": {
+        "name": "SimplePolygon · Layered Cliffs",
+        "url": "https://simplepolygon.itch.io/layered-cliffs",
+        "license": "SimplePolygon · attribution required",
+        "notice": null
+      },
+      "original": "SimplePolygon_LayeredCliffs.fbx",
+      "originalSha256": "a213ced5d5eaad4366779ee1d3df758c7e4a3f2bebbd5ba91eaa23df5d4e2581",
+      "sourceObjects": [
+        "Plane.018"
+      ],
+      "model": "cliff-wall.glb",
+      "dimensionsMeters": [
+        20.8141,
+        18,
+        24.7244
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 296,
+      "boundsMin": [
+        -10.40703,
+        0,
+        -12.36222
+      ],
+      "boundsMax": [
+        10.40702,
+        18,
+        12.36221
+      ],
+      "materials": [
+        {
+          "name": "SimplePolygon cliff palette",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "SimplePolygon_MultiColorPalette",
+          "mimeType": "image/png",
+          "bytes": 293507
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "cliff-wall.glb",
+          "triangles": 296,
+          "preview": "game/captures/models/cliff-wall-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/cliff-wall-lod0.png"
+    },
+    {
+      "id": "cliff-ledge",
+      "name": "Layered cliff ledge",
+      "category": "Stone",
+      "source": {
+        "name": "SimplePolygon · Layered Cliffs",
+        "url": "https://simplepolygon.itch.io/layered-cliffs",
+        "license": "SimplePolygon · attribution required",
+        "notice": null
+      },
+      "original": "SimplePolygon_LayeredCliffs.fbx",
+      "originalSha256": "a213ced5d5eaad4366779ee1d3df758c7e4a3f2bebbd5ba91eaa23df5d4e2581",
+      "sourceObjects": [
+        "Plane.004"
+      ],
+      "model": "cliff-ledge.glb",
+      "dimensionsMeters": [
+        10.4743,
+        10,
+        13.4163
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 272,
+      "boundsMin": [
+        -5.23716,
+        0,
+        -6.70816
+      ],
+      "boundsMax": [
+        5.23716,
+        10,
+        6.70816
+      ],
+      "materials": [
+        {
+          "name": "SimplePolygon cliff palette",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "SimplePolygon_MultiColorPalette",
+          "mimeType": "image/png",
+          "bytes": 293507
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "cliff-ledge.glb",
+          "triangles": 272,
+          "preview": "game/captures/models/cliff-ledge-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/cliff-ledge-lod0.png"
+    },
+    {
+      "id": "river-boulder",
+      "name": "River boulder",
+      "category": "Stone",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Rock_Medium_2.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "river-boulder.glb",
+      "dimensionsMeters": [
+        2.9701,
+        1.85,
+        2.4151
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 244,
+      "boundsMin": [
+        -1.48507,
+        0,
+        -1.20757
+      ],
+      "boundsMax": [
+        1.48507,
+        1.85,
+        1.20757
+      ],
+      "materials": [
+        {
+          "name": "Rocks",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Rocks_Diffuse",
+          "mimeType": "image/png",
+          "bytes": 2517398
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "river-boulder.glb",
+          "triangles": 244,
+          "preview": "game/captures/models/river-boulder-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/river-boulder-lod0.png"
+    },
+    {
+      "id": "footbridge",
+      "name": "Wooden footbridge",
+      "category": "Footbridge",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/PROP_01_WoodenFootbridge.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "footbridge.glb",
+      "dimensionsMeters": [
+        4.1201,
+        1.35,
+        1.6301
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 1888,
+      "boundsMin": [
+        -2.06005,
+        0,
+        -0.81506
+      ],
+      "boundsMax": [
+        2.06005,
+        1.35,
+        0.81506
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Bark",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | CutWood",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | Wood",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | WoodLight",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | Rope",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "footbridge.glb",
+          "triangles": 1888,
+          "preview": "game/captures/models/footbridge-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/footbridge-lod0.png"
+    },
+    {
+      "id": "armchair",
+      "name": "Armchair",
+      "category": "Interiors",
+      "source": {
+        "name": "KayKit · Furniture Bits",
+        "url": "https://kaylousberg.itch.io/furniture-bits",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Furniture_Bits_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Furniture_Bits_1.0_FREE.zip!/KayKit_Furniture_Bits_1.0_FREE/Assets/gltf/armchair.gltf",
+      "originalSha256": "e6d75f34c5545486b5a8f45f86209dbd49092f3e77ae23011bdb87edab89e7e4",
+      "sourceObjects": [],
+      "model": "armchair.glb",
+      "dimensionsMeters": [
+        1.4117,
+        0.96,
+        1.2548
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 528,
+      "boundsMin": [
+        -0.70585,
+        0,
+        -0.62742
+      ],
+      "boundsMax": [
+        0.70585,
+        0.96,
+        0.62742
+      ],
+      "materials": [
+        {
+          "name": "furniture_texture",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "furniturebits_texture",
+          "mimeType": "image/png",
+          "bytes": 15605
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "armchair.glb",
+          "triangles": 528,
+          "preview": "game/captures/models/armchair-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/armchair-lod0.png"
+    },
+    {
+      "id": "kitchen-counter",
+      "name": "Kitchen cabinet",
+      "category": "Interiors",
+      "source": {
+        "name": "KayKit · Restaurant Bits",
+        "url": "https://kaylousberg.itch.io/restaurant-bits",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Restaurant_Bits_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Restaurant_Bits_1.0_FREE.zip!/KayKit_Restaurant_Bits_1.0_FREE/Assets/gltf/kitchencabinet.gltf",
+      "originalSha256": "75f75f0a1ae569f3f2348fa7a04ccd45d2f010d419045755c70ae43289b68e4b",
+      "sourceObjects": [],
+      "model": "kitchen-counter.glb",
+      "dimensionsMeters": [
+        0.95,
+        0.95,
+        0.4949
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 156,
+      "boundsMin": [
+        -0.475,
+        0,
+        -0.24745
+      ],
+      "boundsMax": [
+        0.475,
+        0.95,
+        0.24745
+      ],
+      "materials": [
+        {
+          "name": "restaurant",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "restaurantbits_texture",
+          "mimeType": "image/png",
+          "bytes": 21070
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kitchen-counter.glb",
+          "triangles": 156,
+          "preview": "game/captures/models/kitchen-counter-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kitchen-counter-lod0.png"
+    },
+    {
+      "id": "floor-lamp",
+      "name": "Floor lamp",
+      "category": "Interiors",
+      "source": {
+        "name": "Kenney · Furniture Kit",
+        "url": "https://kenney.nl/assets/furniture-kit",
+        "license": "CC0-1.0",
+        "notice": "License.txt"
+      },
+      "original": "kenney_furniture-kit.zip!/Models/GLTF format/lampRoundFloor.glb",
+      "originalSha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+      "sourceObjects": [],
+      "model": "floor-lamp.glb",
+      "dimensionsMeters": [
+        0.2935,
+        1.66,
+        0.3389
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 76,
+      "boundsMin": [
+        -0.14674,
+        0,
+        -0.16944
+      ],
+      "boundsMax": [
+        0.14674,
+        1.66,
+        0.16944
+      ],
+      "materials": [
+        {
+          "name": "metal",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "lamp",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "floor-lamp.glb",
+          "triangles": 76,
+          "preview": "game/captures/models/floor-lamp-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/floor-lamp-lod0.png"
+    },
+    {
+      "id": "suburban-house",
+      "name": "Suburban house study",
+      "category": "Buildings",
+      "source": {
+        "name": "Kenney · City Kit Suburban",
+        "url": "https://kenney.nl/assets/city-kit-suburban",
+        "license": "CC0-1.0",
+        "notice": "License.txt"
+      },
+      "original": "kenney_city-kit-suburban_20.zip!/Models/GLB format/building-type-a.glb",
+      "originalSha256": "5869c35cf30b1c87bdb2d197b6d325eebadd2ef08ea27f04797e8e08d77a9a39",
+      "sourceObjects": [],
+      "model": "suburban-house.glb",
+      "dimensionsMeters": [
+        11.5411,
+        7.4,
+        9.1276
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 1174,
+      "boundsMin": [
+        -5.77056,
+        0,
+        -4.56379
+      ],
+      "boundsMax": [
+        5.77056,
+        7.4,
+        4.56379
+      ],
+      "materials": [
+        {
+          "name": "colormap",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "colormap",
+          "mimeType": "image/png",
+          "bytes": 11784
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "suburban-house.glb",
+          "triangles": 1174,
+          "preview": "game/captures/models/suburban-house-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/suburban-house-lod0.png"
+    },
+    {
+      "id": "industrial-building",
+      "name": "Industrial building study",
+      "category": "Buildings",
+      "source": {
+        "name": "Kenney · City Kit Industrial",
+        "url": "https://kenney.nl/assets/city-kit-industrial",
+        "license": "CC0-1.0",
+        "notice": "License.txt"
+      },
+      "original": "kenney_city-kit-industrial_2.0.zip!/Models/GLB format/building-a.glb",
+      "originalSha256": "5b381164e5760f3830a2dbee43b972deee38b2a695d091b56e238ab2910c96d2",
+      "sourceObjects": [],
+      "model": "industrial-building.glb",
+      "dimensionsMeters": [
+        11.3393,
+        8,
+        6.7592
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 2046,
+      "boundsMin": [
+        -5.66963,
+        0,
+        -3.37959
+      ],
+      "boundsMax": [
+        5.66963,
+        8,
+        3.37959
+      ],
+      "materials": [
+        {
+          "name": "colormap",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "colormap-specular",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "colormap",
+          "mimeType": "image/png",
+          "bytes": 11986
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "industrial-building.glb",
+          "triangles": 2046,
+          "preview": "game/captures/models/industrial-building-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/industrial-building-lod0.png"
+    },
+    {
+      "id": "spruce-broad",
+      "name": "Broad spruce form",
+      "category": "Trees",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Pine_2.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "spruce-broad.glb",
+      "dimensionsMeters": [
+        17.8609,
+        23,
+        16.2804
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 3648,
+      "boundsMin": [
+        -8.93043,
+        0,
+        -8.14018
+      ],
+      "boundsMax": [
+        8.93043,
+        23,
+        8.14018
+      ],
+      "materials": [
+        {
+          "name": "Bark_NormalTree",
+          "alphaMode": "MASK"
+        },
+        {
+          "name": "Leaves_Pine",
+          "alphaMode": "MASK"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Bark_NormalTree_Normal",
+          "mimeType": "image/png",
+          "bytes": 778304
+        },
+        {
+          "name": "Bark_NormalTree",
+          "mimeType": "image/png",
+          "bytes": 688908
+        },
+        {
+          "name": "Leaf_Pine_C",
+          "mimeType": "image/png",
+          "bytes": 32569
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "spruce-broad.glb",
+          "triangles": 3648,
+          "preview": "game/captures/models/spruce-broad-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "spruce-broad-lod1.glb",
+          "triangles": 1751,
+          "preview": "game/captures/models/spruce-broad-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "spruce-broad-lod2.glb",
+          "triangles": 710,
+          "preview": "game/captures/models/spruce-broad-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/spruce-broad-lod0.png"
+    },
+    {
+      "id": "spruce-column",
+      "name": "Columnar spruce form",
+      "category": "Trees",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Pine_3.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "spruce-column.glb",
+      "dimensionsMeters": [
+        11.725,
+        24,
+        12.973
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 4964,
+      "boundsMin": [
+        -5.8625,
+        0,
+        -6.48652
+      ],
+      "boundsMax": [
+        5.8625,
+        24,
+        6.48652
+      ],
+      "materials": [
+        {
+          "name": "Bark_NormalTree",
+          "alphaMode": "MASK"
+        },
+        {
+          "name": "Leaves_Pine",
+          "alphaMode": "MASK"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Bark_NormalTree_Normal",
+          "mimeType": "image/png",
+          "bytes": 778304
+        },
+        {
+          "name": "Bark_NormalTree",
+          "mimeType": "image/png",
+          "bytes": 688908
+        },
+        {
+          "name": "Leaf_Pine_C",
+          "mimeType": "image/png",
+          "bytes": 32569
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "spruce-column.glb",
+          "triangles": 4964,
+          "preview": "game/captures/models/spruce-column-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "spruce-column-lod1.glb",
+          "triangles": 2382,
+          "preview": "game/captures/models/spruce-column-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "spruce-column-lod2.glb",
+          "triangles": 962,
+          "preview": "game/captures/models/spruce-column-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/spruce-column-lod0.png"
+    },
+    {
+      "id": "pine-crown",
+      "name": "Crown pine form",
+      "category": "Trees",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Pine_5.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "pine-crown.glb",
+      "dimensionsMeters": [
+        17.6624,
+        24,
+        17.1173
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 1646,
+      "boundsMin": [
+        -8.8312,
+        0,
+        -8.55865
+      ],
+      "boundsMax": [
+        8.8312,
+        24,
+        8.55865
+      ],
+      "materials": [
+        {
+          "name": "Bark_NormalTree",
+          "alphaMode": "MASK"
+        },
+        {
+          "name": "Leaves_Pine",
+          "alphaMode": "MASK"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Bark_NormalTree_Normal",
+          "mimeType": "image/png",
+          "bytes": 778304
+        },
+        {
+          "name": "Bark_NormalTree",
+          "mimeType": "image/png",
+          "bytes": 688908
+        },
+        {
+          "name": "Leaf_Pine_C",
+          "mimeType": "image/png",
+          "bytes": 32569
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "pine-crown.glb",
+          "triangles": 1646,
+          "preview": "game/captures/models/pine-crown-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "pine-crown-lod1.glb",
+          "triangles": 790,
+          "preview": "game/captures/models/pine-crown-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "pine-crown-lod2.glb",
+          "triangles": 312,
+          "preview": "game/captures/models/pine-crown-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/pine-crown-lod0.png"
+    },
+    {
+      "id": "pine-ridge",
+      "name": "Ridge pine form",
+      "category": "Trees",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/TREE_04_PineLarge.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "pine-ridge.glb",
+      "dimensionsMeters": [
+        8.9763,
+        23,
+        8.1339
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 1264,
+      "boundsMin": [
+        -4.48817,
+        0,
+        -4.06694
+      ],
+      "boundsMax": [
+        4.48817,
+        23,
+        4.06694
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Bark",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | BarkLight",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | PineDark",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | Pine",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | PineLight",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "pine-ridge.glb",
+          "triangles": 1264,
+          "preview": "game/captures/models/pine-ridge-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "pine-ridge-lod1.glb",
+          "triangles": 606,
+          "preview": "game/captures/models/pine-ridge-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "pine-ridge-lod2.glb",
+          "triangles": 240,
+          "preview": "game/captures/models/pine-ridge-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/pine-ridge-lod0.png"
+    },
+    {
+      "id": "pine-young",
+      "name": "Sapling pine form",
+      "category": "Trees",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/TREE_06_PineSmall.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "pine-young.glb",
+      "dimensionsMeters": [
+        3.5676,
+        6,
+        3.7311
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 1264,
+      "boundsMin": [
+        -1.78381,
+        0,
+        -1.86554
+      ],
+      "boundsMax": [
+        1.78381,
+        6,
+        1.86554
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Bark",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | BarkLight",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | PineDark",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | Pine",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | PineLight",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "pine-young.glb",
+          "triangles": 1264,
+          "preview": "game/captures/models/pine-young-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "pine-young-lod1.glb",
+          "triangles": 606,
+          "preview": "game/captures/models/pine-young-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "pine-young-lod2.glb",
+          "triangles": 240,
+          "preview": "game/captures/models/pine-young-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/pine-young-lod0.png"
+    },
+    {
+      "id": "broadleaf-round",
+      "name": "Round broadleaf",
+      "category": "Trees",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/CommonTree_1.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "broadleaf-round.glb",
+      "dimensionsMeters": [
+        10.6824,
+        18.0,
+        11.3422
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 6265,
+      "boundsMin": [
+        -5.34122,
+        0,
+        -5.67111
+      ],
+      "boundsMax": [
+        5.34122,
+        18.0,
+        5.67111
+      ],
+      "materials": [
+        {
+          "name": "Bark_NormalTree",
+          "alphaMode": "MASK"
+        },
+        {
+          "name": "Leaves_NormalTree",
+          "alphaMode": "MASK"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Bark_NormalTree_Normal",
+          "mimeType": "image/png",
+          "bytes": 778304
+        },
+        {
+          "name": "Bark_NormalTree",
+          "mimeType": "image/png",
+          "bytes": 688908
+        },
+        {
+          "name": "Leaves_NormalTree_C",
+          "mimeType": "image/png",
+          "bytes": 121067
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "broadleaf-round.glb",
+          "triangles": 6265,
+          "preview": "game/captures/models/broadleaf-round-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "broadleaf-round-lod1.glb",
+          "triangles": 3007,
+          "preview": "game/captures/models/broadleaf-round-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "broadleaf-round-lod2.glb",
+          "triangles": 1190,
+          "preview": "game/captures/models/broadleaf-round-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/broadleaf-round-lod0.png"
+    },
+    {
+      "id": "broadleaf-spread",
+      "name": "Spreading broadleaf",
+      "category": "Trees",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/CommonTree_2.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "broadleaf-spread.glb",
+      "dimensionsMeters": [
+        11.6821,
+        20.0,
+        11.1889
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 5648,
+      "boundsMin": [
+        -5.84104,
+        0,
+        -5.59447
+      ],
+      "boundsMax": [
+        5.84104,
+        20.0,
+        5.59447
+      ],
+      "materials": [
+        {
+          "name": "Bark_NormalTree",
+          "alphaMode": "MASK"
+        },
+        {
+          "name": "Leaves_NormalTree",
+          "alphaMode": "MASK"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Bark_NormalTree_Normal",
+          "mimeType": "image/png",
+          "bytes": 778304
+        },
+        {
+          "name": "Bark_NormalTree",
+          "mimeType": "image/png",
+          "bytes": 688908
+        },
+        {
+          "name": "Leaves_NormalTree_C",
+          "mimeType": "image/png",
+          "bytes": 121067
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "broadleaf-spread.glb",
+          "triangles": 5648,
+          "preview": "game/captures/models/broadleaf-spread-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "broadleaf-spread-lod1.glb",
+          "triangles": 2711,
+          "preview": "game/captures/models/broadleaf-spread-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "broadleaf-spread-lod2.glb",
+          "triangles": 1073,
+          "preview": "game/captures/models/broadleaf-spread-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/broadleaf-spread-lod0.png"
+    },
+    {
+      "id": "broadleaf-tall",
+      "name": "Tall broadleaf",
+      "category": "Trees",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/CommonTree_3.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "broadleaf-tall.glb",
+      "dimensionsMeters": [
+        7.3281,
+        17,
+        7.6495
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 3505,
+      "boundsMin": [
+        -3.66403,
+        0,
+        -3.82477
+      ],
+      "boundsMax": [
+        3.66403,
+        17,
+        3.82477
+      ],
+      "materials": [
+        {
+          "name": "Bark_NormalTree",
+          "alphaMode": "MASK"
+        },
+        {
+          "name": "Leaves_NormalTree",
+          "alphaMode": "MASK"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Bark_NormalTree_Normal",
+          "mimeType": "image/png",
+          "bytes": 778304
+        },
+        {
+          "name": "Bark_NormalTree",
+          "mimeType": "image/png",
+          "bytes": 688908
+        },
+        {
+          "name": "Leaves_NormalTree_C",
+          "mimeType": "image/png",
+          "bytes": 121067
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "broadleaf-tall.glb",
+          "triangles": 3505,
+          "preview": "game/captures/models/broadleaf-tall-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "broadleaf-tall-lod1.glb",
+          "triangles": 1682,
+          "preview": "game/captures/models/broadleaf-tall-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "broadleaf-tall-lod2.glb",
+          "triangles": 665,
+          "preview": "game/captures/models/broadleaf-tall-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/broadleaf-tall-lod0.png"
+    },
+    {
+      "id": "cliff-fracture",
+      "name": "Fractured rock wall",
+      "category": "Stone",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/ROCK_11_CliffLarge.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "cliff-fracture.glb",
+      "dimensionsMeters": [
+        21.9125,
+        14,
+        6.5744
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 624,
+      "boundsMin": [
+        -10.95625,
+        0,
+        -3.2872
+      ],
+      "boundsMax": [
+        10.95625,
+        14,
+        3.2872
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Rock",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | RockLight",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | RockDark",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "cliff-fracture.glb",
+          "triangles": 624,
+          "preview": "game/captures/models/cliff-fracture-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/cliff-fracture-lod0.png"
+    },
+    {
+      "id": "cliff-corner",
+      "name": "Rock buttress",
+      "category": "Stone",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/ROCK_12_CliffCorner.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "cliff-corner.glb",
+      "dimensionsMeters": [
+        14.9875,
+        12,
+        11.9392
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 884,
+      "boundsMin": [
+        -7.49375,
+        0,
+        -5.96962
+      ],
+      "boundsMax": [
+        7.49375,
+        12,
+        5.96962
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Rock",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | RockLight",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | RockDark",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "cliff-corner.glb",
+          "triangles": 884,
+          "preview": "game/captures/models/cliff-corner-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/cliff-corner-lod0.png"
+    },
+    {
+      "id": "forest-log",
+      "name": "Fallen trunk",
+      "category": "Understory",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/TREE_17_FallenLogMossy.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "forest-log.glb",
+      "dimensionsMeters": [
+        2.5039,
+        0.9,
+        0.6301
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 828,
+      "boundsMin": [
+        -1.25193,
+        0,
+        -0.31503
+      ],
+      "boundsMax": [
+        1.25193,
+        0.9,
+        0.31503
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Bark",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | BarkLight",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | CutWood",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | HeartWood",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | LeafDark",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | Leaf",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | LeafLight",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "forest-log.glb",
+          "triangles": 828,
+          "preview": "game/captures/models/forest-log-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/forest-log-lod0.png"
+    },
+    {
+      "id": "scale-car",
+      "name": "Hatchback (scale reference)",
+      "category": "Vehicles",
+      "source": {
+        "name": "Kenney · Car Kit (local library mirror)",
+        "url": "https://kenney.nl/assets/car-kit",
+        "license": "CC0-1.0",
+        "notice": null
+      },
+      "original": "kenney_car_kit_hatchback_sports.glb",
+      "originalSha256": "9fc0e0c1e216d8b5670905f02b4de09230d44baeed2879f32d39791a483fb508",
+      "sourceObjects": [],
+      "model": "scale-car.glb",
+      "dimensionsMeters": [
+        1.7491,
+        1.48,
+        3.8345
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 2088,
+      "boundsMin": [
+        -0.87455,
+        0,
+        -1.91727
+      ],
+      "boundsMax": [
+        0.87455,
+        1.48,
+        1.91727
+      ],
+      "materials": [
+        {
+          "name": "colormap",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "colormap",
+          "mimeType": "image/png",
+          "bytes": 12371
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "scale-car.glb",
+          "triangles": 2088,
+          "preview": "game/captures/models/scale-car-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/scale-car-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-1-a",
+      "name": "KayKit Tree 1 A",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_A_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-1-a.glb",
+      "dimensionsMeters": [
+        13.7616,
+        18,
+        14.065
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 530,
+      "boundsMin": [
+        -6.8808,
+        0,
+        -7.03251
+      ],
+      "boundsMax": [
+        6.8808,
+        18,
+        7.03251
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-1-a.glb",
+          "triangles": 530,
+          "preview": "game/captures/models/kaykit-tree-1-a-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-1-a-lod1.glb",
+          "triangles": 302,
+          "preview": "game/captures/models/kaykit-tree-1-a-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-1-a-lod2.glb",
+          "triangles": 147,
+          "preview": "game/captures/models/kaykit-tree-1-a-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-1-a-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-1-b",
+      "name": "KayKit Tree 1 B",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_B_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-1-b.glb",
+      "dimensionsMeters": [
+        14.6305,
+        18,
+        12.5808
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 636,
+      "boundsMin": [
+        -7.31525,
+        0,
+        -6.29042
+      ],
+      "boundsMax": [
+        7.31525,
+        18,
+        6.29042
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-1-b.glb",
+          "triangles": 636,
+          "preview": "game/captures/models/kaykit-tree-1-b-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-1-b-lod1.glb",
+          "triangles": 362,
+          "preview": "game/captures/models/kaykit-tree-1-b-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-1-b-lod2.glb",
+          "triangles": 178,
+          "preview": "game/captures/models/kaykit-tree-1-b-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-1-b-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-1-c",
+      "name": "KayKit Tree 1 C",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_C_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-1-c.glb",
+      "dimensionsMeters": [
+        15.4133,
+        18,
+        13.2528
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 1364,
+      "boundsMin": [
+        -7.70665,
+        0,
+        -6.62638
+      ],
+      "boundsMax": [
+        7.70665,
+        18,
+        6.62638
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-1-c.glb",
+          "triangles": 1364,
+          "preview": "game/captures/models/kaykit-tree-1-c-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-1-c-lod1.glb",
+          "triangles": 776,
+          "preview": "game/captures/models/kaykit-tree-1-c-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-1-c-lod2.glb",
+          "triangles": 381,
+          "preview": "game/captures/models/kaykit-tree-1-c-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-1-c-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-2-a",
+      "name": "KayKit Tree 2 A",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_A_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-2-a.glb",
+      "dimensionsMeters": [
+        10.0112,
+        18,
+        7.7009
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 336,
+      "boundsMin": [
+        -5.00558,
+        0,
+        -3.85044
+      ],
+      "boundsMax": [
+        5.00558,
+        18,
+        3.85044
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-2-a.glb",
+          "triangles": 336,
+          "preview": "game/captures/models/kaykit-tree-2-a-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-2-a-lod1.glb",
+          "triangles": 191,
+          "preview": "game/captures/models/kaykit-tree-2-a-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-2-a-lod2.glb",
+          "triangles": 93,
+          "preview": "game/captures/models/kaykit-tree-2-a-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-2-a-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-2-b",
+      "name": "KayKit Tree 2 B",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_B_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-2-b.glb",
+      "dimensionsMeters": [
+        11.0227,
+        18,
+        6.2561
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 492,
+      "boundsMin": [
+        -5.51135,
+        0,
+        -3.12806
+      ],
+      "boundsMax": [
+        5.51135,
+        18,
+        3.12806
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-2-b.glb",
+          "triangles": 492,
+          "preview": "game/captures/models/kaykit-tree-2-b-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-2-b-lod1.glb",
+          "triangles": 279,
+          "preview": "game/captures/models/kaykit-tree-2-b-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-2-b-lod2.glb",
+          "triangles": 137,
+          "preview": "game/captures/models/kaykit-tree-2-b-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-2-b-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-2-c",
+      "name": "KayKit Tree 2 C",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_C_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-2-c.glb",
+      "dimensionsMeters": [
+        11.9646,
+        18,
+        8.8434
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 648,
+      "boundsMin": [
+        -5.98232,
+        0,
+        -4.42172
+      ],
+      "boundsMax": [
+        5.98232,
+        18,
+        4.42172
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-2-c.glb",
+          "triangles": 648,
+          "preview": "game/captures/models/kaykit-tree-2-c-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-2-c-lod1.glb",
+          "triangles": 369,
+          "preview": "game/captures/models/kaykit-tree-2-c-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-2-c-lod2.glb",
+          "triangles": 180,
+          "preview": "game/captures/models/kaykit-tree-2-c-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-2-c-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-2-d",
+      "name": "KayKit Tree 2 D",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_D_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-2-d.glb",
+      "dimensionsMeters": [
+        10.5485,
+        18,
+        8.9789
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 1428,
+      "boundsMin": [
+        -5.27427,
+        0,
+        -4.48947
+      ],
+      "boundsMax": [
+        5.27427,
+        18,
+        4.48947
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-2-d.glb",
+          "triangles": 1428,
+          "preview": "game/captures/models/kaykit-tree-2-d-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-2-d-lod1.glb",
+          "triangles": 812,
+          "preview": "game/captures/models/kaykit-tree-2-d-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-2-d-lod2.glb",
+          "triangles": 398,
+          "preview": "game/captures/models/kaykit-tree-2-d-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-2-d-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-2-e",
+      "name": "KayKit Tree 2 E",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_E_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-2-e.glb",
+      "dimensionsMeters": [
+        12.3884,
+        18,
+        11.6227
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 1560,
+      "boundsMin": [
+        -6.1942,
+        0,
+        -5.81135
+      ],
+      "boundsMax": [
+        6.1942,
+        18,
+        5.81135
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-2-e.glb",
+          "triangles": 1560,
+          "preview": "game/captures/models/kaykit-tree-2-e-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-2-e-lod1.glb",
+          "triangles": 888,
+          "preview": "game/captures/models/kaykit-tree-2-e-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-2-e-lod2.glb",
+          "triangles": 436,
+          "preview": "game/captures/models/kaykit-tree-2-e-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-2-e-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-3-a",
+      "name": "KayKit Tree 3 A",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_3_A_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-3-a.glb",
+      "dimensionsMeters": [
+        15.8779,
+        18,
+        15.8779
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 978,
+      "boundsMin": [
+        -7.93897,
+        0,
+        -7.93897
+      ],
+      "boundsMax": [
+        7.93897,
+        18,
+        7.93897
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-3-a.glb",
+          "triangles": 978,
+          "preview": "game/captures/models/kaykit-tree-3-a-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-3-a-lod1.glb",
+          "triangles": 556,
+          "preview": "game/captures/models/kaykit-tree-3-a-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-3-a-lod2.glb",
+          "triangles": 273,
+          "preview": "game/captures/models/kaykit-tree-3-a-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-3-a-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-3-b",
+      "name": "KayKit Tree 3 B",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_3_B_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-3-b.glb",
+      "dimensionsMeters": [
+        17.076,
+        18,
+        17.076
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 988,
+      "boundsMin": [
+        -8.53798,
+        0,
+        -8.53798
+      ],
+      "boundsMax": [
+        8.53798,
+        18,
+        8.53798
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-3-b.glb",
+          "triangles": 988,
+          "preview": "game/captures/models/kaykit-tree-3-b-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-3-b-lod1.glb",
+          "triangles": 562,
+          "preview": "game/captures/models/kaykit-tree-3-b-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-3-b-lod2.glb",
+          "triangles": 275,
+          "preview": "game/captures/models/kaykit-tree-3-b-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-3-b-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-3-c",
+      "name": "KayKit Tree 3 C",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_3_C_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-3-c.glb",
+      "dimensionsMeters": [
+        17.5036,
+        18,
+        14.3725
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 2228,
+      "boundsMin": [
+        -8.75179,
+        0,
+        -7.18626
+      ],
+      "boundsMax": [
+        8.75179,
+        18,
+        7.18626
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-3-c.glb",
+          "triangles": 2228,
+          "preview": "game/captures/models/kaykit-tree-3-c-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-3-c-lod1.glb",
+          "triangles": 1268,
+          "preview": "game/captures/models/kaykit-tree-3-c-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-3-c-lod2.glb",
+          "triangles": 623,
+          "preview": "game/captures/models/kaykit-tree-3-c-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-3-c-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-4-a",
+      "name": "KayKit Tree 4 A",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_A_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-4-a.glb",
+      "dimensionsMeters": [
+        6.8505,
+        18,
+        6.8403
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 404,
+      "boundsMin": [
+        -3.42526,
+        0,
+        -3.42014
+      ],
+      "boundsMax": [
+        3.42526,
+        18,
+        3.42014
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-4-a.glb",
+          "triangles": 404,
+          "preview": "game/captures/models/kaykit-tree-4-a-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-4-a-lod1.glb",
+          "triangles": 230,
+          "preview": "game/captures/models/kaykit-tree-4-a-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-4-a-lod2.glb",
+          "triangles": 113,
+          "preview": "game/captures/models/kaykit-tree-4-a-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-4-a-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-4-b",
+      "name": "KayKit Tree 4 B",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_B_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-4-b.glb",
+      "dimensionsMeters": [
+        6.6736,
+        18,
+        5.8861
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 522,
+      "boundsMin": [
+        -3.33681,
+        0,
+        -2.94303
+      ],
+      "boundsMax": [
+        3.33681,
+        18,
+        2.94303
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-4-b.glb",
+          "triangles": 522,
+          "preview": "game/captures/models/kaykit-tree-4-b-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-4-b-lod1.glb",
+          "triangles": 297,
+          "preview": "game/captures/models/kaykit-tree-4-b-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-4-b-lod2.glb",
+          "triangles": 146,
+          "preview": "game/captures/models/kaykit-tree-4-b-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-4-b-lod0.png"
+    },
+    {
+      "id": "kaykit-tree-4-c",
+      "name": "KayKit Tree 4 C",
+      "category": "Trees",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_C_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-tree-4-c.glb",
+      "dimensionsMeters": [
+        6.2403,
+        18,
+        4.7933
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 982,
+      "boundsMin": [
+        -3.12014,
+        0,
+        -2.39667
+      ],
+      "boundsMax": [
+        3.12014,
+        18,
+        2.39667
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-tree-4-c.glb",
+          "triangles": 982,
+          "preview": "game/captures/models/kaykit-tree-4-c-lod0.png"
+        },
+        {
+          "level": 1,
+          "model": "kaykit-tree-4-c-lod1.glb",
+          "triangles": 558,
+          "preview": "game/captures/models/kaykit-tree-4-c-lod1.png"
+        },
+        {
+          "level": 2,
+          "model": "kaykit-tree-4-c-lod2.glb",
+          "triangles": 273,
+          "preview": "game/captures/models/kaykit-tree-4-c-lod2.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-tree-4-c-lod0.png"
+    },
+    {
+      "id": "kaykit-woodland-bush",
+      "name": "KayKit Round Woodland Bush",
+      "category": "Understory",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_1_D_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-woodland-bush.glb",
+      "dimensionsMeters": [
+        1.3245,
+        0.84,
+        1.3245
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 168,
+      "boundsMin": [
+        -0.66223,
+        0,
+        -0.66223
+      ],
+      "boundsMax": [
+        0.66223,
+        0.84,
+        0.66223
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-woodland-bush.glb",
+          "triangles": 168,
+          "preview": "game/captures/models/kaykit-woodland-bush-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-woodland-bush-lod0.png"
+    },
+    {
+      "id": "kaykit-woodland-grass",
+      "name": "KayKit Woodland Grass Clump",
+      "category": "Understory",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Grass_1_C_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-woodland-grass.glb",
+      "dimensionsMeters": [
+        0.567,
+        0.44,
+        0.5408
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 396,
+      "boundsMin": [
+        -0.28348,
+        0,
+        -0.27041
+      ],
+      "boundsMax": [
+        0.28348,
+        0.44,
+        0.27041
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-woodland-grass.glb",
+          "triangles": 396,
+          "preview": "game/captures/models/kaykit-woodland-grass-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-woodland-grass-lod0.png"
+    },
+    {
+      "id": "cliff-module-bench",
+      "name": "Modular cliff bench",
+      "category": "Stone",
+      "source": {
+        "name": "SimplePolygon · Modular Cliffs",
+        "url": "https://simplepolygon.itch.io/modular-cliffs",
+        "license": "SimplePolygon · attribution required",
+        "notice": null
+      },
+      "original": "SimplePolygon_ModularCliffs.fbx",
+      "originalSha256": "6d2cc7c5bd1379c6d720ae737aa34873f9e6d09fb0cd26a526a3d6c7d04439de",
+      "sourceObjects": [
+        "Plane.038"
+      ],
+      "model": "cliff-module-bench.glb",
+      "dimensionsMeters": [
+        12.4261,
+        5,
+        9.1611
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 168,
+      "boundsMin": [
+        -6.21304,
+        0,
+        -4.58054
+      ],
+      "boundsMax": [
+        6.21304,
+        5,
+        4.58054
+      ],
+      "materials": [
+        {
+          "name": "SimplePolygon cliff palette",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "SimplePolygon_MultiColorPalette",
+          "mimeType": "image/png",
+          "bytes": 293507
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "cliff-module-bench.glb",
+          "triangles": 168,
+          "preview": "game/captures/models/cliff-module-bench-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/cliff-module-bench-lod0.png"
+    },
+    {
+      "id": "kaykit-rock-outcrop",
+      "name": "KayKit Rock Outcrop",
+      "category": "Stone",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_3_A_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-rock-outcrop.glb",
+      "dimensionsMeters": [
+        8.3508,
+        7.5,
+        7.0512
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 84,
+      "boundsMin": [
+        -4.17538,
+        0,
+        -3.52562
+      ],
+      "boundsMax": [
+        4.17538,
+        7.5,
+        3.52562
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-rock-outcrop.glb",
+          "triangles": 84,
+          "preview": "game/captures/models/kaykit-rock-outcrop-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-rock-outcrop-lod0.png"
+    },
+    {
+      "id": "kaykit-rock-slab",
+      "name": "KayKit Broad Rock",
+      "category": "Stone",
+      "source": {
+        "name": "KayKit · Forest Nature Pack Free",
+        "url": "https://kaylousberg.itch.io/kaykit-forest",
+        "license": "CC0-1.0",
+        "notice": "KayKit_Forest_Nature_Pack_1.0_FREE/License.txt"
+      },
+      "original": "KayKit_Forest_Nature_Pack_1.0_FREE.zip!/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_2_D_Color1.gltf",
+      "originalSha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c",
+      "sourceObjects": [],
+      "model": "kaykit-rock-slab.glb",
+      "dimensionsMeters": [
+        5.8933,
+        6,
+        5.8933
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 108,
+      "boundsMin": [
+        -2.94665,
+        0,
+        -2.94665
+      ],
+      "boundsMax": [
+        2.94665,
+        6,
+        2.94665
+      ],
+      "materials": [
+        {
+          "name": "forest",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "forest_texture",
+          "mimeType": "image/png",
+          "bytes": 48679
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "kaykit-rock-slab.glb",
+          "triangles": 108,
+          "preview": "game/captures/models/kaykit-rock-slab-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/kaykit-rock-slab-lod0.png"
+    },
+    {
+      "id": "meadow-grass-fine",
+      "name": "Fine meadow grass",
+      "category": "Understory",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Grass_Wispy_Short.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "meadow-grass-fine.glb",
+      "dimensionsMeters": [
+        0.4071,
+        0.33,
+        0.3725
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 494,
+      "boundsMin": [
+        -0.20354,
+        0,
+        -0.18623
+      ],
+      "boundsMax": [
+        0.20354,
+        0.33,
+        0.18623
+      ],
+      "materials": [
+        {
+          "name": "Grass",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Grass",
+          "mimeType": "image/png",
+          "bytes": 33605
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "meadow-grass-fine.glb",
+          "triangles": 494,
+          "preview": "game/captures/models/meadow-grass-fine-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/meadow-grass-fine-lod0.png"
+    },
+    {
+      "id": "meadow-blossom-white",
+      "name": "White flower group",
+      "category": "Understory",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/FLOWER_01_WhiteCluster.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "meadow-blossom-white.glb",
+      "dimensionsMeters": [
+        0.7417,
+        0.48,
+        0.627
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 2280,
+      "boundsMin": [
+        -0.37083,
+        0,
+        -0.31352
+      ],
+      "boundsMax": [
+        0.37083,
+        0.48,
+        0.31352
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Leaf",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | Grass",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | White",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | Yellow",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "meadow-blossom-white.glb",
+          "triangles": 2280,
+          "preview": "game/captures/models/meadow-blossom-white-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/meadow-blossom-white-lod0.png"
+    },
+    {
+      "id": "meadow-blossom-blue",
+      "name": "Bluebell group",
+      "category": "Understory",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/FLOWER_04_BlueBells.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "meadow-blossom-blue.glb",
+      "dimensionsMeters": [
+        0.914,
+        0.56,
+        0.7861
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 936,
+      "boundsMin": [
+        -0.457,
+        0,
+        -0.39304
+      ],
+      "boundsMax": [
+        0.457,
+        0.56,
+        0.39304
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Leaf",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | Grass",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | Blue",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "meadow-blossom-blue.glb",
+          "triangles": 936,
+          "preview": "game/captures/models/meadow-blossom-blue-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/meadow-blossom-blue-lod0.png"
+    },
+    {
+      "id": "meadow-shore-grass",
+      "name": "Tall bankside grass",
+      "category": "Understory",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Grass_Wispy_Tall.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "meadow-shore-grass.glb",
+      "dimensionsMeters": [
+        0.8107,
+        0.88,
+        0.8389
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 622,
+      "boundsMin": [
+        -0.40533,
+        0,
+        -0.41945
+      ],
+      "boundsMax": [
+        0.40533,
+        0.88,
+        0.41945
+      ],
+      "materials": [
+        {
+          "name": "Grass",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "Grass",
+          "mimeType": "image/png",
+          "bytes": 33605
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "meadow-shore-grass.glb",
+          "triangles": 622,
+          "preview": "game/captures/models/meadow-shore-grass-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/meadow-shore-grass-lod0.png"
+    },
+    {
+      "id": "woodland-stump",
+      "name": "Woodland stump",
+      "category": "Understory",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/TREE_14_Stump.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "woodland-stump.glb",
+      "dimensionsMeters": [
+        1.4379,
+        0.66,
+        1.3023
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 294,
+      "boundsMin": [
+        -0.71894,
+        0,
+        -0.65114
+      ],
+      "boundsMax": [
+        0.71894,
+        0.66,
+        0.65114
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Bark",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | BarkLight",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | CutWood",
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "CENJI | HeartWood",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "woodland-stump.glb",
+          "triangles": 294,
+          "preview": "game/captures/models/woodland-stump-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/woodland-stump-lod0.png"
+    },
+    {
+      "id": "woodland-moss",
+      "name": "Woodland moss",
+      "category": "Understory",
+      "source": {
+        "name": "Cenji · Low Poly Nature & Forest Mega Pack",
+        "url": "https://cenjiyt.itch.io/low-poly-nature-forest-mega-pack",
+        "license": "Cenji Asset License",
+        "notice": "LICENSE.txt"
+      },
+      "original": "Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE.zip!/GLB/PLANT_11_MossPatch.glb",
+      "originalSha256": "66a903822aaad7cd961896b9d1d69cd3c40e6e2d7b82bbed0ead51c4db078531",
+      "sourceObjects": [],
+      "model": "woodland-moss.glb",
+      "dimensionsMeters": [
+        2.3009,
+        0.12,
+        1.7562
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 318,
+      "boundsMin": [
+        -1.15044,
+        0,
+        -0.87811
+      ],
+      "boundsMax": [
+        1.15044,
+        0.12,
+        0.87811
+      ],
+      "materials": [
+        {
+          "name": "CENJI | Moss",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [],
+      "lods": [
+        {
+          "level": 0,
+          "model": "woodland-moss.glb",
+          "triangles": 318,
+          "preview": "game/captures/models/woodland-moss-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/woodland-moss-lod0.png"
+    },
+    {
+      "id": "shore-pebbles",
+      "name": "Water-worn pebble",
+      "category": "Stone",
+      "source": {
+        "name": "Quaternius · Stylized Nature MegaKit Standard",
+        "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "license": "CC0-1.0",
+        "notice": "License_Standard.txt"
+      },
+      "original": "Stylized Nature MegaKit[Standard] (1).zip!/glTF/Pebble_Round_4.gltf",
+      "originalSha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "sourceObjects": [],
+      "model": "shore-pebbles.glb",
+      "dimensionsMeters": [
+        0.8992,
+        0.22,
+        1.0013
+      ],
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "triangles": 126,
+      "boundsMin": [
+        -0.44961,
+        0,
+        -0.50065
+      ],
+      "boundsMax": [
+        0.44961,
+        0.22,
+        0.50065
+      ],
+      "materials": [
+        {
+          "name": "PathRocks",
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": [
+        {
+          "name": "PathRocks_Diffuse",
+          "mimeType": "image/png",
+          "bytes": 811732
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "model": "shore-pebbles.glb",
+          "triangles": 126,
+          "preview": "game/captures/models/shore-pebbles-lod0.png"
+        }
+      ],
+      "collision": null,
+      "preview": "game/captures/models/shore-pebbles-lod0.png"
+    }
+  ]
+}

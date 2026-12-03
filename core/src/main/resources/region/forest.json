@@ -1,0 +1,457 @@
+{
+  "seed": 180426,
+  "study": [
+    1020,
+    680,
+    150
+  ],
+  "variants": {
+    "spruce": [
+      "kaykit-tree-4-a",
+      "kaykit-tree-4-b",
+      "kaykit-tree-4-c"
+    ],
+    "pine": [
+      "kaykit-tree-4-b",
+      "kaykit-tree-3-a",
+      "kaykit-tree-3-b",
+      "kaykit-tree-3-c"
+    ],
+    "birch": [
+      "birch"
+    ],
+    "broadleaf": [
+      "kaykit-tree-1-a",
+      "kaykit-tree-1-b",
+      "kaykit-tree-1-c",
+      "kaykit-tree-2-d",
+      "kaykit-tree-2-e"
+    ],
+    "young": [
+      "kaykit-tree-4-a",
+      "kaykit-tree-4-b"
+    ]
+  },
+  "types": {
+    "spruce": {
+      "density": 1.0,
+      "height": [
+        20,
+        32
+      ],
+      "species": [
+        "spruce",
+        "spruce",
+        "spruce",
+        "pine"
+      ]
+    },
+    "pine": {
+      "density": 0.86,
+      "height": [
+        19,
+        30
+      ],
+      "species": [
+        "pine",
+        "pine",
+        "pine",
+        "spruce"
+      ]
+    },
+    "birch": {
+      "density": 0.68,
+      "height": [
+        12,
+        24
+      ],
+      "species": [
+        "birch",
+        "birch",
+        "birch",
+        "broadleaf"
+      ]
+    },
+    "mixed": {
+      "density": 0.87,
+      "height": [
+        15,
+        26
+      ],
+      "species": [
+        "spruce",
+        "broadleaf",
+        "broadleaf",
+        "birch"
+      ]
+    },
+    "mountain": {
+      "density": 0.61,
+      "height": [
+        13,
+        26
+      ],
+      "species": [
+        "pine",
+        "spruce",
+        "spruce",
+        "pine"
+      ]
+    },
+    "riparian": {
+      "density": 0.64,
+      "height": [
+        12,
+        22
+      ],
+      "species": [
+        "birch",
+        "broadleaf",
+        "broadleaf",
+        "pine"
+      ]
+    }
+  },
+  "assignment": {
+    "west-pines": "spruce",
+    "north-pines": "spruce",
+    "ridge-pines": "mountain",
+    "canyon-pines": "mountain",
+    "south-pines": "pine",
+    "east-south-pines": "pine",
+    "east-mixed": "mixed",
+    "lake-birches": "birch",
+    "central-clearings": "mixed",
+    "lower-west-mixed": "mixed"
+  },
+  "extraStands": [
+    {
+      "id": "cascade-riparian",
+      "type": "riparian",
+      "ring": [
+        [
+          690,
+          858
+        ],
+        [
+          729,
+          835
+        ],
+        [
+          789,
+          867
+        ],
+        [
+          863,
+          921
+        ],
+        [
+          889,
+          954
+        ],
+        [
+          869,
+          970
+        ],
+        [
+          804,
+          950
+        ],
+        [
+          723,
+          900
+        ]
+      ]
+    },
+    {
+      "id": "bay-riparian",
+      "type": "riparian",
+      "ring": [
+        [
+          1206,
+          1903
+        ],
+        [
+          1254,
+          1920
+        ],
+        [
+          1337,
+          1946
+        ],
+        [
+          1388,
+          1970
+        ],
+        [
+          1421,
+          2001
+        ],
+        [
+          1394,
+          2025
+        ],
+        [
+          1348,
+          2011
+        ],
+        [
+          1223,
+          1983
+        ]
+      ]
+    },
+    {
+      "id": "r4-bank",
+      "type": "riparian",
+      "ring": [
+        [
+          648,
+          1394
+        ],
+        [
+          729,
+          1401
+        ],
+        [
+          797,
+          1385
+        ],
+        [
+          832,
+          1413
+        ],
+        [
+          850,
+          1485
+        ],
+        [
+          824,
+          1530
+        ],
+        [
+          765,
+          1508
+        ],
+        [
+          680,
+          1492
+        ]
+      ]
+    },
+    {
+      "id": "plateau-shelf",
+      "type": "mountain",
+      "ring": [
+        [
+          1481,
+          324
+        ],
+        [
+          1593,
+          337
+        ],
+        [
+          1638,
+          398
+        ],
+        [
+          1633,
+          489
+        ],
+        [
+          1602,
+          520
+        ],
+        [
+          1544,
+          509
+        ],
+        [
+          1504,
+          437
+        ]
+      ]
+    },
+    {
+      "id": "r9-northern-clearing",
+      "type": "mixed",
+      "ring": [
+        [
+          1990,
+          1106
+        ],
+        [
+          2097,
+          1053
+        ],
+        [
+          2228,
+          1060
+        ],
+        [
+          2320,
+          1118
+        ],
+        [
+          2350,
+          1255
+        ],
+        [
+          2290,
+          1319
+        ],
+        [
+          2097,
+          1314
+        ],
+        [
+          2029,
+          1238
+        ]
+      ]
+    },
+    {
+      "id": "western-highway-opener",
+      "type": "spruce",
+      "ring": [
+        [
+          291,
+          1281
+        ],
+        [
+          359,
+          1243
+        ],
+        [
+          457,
+          1240
+        ],
+        [
+          533,
+          1290
+        ],
+        [
+          554,
+          1370
+        ],
+        [
+          501,
+          1411
+        ],
+        [
+          436,
+          1410
+        ],
+        [
+          380,
+          1363
+        ],
+        [
+          322,
+          1372
+        ]
+      ]
+    }
+  ],
+  "glades": [
+    [
+      1068,
+      716,
+      15,
+      12
+    ],
+    [
+      969,
+      633,
+      18,
+      14
+    ],
+    [
+      935,
+      725,
+      12,
+      24
+    ],
+    [
+      1260,
+      771,
+      17,
+      28
+    ],
+    [
+      498,
+      999,
+      41,
+      20
+    ],
+    [
+      1340,
+      936,
+      28,
+      33
+    ],
+    [
+      1218,
+      2469,
+      36,
+      26
+    ],
+    [
+      2133,
+      1128,
+      23,
+      23
+    ],
+    [
+      1405,
+      677,
+      27,
+      17
+    ],
+    [
+      572,
+      1367,
+      31,
+      20
+    ],
+    [
+      1582,
+      1162,
+      39,
+      25
+    ],
+    [
+      337,
+      1882,
+      30,
+      27
+    ]
+  ],
+  "placement": {
+    "spacing": {
+      "trunkGap": 1.5,
+      "crownMultiplier": 1.5,
+      "densityRelief": 0.7
+    },
+    "indexCell": 12,
+    "patchSide": 27,
+    "adultAttemptsPerSquareMeter": 0.19,
+    "saplingGroupChance": 0.52,
+    "saplingAttempts": 13,
+    "walkWaypoints": [
+      [
+        1002,
+        746
+      ],
+      [
+        1019,
+        696
+      ],
+      [
+        1042,
+        612
+      ]
+    ]
+  }
+}

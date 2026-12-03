@@ -1,0 +1,82 @@
+[
+  {
+    "style": "baseline",
+    "part": "frame-ext-door",
+    "openingMeters": [
+      1,
+      2.1
+    ],
+    "clearRays": 961,
+    "rays": 961
+  },
+  {
+    "style": "baseline",
+    "part": "frame-ext-garage",
+    "openingMeters": [
+      3,
+      2.5
+    ],
+    "clearRays": 961,
+    "rays": 961
+  },
+  {
+    "style": "soft",
+    "part": "frame-ext-door",
+    "openingMeters": [
+      1,
+      2.1
+    ],
+    "clearRays": 961,
+    "rays": 961
+  },
+  {
+    "style": "soft",
+    "part": "frame-ext-garage",
+    "openingMeters": [
+      3,
+      2.5
+    ],
+    "clearRays": 961,
+    "rays": 961
+  },
+  {
+    "style": "chunky",
+    "part": "frame-ext-door",
+    "openingMeters": [
+      1,
+      2.1
+    ],
+    "clearRays": 961,
+    "rays": 961
+  },
+  {
+    "style": "chunky",
+    "part": "frame-ext-garage",
+    "openingMeters": [
+      3,
+      2.5
+    ],
+    "clearRays": 961,
+    "rays": 961
+  },
+  {
+    "style": "cartoon",
+    "part": "frame-ext-door",
+    "openingMeters": [
+      1,
+      2.1
+    ],
+    "clearRays": 961,
+    "rays": 961
+  },
+  {
+    "style": "cartoon",
+    "part": "frame-ext-garage",
+    "openingMeters": [
+      3,
+      2.5
+    ],
+    "clearRays": 961,
+    "rays": 961
+  }
+]

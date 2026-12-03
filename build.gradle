@@ -1,0 +1,24 @@
+allprojects {
+    group = 'village'
+    version = '0.1.0-dev'
+    repositories {
+        mavenCentral()
+        maven {
+            url = uri('https://jitpack.io')
+            content { includeGroup 'com.github.mgsx-dev.gdx-gltf' }
+        }
+    }
+}
+
+ext.gdxVersion = '1.13.1'
+ext.junitVersion = '5.12.2'
+
+subprojects {
+    apply plugin: 'java-library'
+    java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = 21
+    }
+    tasks.withType(Test).configureEach { useJUnitPlatform() }
+}

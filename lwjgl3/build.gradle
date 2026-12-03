@@ -1,0 +1,103 @@
+plugins { id 'application' }
+application { mainClass = 'village.desktop.DesktopLauncher' }
+
+dependencies {
+    implementation project(':core')
+    implementation "com.badlogicgames.gdx:gdx-backend-lwjgl3:${rootProject.gdxVersion}"
+    runtimeOnly "com.badlogicgames.gdx:gdx-platform:${rootProject.gdxVersion}:natives-desktop"
+}
+
+def projectRoot = rootProject.projectDir
+def java21 = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+tasks.named('run', JavaExec) {
+    workingDir = projectRoot
+    javaLauncher = java21
+    if (System.getProperty('os.name').toLowerCase(Locale.ROOT).contains('mac')) {
+        jvmArgs '-XstartOnFirstThread'
+    }
+}
+
+def captureTask = { String taskName, String summary, List<String> options ->
+    tasks.register(taskName, JavaExec) {
+        group = 'verification'
+        description = summary
+        classpath = sourceSets.main.runtimeClasspath
+        mainClass = application.mainClass
+        workingDir = projectRoot
+        javaLauncher = java21
+        args options
+        if (System.getProperty('os.name').toLowerCase(Locale.ROOT).contains('mac')) {
+            jvmArgs '-XstartOnFirstThread'
+        }
+    }
+}
+
+captureTask('captureGallery', 'Capture the six Asset Gallery categories.', ['--capture=game/captures'])
+captureTask('captureModels', 'Check and capture every prepared GLB and LOD in its own view.',
+    ['--model-details', '--capture=game/captures/models'])
+captureTask('captureNature', 'Capture the ten fixed Nature Prototype views at 1280 × 720.',
+    ['--scene=nature', '--capture=game/captures'])
+captureTask('captureRegion', 'Capture the fixed master-plan review views at 1280 × 720.',
+    ['--scene=region', '--geology-baseline', '--capture=game/captures/forest-spacing/region-low'])
+captureTask('verifyRegionRoutes', 'Run all three review routes and capture moving frame metrics.',
+    ['--scene=region', '--geology-baseline', '--region-tours', '--capture=game/captures/forest-spacing/region-low'])
+captureTask('captureForestStudy', 'Capture the six forest and scale views on High.',
+    ['--scene=region', '--forest-study', '--quality=high', '--capture=game/captures/forest-spacing/study-high'])
+captureTask('verifyForestWalk', 'Replay the control forest route using the eye-level controller.',
+    ['--scene=region', '--forest-study', '--region-tours', '--quality=high', '--capture=game/captures/forest-spacing/study-high'])
+captureTask('captureCliffStudy', 'Capture the canyon cliff from five fixed cameras on High.',
+    ['--scene=region', '--cliff-study', '--cliff-preset=original', '--quality=high', '--capture=game/captures/cliff-study/high'])
+captureTask('compareCliffStudy', 'Capture the original canyon from the same five cameras.',
+    ['--scene=region', '--cliff-study', '--cliff-baseline', '--quality=high', '--capture=game/captures/cliff-study/baseline'])
+captureTask('captureCliffDebug', 'Capture cliff guides, module bounds and collision.',
+    ['--scene=region', '--cliff-study', '--cliff-preset=original', '--cliff-debug', '--view=cliff-overview', '--quality=high',
+     '--capture=game/captures/cliff-study/debug'])
+
+def cliffPresets = new groovy.json.JsonSlurper().parse(rootProject.file('core/src/main/resources/region/cliff-presets.json'))
+def cliffCaptures = cliffPresets.keySet().collect { preset ->
+    def taskName = 'captureCliff' + preset.split('-').collect { it.capitalize() }.join()
+    captureTask(taskName, "Capture the ${preset} cliff preset.", ['--scene=region', '--cliff-study',
+        "--cliff-preset=${preset}".toString(), '--quality=high', "--capture=game/captures/cliff-presets/${preset}".toString()])
+    taskName
+}
+tasks.register('captureCliffPresets') {
+    group = 'verification'
+    description = 'Capture the six cliff presets in the game client.'
+    dependsOn cliffCaptures
+}
+captureTask('compareRegionGeology', 'Capture the original region from the geology review cameras.',
+    ['--scene=region', '--geology-review', '--geology-baseline', '--quality=high', '--capture=game/captures/regional-cliffs/before'])
+captureTask('captureRegionGeology', 'Capture the integrated geology using the region review cameras.',
+    ['--scene=region', '--geology-review', '--quality=high', '--capture=game/captures/regional-cliffs/high'])
+captureTask('captureRegionGeologyLow', 'Capture the integrated geology on Low.',
+    ['--scene=region', '--geology-review', '--quality=low', '--capture=game/captures/regional-cliffs/low'])
+captureTask('captureRockSupport', 'Capture contact samples, gaps and embed depth at the base of the cliff.',
+    ['--scene=region', '--geology-review', '--geology-debug', '--view=geology-foot', '--quality=high',
+     '--capture=game/captures/regional-cliffs/support'])
+captureTask('captureTerrain', 'Capture the current landscape with vegetation on High.',
+    ['--scene=region', '--terrain-review', '--quality=high', '--capture=game/captures/landscape/vegetated'])
+captureTask('captureTerrainBare', 'Capture the same landscape at the same camera positions without vegetation.',
+    ['--scene=region', '--terrain-review', '--bare-terrain', '--quality=high', '--capture=game/captures/landscape/bare'])
+captureTask('profileTerrain', 'Measure the vegetated landscape on Low at 1280 × 720.',
+    ['--scene=region', '--terrain-review', '--quality=low', '--capture=game/captures/landscape/low'])
+captureTask('captureEnvironmentArt', 'Capture the three Environment Art plots on High.',
+    ['--scene=region', '--environment-art', '--quality=high', '--capture=game/captures/environment-art/high'])
+captureTask('compareEnvironmentArt', 'Capture the baseline from the same Environment Art cameras on High.',
+    ['--scene=region', '--art-baseline', '--quality=high', '--capture=game/captures/environment-art/before-high'])
+captureTask('profileEnvironmentArt', 'Capture and profile the three Environment Art plots on Low.',
+    ['--scene=region', '--environment-art', '--quality=low', '--capture=game/captures/environment-art/low'])
+captureTask('profileEnvironmentBaseline', 'Compare Environment Art performance on the same cameras with Low quality.',
+    ['--scene=region', '--art-baseline', '--quality=low', '--capture=game/captures/environment-art/before-low'])
+
+captureTask('runBuildingKit', 'Open the interactive Building Kit Lab.', ['--scene=building'])
+captureTask('captureBuildingKit', 'Render the three building plans, interiors and customization proof.',
+    ['--scene=building', '--capture=game/captures/building-kit'])
+captureTask('captureBuildingModules', 'Render every component at its authored scale.',
+    ['--scene=building', '--view=module-gallery', '--size=800x500', '--capture=build/building-modules'])
+captureTask('runBuildingModules', 'Browse all component models within the Building Kit Lab.',
+    ['--scene=building', '--view=module-gallery'])
+
+captureTask('runBuildingArt', 'Review the three Building Kit art presets.',
+    ['--scene=building-art', '--quality=high'])
+captureTask('captureBuildingArt', 'Capture matched architectural presets, interiors and opening details.',
+    ['--scene=building-art', '--quality=high', '--size=1440x810', '--capture=game/captures/building-art'])

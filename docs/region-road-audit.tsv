@@ -1,0 +1,30 @@
+road	length_m	width_m	max_grade_pct	min_radius_m	unbridged_water_m	max_ground_above_road_m	min_wet_clearance_m
+valley-highway	3178.6	8.0	3.95	42.0	0.0	0.00	5.14
+east-loop	979.1	6.5	3.07	30.0	0.0	0.00	
+west-bank	1357.1	5.5	6.93	21.0	0.0	0.00	
+r5-access	260.6	4.5	7.60	15.0	0.0	0.00	
+r4-access	126.4	4.5	10.81	15.0	0.0	0.00	
+r3-access	248.0	4.5	8.46	15.0	0.0	0.00	
+north-bank	375.1	5.5	12.62	21.0	0.0	0.00	
+r8-loop	266.2	4.5	4.25	15.0	0.0	0.00	
+forest-climb	1897.1	5.5	12.93	21.0	0.0	0.00	
+r7-access	104.0	4.5	7.02	15.0	0.0	0.00	
+r6-access	290.1	4.5	9.08	15.0	0.0	0.00	
+terrace-drive	752.5	5.5	12.29	21.0	0.0	0.00	
+lookout-access	422.4	4.5	11.35	15.0	0.0	0.00	
+r10-access	827.0	5.5	8.82	21.0	0.0	0.00	
+hub-access	996.4	6.5	2.35	30.0	0.0	0.00	
+depot-access	785.1	6.5	3.46	30.0	0.0	0.00	
+workshop-quarry	951.1	6.5	9.81	30.0	0.0	0.00	
+field-panorama	1090.9	5.5	11.89	21.0	0.0	0.00	
+east-shore-access	277.9	4.5	8.23	15.0	0.0	0.00	
+west-shore-access	73.6	4.5	1.46	15.0	0.0	0.00	
+r9-access	184.9	4.5	10.52	15.0	0.0	0.00	18.46
+meadow-access	403.6	5.5	5.96	21.0	0.0	0.00	
+picnic-access	499.6	5.5	2.39	21.0	0.0	0.00	
+camp-trail	553.2	2.5	5.71	10.0	0.0	0.00	
+panorama-trail	484.6	2.5	29.83	10.0	0.0	0.00	
+west-footbridge	313.5	2.5	5.84	10.0	0.0	0.00	10.08
+b2-service	189.2	6.5	3.99	30.0	0.0	0.00	
+b4-service	149.7	6.5	7.71	30.0	0.0	0.00	
+field-service	242.8	5.5	2.52	21.0	0.0	0.00	

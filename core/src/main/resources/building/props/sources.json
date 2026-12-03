@@ -1,0 +1,386 @@
+[
+  {
+    "id": "armchair",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [
+      {
+        "min": [
+          -0.70585,
+          0.0,
+          -0.62742
+        ],
+        "max": [
+          0.70585,
+          0.96,
+          0.62742
+        ]
+      }
+    ],
+    "dimensions": [
+      1.4117,
+      0.96,
+      1.25484
+    ],
+    "socket": "floor",
+    "input": "game/assets/processed/armchair.glb",
+    "heightMeters": 0.96,
+    "source": {
+      "name": "KayKit · Furniture Bits",
+      "url": "https://kaylousberg.itch.io/furniture-bits",
+      "license": "CC0-1.0",
+      "notice": "KayKit_Furniture_Bits_1.0_FREE/License.txt"
+    },
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "kitchen-counter",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [
+      {
+        "min": [
+          -0.45,
+          0.0,
+          -0.23443
+        ],
+        "max": [
+          0.45,
+          0.9,
+          0.23443
+        ]
+      }
+    ],
+    "dimensions": [
+      0.9,
+      0.9,
+      0.46886
+    ],
+    "socket": "floor",
+    "input": "game/assets/processed/kitchen-counter.glb",
+    "heightMeters": 0.9,
+    "source": {
+      "name": "KayKit · Restaurant Bits",
+      "url": "https://kaylousberg.itch.io/restaurant-bits",
+      "license": "CC0-1.0",
+      "notice": "KayKit_Restaurant_Bits_1.0_FREE/License.txt"
+    },
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "floor-lamp",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [
+      {
+        "min": [
+          -0.14674,
+          0.0,
+          -0.16944
+        ],
+        "max": [
+          0.14674,
+          1.66,
+          0.16944
+        ]
+      }
+    ],
+    "dimensions": [
+      0.29347,
+      1.66,
+      0.33887
+    ],
+    "socket": "floor",
+    "input": "game/assets/processed/floor-lamp.glb",
+    "heightMeters": 1.66,
+    "source": {
+      "name": "Kenney · Furniture Kit",
+      "url": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0-1.0",
+      "notice": "License.txt"
+    },
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "scale-car",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [
+      {
+        "min": [
+          -0.87455,
+          0.0,
+          -1.91727
+        ],
+        "max": [
+          0.87455,
+          1.48,
+          1.91727
+        ]
+      }
+    ],
+    "dimensions": [
+      1.74909,
+      1.48,
+      3.83455
+    ],
+    "socket": "floor",
+    "input": "game/assets/processed/scale-car.glb",
+    "heightMeters": 1.48,
+    "source": {
+      "name": "Kenney · Car Kit (local library mirror)",
+      "url": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "notice": null
+    },
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "chair",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [
+      {
+        "min": [
+          -0.28907,
+          0.0,
+          -0.32574
+        ],
+        "max": [
+          0.28907,
+          0.97,
+          0.32574
+        ]
+      }
+    ],
+    "dimensions": [
+      0.57815,
+      0.97,
+      0.65148
+    ],
+    "socket": "floor",
+    "input": "game/assets/unpacked/KayKit_Furniture_Bits_1.0_FREE-e6d75f34c5545486/KayKit_Furniture_Bits_1.0_FREE/Assets/gltf/chair_A.gltf",
+    "heightMeters": 0.97,
+    "source": "KayKit · Furniture Bits",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "dining-table",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [
+      {
+        "min": [
+          -1.14,
+          0.0,
+          -0.76
+        ],
+        "max": [
+          1.14,
+          0.76,
+          0.76
+        ]
+      }
+    ],
+    "dimensions": [
+      2.28,
+      0.76,
+      1.52
+    ],
+    "socket": "floor",
+    "input": "game/assets/unpacked/KayKit_Furniture_Bits_1.0_FREE-e6d75f34c5545486/KayKit_Furniture_Bits_1.0_FREE/Assets/gltf/table_medium_long.gltf",
+    "heightMeters": 0.76,
+    "source": "KayKit · Furniture Bits",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "yard-bench",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [
+      {
+        "min": [
+          -0.89877,
+          0.0,
+          -0.35533
+        ],
+        "max": [
+          0.89877,
+          1.02,
+          0.35533
+        ]
+      }
+    ],
+    "dimensions": [
+      1.79754,
+      1.02,
+      0.71066
+    ],
+    "socket": "floor",
+    "input": "game/assets/unpacked/Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE-66a903822aaad7cd/GLB/PROP_10_WoodenBench.glb",
+    "heightMeters": 1.02,
+    "source": "Cenji · Low Poly Nature & Forest Mega Pack",
+    "license": "Cenji Asset License"
+  },
+  {
+    "id": "garden-lantern",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [
+      {
+        "min": [
+          -0.48306,
+          0.0,
+          -0.18713
+        ],
+        "max": [
+          0.48306,
+          2.35,
+          0.18713
+        ]
+      }
+    ],
+    "dimensions": [
+      0.96611,
+      2.35,
+      0.37426
+    ],
+    "socket": "floor",
+    "input": "game/assets/unpacked/Cenji_LowPoly_Nature_Forest_Mega_Pack_FREE-66a903822aaad7cd/GLB/PROP_12_LanternPost.glb",
+    "heightMeters": 2.35,
+    "source": "Cenji · Low Poly Nature & Forest Mega Pack",
+    "license": "Cenji Asset License"
+  },
+  {
+    "id": "rug",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [],
+    "dimensions": [
+      2.4,
+      0.08,
+      1.6
+    ],
+    "socket": "floor",
+    "input": "game/assets/unpacked/KayKit_Furniture_Bits_1.0_FREE-e6d75f34c5545486/KayKit_Furniture_Bits_1.0_FREE/Assets/gltf/rug_rectangle_stripes_A.gltf",
+    "heightMeters": 0.08,
+    "source": "KayKit · Furniture Bits",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "cabinet",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [
+      {
+        "min": [
+          -0.98,
+          0.0,
+          -0.49076
+        ],
+        "max": [
+          0.98,
+          0.98,
+          0.49076
+        ]
+      }
+    ],
+    "dimensions": [
+      1.96,
+      0.98,
+      0.98153
+    ],
+    "socket": "floor",
+    "input": "game/assets/unpacked/KayKit_Furniture_Bits_1.0_FREE-e6d75f34c5545486/KayKit_Furniture_Bits_1.0_FREE/Assets/gltf/cabinet_medium.gltf",
+    "heightMeters": 0.98,
+    "source": "KayKit · Furniture Bits",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "potted-plant",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [],
+    "dimensions": [
+      0.22048,
+      0.68,
+      0.25105
+    ],
+    "socket": "floor",
+    "input": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/pottedPlant.glb",
+    "heightMeters": 0.68,
+    "source": "Kenney · Furniture Kit",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "picture",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [],
+    "dimensions": [
+      0.42,
+      0.54,
+      0.12
+    ],
+    "socket": "wall",
+    "input": "game/assets/unpacked/KayKit_Furniture_Bits_1.0_FREE-e6d75f34c5545486/KayKit_Furniture_Bits_1.0_FREE/Assets/gltf/pictureframe_medium.gltf",
+    "heightMeters": 0.54,
+    "source": "KayKit · Furniture Bits",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "table-lamp",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "collision": [],
+    "dimensions": [
+      0.45025,
+      0.46,
+      0.45025
+    ],
+    "socket": "shelf",
+    "input": "game/assets/unpacked/KayKit_Furniture_Bits_1.0_FREE-e6d75f34c5545486/KayKit_Furniture_Bits_1.0_FREE/Assets/gltf/lamp_table.gltf",
+    "heightMeters": 0.46,
+    "source": "KayKit · Furniture Bits",
+    "license": "CC0-1.0"
+  }
+]

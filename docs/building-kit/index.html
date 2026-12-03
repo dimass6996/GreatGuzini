@@ -1,0 +1,1826 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VILLAGE Building Kit — модули</title>
+<style>
+:root {color-scheme:light;--text:#242a23;--dim:#4d5a50;--accent:#37583e;--line:#cbd2c8;--bg:#f4f3ec;--white:#fffefa}
+* {box-sizing:border-box} body {font:15px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--text);margin:0}
+main {max-width:1450px;margin:auto;padding:36px clamp(15px,4vw,58px)} h1 {font-size:clamp(28px,5vw,47px);letter-spacing:-.04em;margin:0 0 7px;line-height:1.04}
+p {margin:5px 0;color:var(--dim)} nav {display:flex;flex-wrap:wrap;gap:8px 23px;margin:17px 0 21px} a {color:var(--accent);text-underline-offset:3px}
+.filter {display:grid;grid-template-columns:1.5fr 1fr;gap:12px;padding:12px 0;border-block:1px solid var(--line);margin:20px 0 12px}
+label {font-weight:650} input,select {width:100%;margin-top:4px;padding:9px 10px;font:inherit;background:var(--white);border:1px solid var(--line);border-radius:5px;color:var(--text)}
+:focus-visible {outline:2px solid #347653;outline-offset:3px} .grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:15px;align-items:start}
+article {border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--white);min-width:0} article:target {outline:3px solid #347653}
+img {width:100%;height:auto;display:block;background:#d7dfca} .data {padding:12px 14px} h2 {font-size:17px;margin:0;overflow-wrap:anywhere}
+details {border-top:1px solid var(--line);padding-top:8px;margin-top:8px} summary {cursor:pointer;color:var(--accent);font-weight:650}
+dt {margin-top:7px;font-weight:650} dd {margin:0;overflow-wrap:anywhere;color:var(--dim)} #count {margin:10px 0 13px}
+@media(max-width:600px) {.filter {grid-template-columns:1fr}}
+</style></head>
+<body><main><h1>VILLAGE Building Kit</h1>
+<p>Компоненты в одинаковом освещении из Building Kit Lab. Размеры в метрах даны в порядке ширина × высота × глубина.</p>
+<nav aria-label="Материалы обзора">
+<a href="../../BUILDING_KIT.md">Руководство и кадры домов</a>
+<a href="../../BUILDING_SPEC.md">Размерный стандарт</a>
+<a href="../../core/src/main/resources/building/kit.json">Каталог JSON</a>
+<a href="../../game/captures/building-kit/10-kit-parts.png">Стыковка модулей в Lab</a>
+</nav>
+<div class="filter"><label>Поиск <input id="query" type="search" placeholder="Например, wall-ext, trim или garage"></label>
+<label>Тип <select id="type"><option value="">Все типы</option><option value="FOUNDATION">Фундаменты · 36</option><option value="WALL">Стены · 16</option><option value="CORNER">Углы · 2</option><option value="FRAME">Рамы и коробки · 6</option><option value="LEAF">Створки · 3</option><option value="SLAB">Плиты перекрытий · 25</option><option value="STAIR">Лестницы · 3</option><option value="ROOF">Кровля · 45</option><option value="GABLE">Фронтоны · 23</option><option value="COLUMN">Колонны · 2</option><option value="RAIL">Перила · 3</option><option value="TRIM">Отделочные элементы · 14</option></select></label></div>
+<p id="count" aria-live="polite">Модулей · 178</p>
+<div class="grid"><article id="wall-ext-window" data-type="WALL" data-search="wall-ext-window Стены trim, wallExterior, wallInterior">
+<a href="renders/wall-ext-window.webp"><img width="440" height="275" alt="wall-ext-window · VILLAGE Building Kit" src="renders/wall-ext-window.webp" loading="eager"></a>
+<div class="data"><h2>wall-ext-window</h2><p>Стены · 2 × 2,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>3 · ext-wall, opening-ext-window</dd>
+<dt>Геометрия</dt><dd>264 треуг. · v1 · 4 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-ext-window.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-ext-garage" data-type="WALL" data-search="wall-ext-garage Стены trim, wallExterior, wallInterior">
+<a href="renders/wall-ext-garage.webp"><img width="440" height="275" alt="wall-ext-garage · VILLAGE Building Kit" src="renders/wall-ext-garage.webp" loading="eager"></a>
+<div class="data"><h2>wall-ext-garage</h2><p>Стены · 4 × 2,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>3 · ext-wall, opening-ext-garage</dd>
+<dt>Геометрия</dt><dd>360 треуг. · v1 · 3 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-ext-garage.glb">Открыть GLB</a></details></div>
+</article>
+<article id="corner-ext" data-type="CORNER" data-search="corner-ext Углы wallExterior, wallInterior">
+<a href="renders/corner-ext.webp"><img width="440" height="275" alt="corner-ext · VILLAGE Building Kit" src="renders/corner-ext.webp" loading="eager"></a>
+<div class="data"><h2>corner-ext</h2><p>Углы · 0,5 × 2,75 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · ext-wall</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 2 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/corner-ext.glb">Открыть GLB</a></details></div>
+</article>
+<article id="frame-ext-panorama" data-type="FRAME" data-search="frame-ext-panorama Рамы и коробки glass, metal, windowFrame">
+<a href="renders/frame-ext-panorama.webp"><img width="440" height="275" alt="frame-ext-panorama · VILLAGE Building Kit" src="renders/frame-ext-panorama.webp" loading="eager"></a>
+<div class="data"><h2>frame-ext-panorama</h2><p>Рамы и коробки · 3,54 × 2,27 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>glass, metal, windowFrame</dd>
+<dt>Разъёмы</dt><dd>1 · opening-ext-panorama</dd>
+<dt>Геометрия</dt><dd>768 треуг. · v1 · 7 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/frame-ext-panorama.glb">Открыть GLB</a></details></div>
+</article>
+<article id="stairs-straight" data-type="STAIR" data-search="stairs-straight Лестницы floor, trim, wallInterior">
+<a href="renders/stairs-straight.webp"><img width="440" height="275" alt="stairs-straight · VILLAGE Building Kit" src="renders/stairs-straight.webp" loading="eager"></a>
+<div class="data"><h2>stairs-straight</h2><p>Лестницы · 1,25 × 3 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>floor, trim, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · stair-entry, stair-landing</dd>
+<dt>Геометрия</dt><dd>2,364 треуг. · v1 · 16 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/stairs-straight.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-gable-2-5" data-type="ROOF" data-search="roof-gable-2-5 Кровля ceiling, metal, roof, trim">
+<a href="renders/roof-gable-2-5.webp"><img width="440" height="275" alt="roof-gable-2-5 · VILLAGE Building Kit" src="renders/roof-gable-2-5.webp" loading="eager"></a>
+<div class="data"><h2>roof-gable-2-5</h2><p>Кровля · 2 × 3,36 × 10,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · gable-5</dd>
+<dt>Геометрия</dt><dd>256 треуг. · v1 · 34 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-gable-2-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-2-1" data-type="FOUNDATION" data-search="foundation-2-1 Фундаменты foundation, trim">
+<a href="renders/foundation-2-1.webp"><img width="440" height="275" alt="foundation-2-1 · VILLAGE Building Kit" src="renders/foundation-2-1.webp" loading="eager"></a>
+<div class="data"><h2>foundation-2-1</h2><p>Фундаменты · 2 × 1 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-2-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="leaf-garage" data-type="LEAF" data-search="leaf-garage Створки door, metal">
+<a href="renders/leaf-garage.webp"><img width="440" height="275" alt="leaf-garage · VILLAGE Building Kit" src="renders/leaf-garage.webp" loading="eager"></a>
+<div class="data"><h2>leaf-garage</h2><p>Створки · 2,985 × 2,485 × 0,175 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>door, metal</dd>
+<dt>Разъёмы</dt><dd>1 · leaf-garage</dd>
+<dt>Геометрия</dt><dd>756 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/leaf-garage.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-2-5" data-type="ROOF" data-search="roof-shed-2-5 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-2-5.webp"><img width="440" height="275" alt="roof-shed-2-5 · VILLAGE Building Kit" src="renders/roof-shed-2-5.webp" loading="eager"></a>
+<div class="data"><h2>roof-shed-2-5</h2><p>Кровля · 2 × 0,93 × 5,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-5</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 17 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-2-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-3-3" data-type="ROOF" data-search="roof-flat-3-3 Кровля ceiling, roof">
+<a href="renders/roof-flat-3-3.webp"><img width="440" height="275" alt="roof-flat-3-3 · VILLAGE Building Kit" src="renders/roof-flat-3-3.webp" loading="eager"></a>
+<div class="data"><h2>roof-flat-3-3</h2><p>Кровля · 3 × 0,2 × 3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-3-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-half-half" data-type="FOUNDATION" data-search="foundation-half-half Фундаменты foundation, trim">
+<a href="renders/foundation-half-half.webp"><img width="440" height="275" alt="foundation-half-half · VILLAGE Building Kit" src="renders/foundation-half-half.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-half-half</h2><p>Фундаменты · 0,5 × 0,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-half-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-half-1" data-type="FOUNDATION" data-search="foundation-half-1 Фундаменты foundation, trim">
+<a href="renders/foundation-half-1.webp"><img width="440" height="275" alt="foundation-half-1 · VILLAGE Building Kit" src="renders/foundation-half-1.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-half-1</h2><p>Фундаменты · 0,5 × 1 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-half-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-half-1h" data-type="FOUNDATION" data-search="foundation-half-1h Фундаменты foundation, trim">
+<a href="renders/foundation-half-1h.webp"><img width="440" height="275" alt="foundation-half-1h · VILLAGE Building Kit" src="renders/foundation-half-1h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-half-1h</h2><p>Фундаменты · 0,5 × 1,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-half-1h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-half-2" data-type="FOUNDATION" data-search="foundation-half-2 Фундаменты foundation, trim">
+<a href="renders/foundation-half-2.webp"><img width="440" height="275" alt="foundation-half-2 · VILLAGE Building Kit" src="renders/foundation-half-2.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-half-2</h2><p>Фундаменты · 0,5 × 2 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-half-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-half-2h" data-type="FOUNDATION" data-search="foundation-half-2h Фундаменты foundation, trim">
+<a href="renders/foundation-half-2h.webp"><img width="440" height="275" alt="foundation-half-2h · VILLAGE Building Kit" src="renders/foundation-half-2h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-half-2h</h2><p>Фундаменты · 0,5 × 2,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-half-2h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-half-3" data-type="FOUNDATION" data-search="foundation-half-3 Фундаменты foundation, trim">
+<a href="renders/foundation-half-3.webp"><img width="440" height="275" alt="foundation-half-3 · VILLAGE Building Kit" src="renders/foundation-half-3.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-half-3</h2><p>Фундаменты · 0,5 × 3 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-half-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-1-half" data-type="FOUNDATION" data-search="foundation-1-half Фундаменты foundation, trim">
+<a href="renders/foundation-1-half.webp"><img width="440" height="275" alt="foundation-1-half · VILLAGE Building Kit" src="renders/foundation-1-half.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-1-half</h2><p>Фундаменты · 1 × 0,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-1-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-1-1" data-type="FOUNDATION" data-search="foundation-1-1 Фундаменты foundation, trim">
+<a href="renders/foundation-1-1.webp"><img width="440" height="275" alt="foundation-1-1 · VILLAGE Building Kit" src="renders/foundation-1-1.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-1-1</h2><p>Фундаменты · 1 × 1 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-1-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-1-1h" data-type="FOUNDATION" data-search="foundation-1-1h Фундаменты foundation, trim">
+<a href="renders/foundation-1-1h.webp"><img width="440" height="275" alt="foundation-1-1h · VILLAGE Building Kit" src="renders/foundation-1-1h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-1-1h</h2><p>Фундаменты · 1 × 1,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-1-1h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-1-2" data-type="FOUNDATION" data-search="foundation-1-2 Фундаменты foundation, trim">
+<a href="renders/foundation-1-2.webp"><img width="440" height="275" alt="foundation-1-2 · VILLAGE Building Kit" src="renders/foundation-1-2.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-1-2</h2><p>Фундаменты · 1 × 2 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-1-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-1-2h" data-type="FOUNDATION" data-search="foundation-1-2h Фундаменты foundation, trim">
+<a href="renders/foundation-1-2h.webp"><img width="440" height="275" alt="foundation-1-2h · VILLAGE Building Kit" src="renders/foundation-1-2h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-1-2h</h2><p>Фундаменты · 1 × 2,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-1-2h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-1-3" data-type="FOUNDATION" data-search="foundation-1-3 Фундаменты foundation, trim">
+<a href="renders/foundation-1-3.webp"><img width="440" height="275" alt="foundation-1-3 · VILLAGE Building Kit" src="renders/foundation-1-3.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-1-3</h2><p>Фундаменты · 1 × 3 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-1-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-2-half" data-type="FOUNDATION" data-search="foundation-2-half Фундаменты foundation, trim">
+<a href="renders/foundation-2-half.webp"><img width="440" height="275" alt="foundation-2-half · VILLAGE Building Kit" src="renders/foundation-2-half.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-2-half</h2><p>Фундаменты · 2 × 0,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-2-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-2-1h" data-type="FOUNDATION" data-search="foundation-2-1h Фундаменты foundation, trim">
+<a href="renders/foundation-2-1h.webp"><img width="440" height="275" alt="foundation-2-1h · VILLAGE Building Kit" src="renders/foundation-2-1h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-2-1h</h2><p>Фундаменты · 2 × 1,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-2-1h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-2-2" data-type="FOUNDATION" data-search="foundation-2-2 Фундаменты foundation, trim">
+<a href="renders/foundation-2-2.webp"><img width="440" height="275" alt="foundation-2-2 · VILLAGE Building Kit" src="renders/foundation-2-2.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-2-2</h2><p>Фундаменты · 2 × 2 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-2-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-2-2h" data-type="FOUNDATION" data-search="foundation-2-2h Фундаменты foundation, trim">
+<a href="renders/foundation-2-2h.webp"><img width="440" height="275" alt="foundation-2-2h · VILLAGE Building Kit" src="renders/foundation-2-2h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-2-2h</h2><p>Фундаменты · 2 × 2,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-2-2h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-2-3" data-type="FOUNDATION" data-search="foundation-2-3 Фундаменты foundation, trim">
+<a href="renders/foundation-2-3.webp"><img width="440" height="275" alt="foundation-2-3 · VILLAGE Building Kit" src="renders/foundation-2-3.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-2-3</h2><p>Фундаменты · 2 × 3 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-2-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-4-half" data-type="FOUNDATION" data-search="foundation-4-half Фундаменты foundation, trim">
+<a href="renders/foundation-4-half.webp"><img width="440" height="275" alt="foundation-4-half · VILLAGE Building Kit" src="renders/foundation-4-half.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-4-half</h2><p>Фундаменты · 4 × 0,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-4-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-4-1" data-type="FOUNDATION" data-search="foundation-4-1 Фундаменты foundation, trim">
+<a href="renders/foundation-4-1.webp"><img width="440" height="275" alt="foundation-4-1 · VILLAGE Building Kit" src="renders/foundation-4-1.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-4-1</h2><p>Фундаменты · 4 × 1 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-4-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-4-1h" data-type="FOUNDATION" data-search="foundation-4-1h Фундаменты foundation, trim">
+<a href="renders/foundation-4-1h.webp"><img width="440" height="275" alt="foundation-4-1h · VILLAGE Building Kit" src="renders/foundation-4-1h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-4-1h</h2><p>Фундаменты · 4 × 1,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-4-1h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-4-2" data-type="FOUNDATION" data-search="foundation-4-2 Фундаменты foundation, trim">
+<a href="renders/foundation-4-2.webp"><img width="440" height="275" alt="foundation-4-2 · VILLAGE Building Kit" src="renders/foundation-4-2.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-4-2</h2><p>Фундаменты · 4 × 2 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-4-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-4-2h" data-type="FOUNDATION" data-search="foundation-4-2h Фундаменты foundation, trim">
+<a href="renders/foundation-4-2h.webp"><img width="440" height="275" alt="foundation-4-2h · VILLAGE Building Kit" src="renders/foundation-4-2h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-4-2h</h2><p>Фундаменты · 4 × 2,5 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-4-2h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-4-3" data-type="FOUNDATION" data-search="foundation-4-3 Фундаменты foundation, trim">
+<a href="renders/foundation-4-3.webp"><img width="440" height="275" alt="foundation-4-3 · VILLAGE Building Kit" src="renders/foundation-4-3.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-4-3</h2><p>Фундаменты · 4 × 3 × 0,46 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>120 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-4-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-corner-half" data-type="FOUNDATION" data-search="foundation-corner-half Фундаменты foundation">
+<a href="renders/foundation-corner-half.webp"><img width="440" height="275" alt="foundation-corner-half · VILLAGE Building Kit" src="renders/foundation-corner-half.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-corner-half</h2><p>Фундаменты · 0,5 × 0,5 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 2 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-corner-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-corner-1" data-type="FOUNDATION" data-search="foundation-corner-1 Фундаменты foundation">
+<a href="renders/foundation-corner-1.webp"><img width="440" height="275" alt="foundation-corner-1 · VILLAGE Building Kit" src="renders/foundation-corner-1.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-corner-1</h2><p>Фундаменты · 0,5 × 1 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 2 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-corner-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-corner-1h" data-type="FOUNDATION" data-search="foundation-corner-1h Фундаменты foundation">
+<a href="renders/foundation-corner-1h.webp"><img width="440" height="275" alt="foundation-corner-1h · VILLAGE Building Kit" src="renders/foundation-corner-1h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-corner-1h</h2><p>Фундаменты · 0,5 × 1,5 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 2 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-corner-1h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-corner-2" data-type="FOUNDATION" data-search="foundation-corner-2 Фундаменты foundation">
+<a href="renders/foundation-corner-2.webp"><img width="440" height="275" alt="foundation-corner-2 · VILLAGE Building Kit" src="renders/foundation-corner-2.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-corner-2</h2><p>Фундаменты · 0,5 × 2 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 2 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-corner-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-corner-2h" data-type="FOUNDATION" data-search="foundation-corner-2h Фундаменты foundation">
+<a href="renders/foundation-corner-2h.webp"><img width="440" height="275" alt="foundation-corner-2h · VILLAGE Building Kit" src="renders/foundation-corner-2h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-corner-2h</h2><p>Фундаменты · 0,5 × 2,5 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 2 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-corner-2h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-corner-3" data-type="FOUNDATION" data-search="foundation-corner-3 Фундаменты foundation">
+<a href="renders/foundation-corner-3.webp"><img width="440" height="275" alt="foundation-corner-3 · VILLAGE Building Kit" src="renders/foundation-corner-3.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-corner-3</h2><p>Фундаменты · 0,5 × 3 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>2 · foundation-course</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 2 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-corner-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-pier-half" data-type="FOUNDATION" data-search="foundation-pier-half Фундаменты foundation">
+<a href="renders/foundation-pier-half.webp"><img width="440" height="275" alt="foundation-pier-half · VILLAGE Building Kit" src="renders/foundation-pier-half.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-pier-half</h2><p>Фундаменты · 0,5 × 0,5 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>1 · column-base</dd>
+<dt>Геометрия</dt><dd>108 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-pier-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-pier-1" data-type="FOUNDATION" data-search="foundation-pier-1 Фундаменты foundation">
+<a href="renders/foundation-pier-1.webp"><img width="440" height="275" alt="foundation-pier-1 · VILLAGE Building Kit" src="renders/foundation-pier-1.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-pier-1</h2><p>Фундаменты · 0,5 × 1 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>1 · column-base</dd>
+<dt>Геометрия</dt><dd>108 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-pier-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-pier-1h" data-type="FOUNDATION" data-search="foundation-pier-1h Фундаменты foundation">
+<a href="renders/foundation-pier-1h.webp"><img width="440" height="275" alt="foundation-pier-1h · VILLAGE Building Kit" src="renders/foundation-pier-1h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-pier-1h</h2><p>Фундаменты · 0,5 × 1,5 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>1 · column-base</dd>
+<dt>Геометрия</dt><dd>108 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-pier-1h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-pier-2" data-type="FOUNDATION" data-search="foundation-pier-2 Фундаменты foundation">
+<a href="renders/foundation-pier-2.webp"><img width="440" height="275" alt="foundation-pier-2 · VILLAGE Building Kit" src="renders/foundation-pier-2.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-pier-2</h2><p>Фундаменты · 0,5 × 2 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>1 · column-base</dd>
+<dt>Геометрия</dt><dd>108 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-pier-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-pier-2h" data-type="FOUNDATION" data-search="foundation-pier-2h Фундаменты foundation">
+<a href="renders/foundation-pier-2h.webp"><img width="440" height="275" alt="foundation-pier-2h · VILLAGE Building Kit" src="renders/foundation-pier-2h.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-pier-2h</h2><p>Фундаменты · 0,5 × 2,5 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>1 · column-base</dd>
+<dt>Геометрия</dt><dd>108 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-pier-2h.glb">Открыть GLB</a></details></div>
+</article>
+<article id="foundation-pier-3" data-type="FOUNDATION" data-search="foundation-pier-3 Фундаменты foundation">
+<a href="renders/foundation-pier-3.webp"><img width="440" height="275" alt="foundation-pier-3 · VILLAGE Building Kit" src="renders/foundation-pier-3.webp" loading="lazy"></a>
+<div class="data"><h2>foundation-pier-3</h2><p>Фундаменты · 0,5 × 3 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>1 · column-base</dd>
+<dt>Геометрия</dt><dd>108 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/foundation-pier-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-ext-half" data-type="WALL" data-search="wall-ext-half Стены trim, wallExterior, wallInterior">
+<a href="renders/wall-ext-half.webp"><img width="440" height="275" alt="wall-ext-half · VILLAGE Building Kit" src="renders/wall-ext-half.webp" loading="lazy"></a>
+<div class="data"><h2>wall-ext-half</h2><p>Стены · 0,5 × 2,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · ext-wall</dd>
+<dt>Геометрия</dt><dd>228 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-ext-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-ext-1" data-type="WALL" data-search="wall-ext-1 Стены trim, wallExterior, wallInterior">
+<a href="renders/wall-ext-1.webp"><img width="440" height="275" alt="wall-ext-1 · VILLAGE Building Kit" src="renders/wall-ext-1.webp" loading="lazy"></a>
+<div class="data"><h2>wall-ext-1</h2><p>Стены · 1 × 2,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · ext-wall</dd>
+<dt>Геометрия</dt><dd>228 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-ext-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-ext-2" data-type="WALL" data-search="wall-ext-2 Стены trim, wallExterior, wallInterior">
+<a href="renders/wall-ext-2.webp"><img width="440" height="275" alt="wall-ext-2 · VILLAGE Building Kit" src="renders/wall-ext-2.webp" loading="lazy"></a>
+<div class="data"><h2>wall-ext-2</h2><p>Стены · 2 × 2,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · ext-wall</dd>
+<dt>Геометрия</dt><dd>228 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-ext-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-ext-3" data-type="WALL" data-search="wall-ext-3 Стены trim, wallExterior, wallInterior">
+<a href="renders/wall-ext-3.webp"><img width="440" height="275" alt="wall-ext-3 · VILLAGE Building Kit" src="renders/wall-ext-3.webp" loading="lazy"></a>
+<div class="data"><h2>wall-ext-3</h2><p>Стены · 3 × 2,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · ext-wall</dd>
+<dt>Геометрия</dt><dd>228 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-ext-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-ext-4" data-type="WALL" data-search="wall-ext-4 Стены trim, wallExterior, wallInterior">
+<a href="renders/wall-ext-4.webp"><img width="440" height="275" alt="wall-ext-4 · VILLAGE Building Kit" src="renders/wall-ext-4.webp" loading="lazy"></a>
+<div class="data"><h2>wall-ext-4</h2><p>Стены · 4 × 2,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · ext-wall</dd>
+<dt>Геометрия</dt><dd>228 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-ext-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-ext-door" data-type="WALL" data-search="wall-ext-door Стены trim, wallExterior, wallInterior">
+<a href="renders/wall-ext-door.webp"><img width="440" height="275" alt="wall-ext-door · VILLAGE Building Kit" src="renders/wall-ext-door.webp" loading="lazy"></a>
+<div class="data"><h2>wall-ext-door</h2><p>Стены · 2 × 2,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>3 · ext-wall, opening-ext-door</dd>
+<dt>Геометрия</dt><dd>360 треуг. · v1 · 3 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-ext-door.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-ext-wide" data-type="WALL" data-search="wall-ext-wide Стены trim, wallExterior, wallInterior">
+<a href="renders/wall-ext-wide.webp"><img width="440" height="275" alt="wall-ext-wide · VILLAGE Building Kit" src="renders/wall-ext-wide.webp" loading="lazy"></a>
+<div class="data"><h2>wall-ext-wide</h2><p>Стены · 3 × 2,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>3 · ext-wall, opening-ext-wide</dd>
+<dt>Геометрия</dt><dd>264 треуг. · v1 · 4 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-ext-wide.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-ext-panorama" data-type="WALL" data-search="wall-ext-panorama Стены trim, wallExterior, wallInterior">
+<a href="renders/wall-ext-panorama.webp"><img width="440" height="275" alt="wall-ext-panorama · VILLAGE Building Kit" src="renders/wall-ext-panorama.webp" loading="lazy"></a>
+<div class="data"><h2>wall-ext-panorama</h2><p>Стены · 4 × 2,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>3 · ext-wall, opening-ext-panorama</dd>
+<dt>Геометрия</dt><dd>264 треуг. · v1 · 4 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-ext-panorama.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-int-half" data-type="WALL" data-search="wall-int-half Стены trim, wallInterior">
+<a href="renders/wall-int-half.webp"><img width="440" height="275" alt="wall-int-half · VILLAGE Building Kit" src="renders/wall-int-half.webp" loading="lazy"></a>
+<div class="data"><h2>wall-int-half</h2><p>Стены · 0,5 × 2,75 × 0,1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · int-wall</dd>
+<dt>Геометрия</dt><dd>444 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-int-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-int-1" data-type="WALL" data-search="wall-int-1 Стены trim, wallInterior">
+<a href="renders/wall-int-1.webp"><img width="440" height="275" alt="wall-int-1 · VILLAGE Building Kit" src="renders/wall-int-1.webp" loading="lazy"></a>
+<div class="data"><h2>wall-int-1</h2><p>Стены · 1 × 2,75 × 0,1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · int-wall</dd>
+<dt>Геометрия</dt><dd>444 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-int-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-int-2" data-type="WALL" data-search="wall-int-2 Стены trim, wallInterior">
+<a href="renders/wall-int-2.webp"><img width="440" height="275" alt="wall-int-2 · VILLAGE Building Kit" src="renders/wall-int-2.webp" loading="lazy"></a>
+<div class="data"><h2>wall-int-2</h2><p>Стены · 2 × 2,75 × 0,1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · int-wall</dd>
+<dt>Геометрия</dt><dd>444 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-int-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-int-3" data-type="WALL" data-search="wall-int-3 Стены trim, wallInterior">
+<a href="renders/wall-int-3.webp"><img width="440" height="275" alt="wall-int-3 · VILLAGE Building Kit" src="renders/wall-int-3.webp" loading="lazy"></a>
+<div class="data"><h2>wall-int-3</h2><p>Стены · 3 × 2,75 × 0,1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · int-wall</dd>
+<dt>Геометрия</dt><dd>444 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-int-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-int-4" data-type="WALL" data-search="wall-int-4 Стены trim, wallInterior">
+<a href="renders/wall-int-4.webp"><img width="440" height="275" alt="wall-int-4 · VILLAGE Building Kit" src="renders/wall-int-4.webp" loading="lazy"></a>
+<div class="data"><h2>wall-int-4</h2><p>Стены · 4 × 2,75 × 0,1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · int-wall</dd>
+<dt>Геометрия</dt><dd>444 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-int-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="wall-int-door" data-type="WALL" data-search="wall-int-door Стены trim, wallInterior">
+<a href="renders/wall-int-door.webp"><img width="440" height="275" alt="wall-int-door · VILLAGE Building Kit" src="renders/wall-int-door.webp" loading="lazy"></a>
+<div class="data"><h2>wall-int-door</h2><p>Стены · 2 × 2,75 × 0,1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallInterior</dd>
+<dt>Разъёмы</dt><dd>3 · int-wall, opening-int-door</dd>
+<dt>Геометрия</dt><dd>684 треуг. · v1 · 3 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/wall-int-door.glb">Открыть GLB</a></details></div>
+</article>
+<article id="corner-int" data-type="CORNER" data-search="corner-int Углы wallInterior">
+<a href="renders/corner-int.webp"><img width="440" height="275" alt="corner-int · VILLAGE Building Kit" src="renders/corner-int.webp" loading="lazy"></a>
+<div class="data"><h2>corner-int</h2><p>Углы · 0,5 × 2,75 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>wallInterior</dd>
+<dt>Разъёмы</dt><dd>2 · int-wall</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 2 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/corner-int.glb">Открыть GLB</a></details></div>
+</article>
+<article id="frame-ext-door" data-type="FRAME" data-search="frame-ext-door Рамы и коробки trim">
+<a href="renders/frame-ext-door.webp"><img width="440" height="275" alt="frame-ext-door · VILLAGE Building Kit" src="renders/frame-ext-door.webp" loading="lazy"></a>
+<div class="data"><h2>frame-ext-door</h2><p>Рамы и коробки · 1,12 × 2,16 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim</dd>
+<dt>Разъёмы</dt><dd>2 · leaf-entry, opening-ext-door</dd>
+<dt>Геометрия</dt><dd>324 треуг. · v1 · 3 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/frame-ext-door.glb">Открыть GLB</a></details></div>
+</article>
+<article id="frame-int-door" data-type="FRAME" data-search="frame-int-door Рамы и коробки trim">
+<a href="renders/frame-int-door.webp"><img width="440" height="275" alt="frame-int-door · VILLAGE Building Kit" src="renders/frame-int-door.webp" loading="lazy"></a>
+<div class="data"><h2>frame-int-door</h2><p>Рамы и коробки · 1,12 × 2,16 × 0,1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim</dd>
+<dt>Разъёмы</dt><dd>2 · leaf-interior, opening-int-door</dd>
+<dt>Геометрия</dt><dd>324 треуг. · v1 · 3 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/frame-int-door.glb">Открыть GLB</a></details></div>
+</article>
+<article id="frame-ext-window" data-type="FRAME" data-search="frame-ext-window Рамы и коробки glass, windowFrame">
+<a href="renders/frame-ext-window.webp"><img width="440" height="275" alt="frame-ext-window · VILLAGE Building Kit" src="renders/frame-ext-window.webp" loading="lazy"></a>
+<div class="data"><h2>frame-ext-window</h2><p>Рамы и коробки · 1,54 × 1,34 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>glass, windowFrame</dd>
+<dt>Разъёмы</dt><dd>1 · opening-ext-window</dd>
+<dt>Геометрия</dt><dd>660 треуг. · v1 · 7 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/frame-ext-window.glb">Открыть GLB</a></details></div>
+</article>
+<article id="frame-ext-wide" data-type="FRAME" data-search="frame-ext-wide Рамы и коробки glass, metal, windowFrame">
+<a href="renders/frame-ext-wide.webp"><img width="440" height="275" alt="frame-ext-wide · VILLAGE Building Kit" src="renders/frame-ext-wide.webp" loading="lazy"></a>
+<div class="data"><h2>frame-ext-wide</h2><p>Рамы и коробки · 2,74 × 2 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>glass, metal, windowFrame</dd>
+<dt>Разъёмы</dt><dd>1 · opening-ext-wide</dd>
+<dt>Геометрия</dt><dd>660 треуг. · v1 · 6 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/frame-ext-wide.glb">Открыть GLB</a></details></div>
+</article>
+<article id="frame-ext-garage" data-type="FRAME" data-search="frame-ext-garage Рамы и коробки trim">
+<a href="renders/frame-ext-garage.webp"><img width="440" height="275" alt="frame-ext-garage · VILLAGE Building Kit" src="renders/frame-ext-garage.webp" loading="lazy"></a>
+<div class="data"><h2>frame-ext-garage</h2><p>Рамы и коробки · 3,12 × 2,56 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim</dd>
+<dt>Разъёмы</dt><dd>2 · leaf-garage, opening-ext-garage</dd>
+<dt>Геометрия</dt><dd>324 треуг. · v1 · 3 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/frame-ext-garage.glb">Открыть GLB</a></details></div>
+</article>
+<article id="leaf-entry" data-type="LEAF" data-search="leaf-entry Створки door, metal, trim">
+<a href="renders/leaf-entry.webp"><img width="440" height="275" alt="leaf-entry · VILLAGE Building Kit" src="renders/leaf-entry.webp" loading="lazy"></a>
+<div class="data"><h2>leaf-entry</h2><p>Створки · 0,985 × 2,085 × 0,175 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>door, metal, trim</dd>
+<dt>Разъёмы</dt><dd>1 · leaf-entry</dd>
+<dt>Геометрия</dt><dd>540 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/leaf-entry.glb">Открыть GLB</a></details></div>
+</article>
+<article id="leaf-interior" data-type="LEAF" data-search="leaf-interior Створки door, metal, trim">
+<a href="renders/leaf-interior.webp"><img width="440" height="275" alt="leaf-interior · VILLAGE Building Kit" src="renders/leaf-interior.webp" loading="lazy"></a>
+<div class="data"><h2>leaf-interior</h2><p>Створки · 0,985 × 2,085 × 0,175 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>door, metal, trim</dd>
+<dt>Разъёмы</dt><dd>1 · leaf-interior</dd>
+<dt>Геометрия</dt><dd>540 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/leaf-interior.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-half-half" data-type="SLAB" data-search="slab-half-half Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-half-half.webp"><img width="440" height="275" alt="slab-half-half · VILLAGE Building Kit" src="renders/slab-half-half.webp" loading="lazy"></a>
+<div class="data"><h2>slab-half-half</h2><p>Плиты перекрытий · 0,5 × 0,25 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-half-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-half-1" data-type="SLAB" data-search="slab-half-1 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-half-1.webp"><img width="440" height="275" alt="slab-half-1 · VILLAGE Building Kit" src="renders/slab-half-1.webp" loading="lazy"></a>
+<div class="data"><h2>slab-half-1</h2><p>Плиты перекрытий · 0,5 × 0,25 × 1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-half-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-half-2" data-type="SLAB" data-search="slab-half-2 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-half-2.webp"><img width="440" height="275" alt="slab-half-2 · VILLAGE Building Kit" src="renders/slab-half-2.webp" loading="lazy"></a>
+<div class="data"><h2>slab-half-2</h2><p>Плиты перекрытий · 0,5 × 0,25 × 2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-half-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-half-3" data-type="SLAB" data-search="slab-half-3 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-half-3.webp"><img width="440" height="275" alt="slab-half-3 · VILLAGE Building Kit" src="renders/slab-half-3.webp" loading="lazy"></a>
+<div class="data"><h2>slab-half-3</h2><p>Плиты перекрытий · 0,5 × 0,25 × 3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-half-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-half-4" data-type="SLAB" data-search="slab-half-4 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-half-4.webp"><img width="440" height="275" alt="slab-half-4 · VILLAGE Building Kit" src="renders/slab-half-4.webp" loading="lazy"></a>
+<div class="data"><h2>slab-half-4</h2><p>Плиты перекрытий · 0,5 × 0,25 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-half-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-1-half" data-type="SLAB" data-search="slab-1-half Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-1-half.webp"><img width="440" height="275" alt="slab-1-half · VILLAGE Building Kit" src="renders/slab-1-half.webp" loading="lazy"></a>
+<div class="data"><h2>slab-1-half</h2><p>Плиты перекрытий · 1 × 0,25 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-1-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-1-1" data-type="SLAB" data-search="slab-1-1 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-1-1.webp"><img width="440" height="275" alt="slab-1-1 · VILLAGE Building Kit" src="renders/slab-1-1.webp" loading="lazy"></a>
+<div class="data"><h2>slab-1-1</h2><p>Плиты перекрытий · 1 × 0,25 × 1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-1-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-1-2" data-type="SLAB" data-search="slab-1-2 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-1-2.webp"><img width="440" height="275" alt="slab-1-2 · VILLAGE Building Kit" src="renders/slab-1-2.webp" loading="lazy"></a>
+<div class="data"><h2>slab-1-2</h2><p>Плиты перекрытий · 1 × 0,25 × 2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-1-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-1-3" data-type="SLAB" data-search="slab-1-3 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-1-3.webp"><img width="440" height="275" alt="slab-1-3 · VILLAGE Building Kit" src="renders/slab-1-3.webp" loading="lazy"></a>
+<div class="data"><h2>slab-1-3</h2><p>Плиты перекрытий · 1 × 0,25 × 3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-1-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-1-4" data-type="SLAB" data-search="slab-1-4 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-1-4.webp"><img width="440" height="275" alt="slab-1-4 · VILLAGE Building Kit" src="renders/slab-1-4.webp" loading="lazy"></a>
+<div class="data"><h2>slab-1-4</h2><p>Плиты перекрытий · 1 × 0,25 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-1-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-2-half" data-type="SLAB" data-search="slab-2-half Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-2-half.webp"><img width="440" height="275" alt="slab-2-half · VILLAGE Building Kit" src="renders/slab-2-half.webp" loading="lazy"></a>
+<div class="data"><h2>slab-2-half</h2><p>Плиты перекрытий · 2 × 0,25 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-2-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-2-1" data-type="SLAB" data-search="slab-2-1 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-2-1.webp"><img width="440" height="275" alt="slab-2-1 · VILLAGE Building Kit" src="renders/slab-2-1.webp" loading="lazy"></a>
+<div class="data"><h2>slab-2-1</h2><p>Плиты перекрытий · 2 × 0,25 × 1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-2-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-2-2" data-type="SLAB" data-search="slab-2-2 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-2-2.webp"><img width="440" height="275" alt="slab-2-2 · VILLAGE Building Kit" src="renders/slab-2-2.webp" loading="lazy"></a>
+<div class="data"><h2>slab-2-2</h2><p>Плиты перекрытий · 2 × 0,25 × 2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-2-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-2-3" data-type="SLAB" data-search="slab-2-3 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-2-3.webp"><img width="440" height="275" alt="slab-2-3 · VILLAGE Building Kit" src="renders/slab-2-3.webp" loading="lazy"></a>
+<div class="data"><h2>slab-2-3</h2><p>Плиты перекрытий · 2 × 0,25 × 3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-2-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-2-4" data-type="SLAB" data-search="slab-2-4 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-2-4.webp"><img width="440" height="275" alt="slab-2-4 · VILLAGE Building Kit" src="renders/slab-2-4.webp" loading="lazy"></a>
+<div class="data"><h2>slab-2-4</h2><p>Плиты перекрытий · 2 × 0,25 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-2-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-3-half" data-type="SLAB" data-search="slab-3-half Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-3-half.webp"><img width="440" height="275" alt="slab-3-half · VILLAGE Building Kit" src="renders/slab-3-half.webp" loading="lazy"></a>
+<div class="data"><h2>slab-3-half</h2><p>Плиты перекрытий · 3 × 0,25 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-3-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-3-1" data-type="SLAB" data-search="slab-3-1 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-3-1.webp"><img width="440" height="275" alt="slab-3-1 · VILLAGE Building Kit" src="renders/slab-3-1.webp" loading="lazy"></a>
+<div class="data"><h2>slab-3-1</h2><p>Плиты перекрытий · 3 × 0,25 × 1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-3-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-3-2" data-type="SLAB" data-search="slab-3-2 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-3-2.webp"><img width="440" height="275" alt="slab-3-2 · VILLAGE Building Kit" src="renders/slab-3-2.webp" loading="lazy"></a>
+<div class="data"><h2>slab-3-2</h2><p>Плиты перекрытий · 3 × 0,25 × 2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-3-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-3-3" data-type="SLAB" data-search="slab-3-3 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-3-3.webp"><img width="440" height="275" alt="slab-3-3 · VILLAGE Building Kit" src="renders/slab-3-3.webp" loading="lazy"></a>
+<div class="data"><h2>slab-3-3</h2><p>Плиты перекрытий · 3 × 0,25 × 3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-3-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-3-4" data-type="SLAB" data-search="slab-3-4 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-3-4.webp"><img width="440" height="275" alt="slab-3-4 · VILLAGE Building Kit" src="renders/slab-3-4.webp" loading="lazy"></a>
+<div class="data"><h2>slab-3-4</h2><p>Плиты перекрытий · 3 × 0,25 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-3-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-4-half" data-type="SLAB" data-search="slab-4-half Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-4-half.webp"><img width="440" height="275" alt="slab-4-half · VILLAGE Building Kit" src="renders/slab-4-half.webp" loading="lazy"></a>
+<div class="data"><h2>slab-4-half</h2><p>Плиты перекрытий · 4 × 0,25 × 0,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-4-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-4-1" data-type="SLAB" data-search="slab-4-1 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-4-1.webp"><img width="440" height="275" alt="slab-4-1 · VILLAGE Building Kit" src="renders/slab-4-1.webp" loading="lazy"></a>
+<div class="data"><h2>slab-4-1</h2><p>Плиты перекрытий · 4 × 0,25 × 1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-4-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-4-2" data-type="SLAB" data-search="slab-4-2 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-4-2.webp"><img width="440" height="275" alt="slab-4-2 · VILLAGE Building Kit" src="renders/slab-4-2.webp" loading="lazy"></a>
+<div class="data"><h2>slab-4-2</h2><p>Плиты перекрытий · 4 × 0,25 × 2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-4-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-4-3" data-type="SLAB" data-search="slab-4-3 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-4-3.webp"><img width="440" height="275" alt="slab-4-3 · VILLAGE Building Kit" src="renders/slab-4-3.webp" loading="lazy"></a>
+<div class="data"><h2>slab-4-3</h2><p>Плиты перекрытий · 4 × 0,25 × 3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-4-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="slab-4-4" data-type="SLAB" data-search="slab-4-4 Плиты перекрытий ceiling, floor, trim">
+<a href="renders/slab-4-4.webp"><img width="440" height="275" alt="slab-4-4 · VILLAGE Building Kit" src="renders/slab-4-4.webp" loading="lazy"></a>
+<div class="data"><h2>slab-4-4</h2><p>Плиты перекрытий · 4 × 0,25 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, floor, trim</dd>
+<dt>Разъёмы</dt><dd>2 · deck-edge</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/slab-4-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="garage-ramp-4" data-type="STAIR" data-search="garage-ramp-4 Лестницы foundation">
+<a href="renders/garage-ramp-4.webp"><img width="440" height="275" alt="garage-ramp-4 · VILLAGE Building Kit" src="renders/garage-ramp-4.webp" loading="lazy"></a>
+<div class="data"><h2>garage-ramp-4</h2><p>Лестницы · 4 × 0,8 × 2,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>1 · landing-mount</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 10 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/garage-ramp-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="porch-steps" data-type="STAIR" data-search="porch-steps Лестницы foundation">
+<a href="renders/porch-steps.webp"><img width="440" height="275" alt="porch-steps · VILLAGE Building Kit" src="renders/porch-steps.webp" loading="lazy"></a>
+<div class="data"><h2>porch-steps</h2><p>Лестницы · 2 × 0,45 × 0,95 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation</dd>
+<dt>Разъёмы</dt><dd>1 · landing-mount</dd>
+<dt>Геометрия</dt><dd>324 треуг. · v1 · 3 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/porch-steps.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-gable-half-4" data-type="ROOF" data-search="roof-gable-half-4 Кровля ceiling, metal, roof, trim">
+<a href="renders/roof-gable-half-4.webp"><img width="440" height="275" alt="roof-gable-half-4 · VILLAGE Building Kit" src="renders/roof-gable-half-4.webp" loading="lazy"></a>
+<div class="data"><h2>roof-gable-half-4</h2><p>Кровля · 0,5 × 2,4 × 8,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · gable-4</dd>
+<dt>Геометрия</dt><dd>256 треуг. · v1 · 28 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-gable-half-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-gable-half-5" data-type="ROOF" data-search="roof-gable-half-5 Кровля ceiling, metal, roof, trim">
+<a href="renders/roof-gable-half-5.webp"><img width="440" height="275" alt="roof-gable-half-5 · VILLAGE Building Kit" src="renders/roof-gable-half-5.webp" loading="lazy"></a>
+<div class="data"><h2>roof-gable-half-5</h2><p>Кровля · 0,5 × 3,36 × 10,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · gable-5</dd>
+<dt>Геометрия</dt><dd>256 треуг. · v1 · 34 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-gable-half-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-half-5" data-type="ROOF" data-search="roof-shed-half-5 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-half-5.webp"><img width="440" height="275" alt="roof-shed-half-5 · VILLAGE Building Kit" src="renders/roof-shed-half-5.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-half-5</h2><p>Кровля · 0,5 × 0,93 × 5,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-5</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 17 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-half-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-half-8" data-type="ROOF" data-search="roof-shed-half-8 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-half-8.webp"><img width="440" height="275" alt="roof-shed-half-8 · VILLAGE Building Kit" src="renders/roof-shed-half-8.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-half-8</h2><p>Кровля · 0,5 × 1,18 × 8,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-8</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 27 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-half-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-half-10" data-type="ROOF" data-search="roof-shed-half-10 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-half-10.webp"><img width="440" height="275" alt="roof-shed-half-10 · VILLAGE Building Kit" src="renders/roof-shed-half-10.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-half-10</h2><p>Кровля · 0,5 × 1,18 × 10,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-10</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 33 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-half-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-half-1" data-type="ROOF" data-search="roof-flat-half-1 Кровля ceiling, roof">
+<a href="renders/roof-flat-half-1.webp"><img width="440" height="275" alt="roof-flat-half-1 · VILLAGE Building Kit" src="renders/roof-flat-half-1.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-half-1</h2><p>Кровля · 0,5 × 0,2 × 1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-half-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-half-2" data-type="ROOF" data-search="roof-flat-half-2 Кровля ceiling, roof">
+<a href="renders/roof-flat-half-2.webp"><img width="440" height="275" alt="roof-flat-half-2 · VILLAGE Building Kit" src="renders/roof-flat-half-2.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-half-2</h2><p>Кровля · 0,5 × 0,2 × 2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-half-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-half-3" data-type="ROOF" data-search="roof-flat-half-3 Кровля ceiling, roof">
+<a href="renders/roof-flat-half-3.webp"><img width="440" height="275" alt="roof-flat-half-3 · VILLAGE Building Kit" src="renders/roof-flat-half-3.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-half-3</h2><p>Кровля · 0,5 × 0,2 × 3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-half-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-half-4" data-type="ROOF" data-search="roof-flat-half-4 Кровля ceiling, roof">
+<a href="renders/roof-flat-half-4.webp"><img width="440" height="275" alt="roof-flat-half-4 · VILLAGE Building Kit" src="renders/roof-flat-half-4.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-half-4</h2><p>Кровля · 0,5 × 0,2 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-half-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-gable-1-4" data-type="ROOF" data-search="roof-gable-1-4 Кровля ceiling, metal, roof, trim">
+<a href="renders/roof-gable-1-4.webp"><img width="440" height="275" alt="roof-gable-1-4 · VILLAGE Building Kit" src="renders/roof-gable-1-4.webp" loading="lazy"></a>
+<div class="data"><h2>roof-gable-1-4</h2><p>Кровля · 1 × 2,4 × 8,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · gable-4</dd>
+<dt>Геометрия</dt><dd>256 треуг. · v1 · 28 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-gable-1-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-gable-1-5" data-type="ROOF" data-search="roof-gable-1-5 Кровля ceiling, metal, roof, trim">
+<a href="renders/roof-gable-1-5.webp"><img width="440" height="275" alt="roof-gable-1-5 · VILLAGE Building Kit" src="renders/roof-gable-1-5.webp" loading="lazy"></a>
+<div class="data"><h2>roof-gable-1-5</h2><p>Кровля · 1 × 3,36 × 10,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · gable-5</dd>
+<dt>Геометрия</dt><dd>256 треуг. · v1 · 34 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-gable-1-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-1-5" data-type="ROOF" data-search="roof-shed-1-5 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-1-5.webp"><img width="440" height="275" alt="roof-shed-1-5 · VILLAGE Building Kit" src="renders/roof-shed-1-5.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-1-5</h2><p>Кровля · 1 × 0,93 × 5,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-5</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 17 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-1-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-1-8" data-type="ROOF" data-search="roof-shed-1-8 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-1-8.webp"><img width="440" height="275" alt="roof-shed-1-8 · VILLAGE Building Kit" src="renders/roof-shed-1-8.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-1-8</h2><p>Кровля · 1 × 1,18 × 8,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-8</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 27 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-1-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-1-10" data-type="ROOF" data-search="roof-shed-1-10 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-1-10.webp"><img width="440" height="275" alt="roof-shed-1-10 · VILLAGE Building Kit" src="renders/roof-shed-1-10.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-1-10</h2><p>Кровля · 1 × 1,18 × 10,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-10</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 33 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-1-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-1-1" data-type="ROOF" data-search="roof-flat-1-1 Кровля ceiling, roof">
+<a href="renders/roof-flat-1-1.webp"><img width="440" height="275" alt="roof-flat-1-1 · VILLAGE Building Kit" src="renders/roof-flat-1-1.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-1-1</h2><p>Кровля · 1 × 0,2 × 1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-1-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-1-2" data-type="ROOF" data-search="roof-flat-1-2 Кровля ceiling, roof">
+<a href="renders/roof-flat-1-2.webp"><img width="440" height="275" alt="roof-flat-1-2 · VILLAGE Building Kit" src="renders/roof-flat-1-2.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-1-2</h2><p>Кровля · 1 × 0,2 × 2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-1-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-1-3" data-type="ROOF" data-search="roof-flat-1-3 Кровля ceiling, roof">
+<a href="renders/roof-flat-1-3.webp"><img width="440" height="275" alt="roof-flat-1-3 · VILLAGE Building Kit" src="renders/roof-flat-1-3.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-1-3</h2><p>Кровля · 1 × 0,2 × 3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-1-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-1-4" data-type="ROOF" data-search="roof-flat-1-4 Кровля ceiling, roof">
+<a href="renders/roof-flat-1-4.webp"><img width="440" height="275" alt="roof-flat-1-4 · VILLAGE Building Kit" src="renders/roof-flat-1-4.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-1-4</h2><p>Кровля · 1 × 0,2 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-1-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-gable-2-4" data-type="ROOF" data-search="roof-gable-2-4 Кровля ceiling, metal, roof, trim">
+<a href="renders/roof-gable-2-4.webp"><img width="440" height="275" alt="roof-gable-2-4 · VILLAGE Building Kit" src="renders/roof-gable-2-4.webp" loading="lazy"></a>
+<div class="data"><h2>roof-gable-2-4</h2><p>Кровля · 2 × 2,4 × 8,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · gable-4</dd>
+<dt>Геометрия</dt><dd>256 треуг. · v1 · 28 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-gable-2-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-2-8" data-type="ROOF" data-search="roof-shed-2-8 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-2-8.webp"><img width="440" height="275" alt="roof-shed-2-8 · VILLAGE Building Kit" src="renders/roof-shed-2-8.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-2-8</h2><p>Кровля · 2 × 1,18 × 8,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-8</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 27 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-2-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-2-10" data-type="ROOF" data-search="roof-shed-2-10 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-2-10.webp"><img width="440" height="275" alt="roof-shed-2-10 · VILLAGE Building Kit" src="renders/roof-shed-2-10.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-2-10</h2><p>Кровля · 2 × 1,18 × 10,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-10</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 33 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-2-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-2-1" data-type="ROOF" data-search="roof-flat-2-1 Кровля ceiling, roof">
+<a href="renders/roof-flat-2-1.webp"><img width="440" height="275" alt="roof-flat-2-1 · VILLAGE Building Kit" src="renders/roof-flat-2-1.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-2-1</h2><p>Кровля · 2 × 0,2 × 1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-2-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-2-2" data-type="ROOF" data-search="roof-flat-2-2 Кровля ceiling, roof">
+<a href="renders/roof-flat-2-2.webp"><img width="440" height="275" alt="roof-flat-2-2 · VILLAGE Building Kit" src="renders/roof-flat-2-2.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-2-2</h2><p>Кровля · 2 × 0,2 × 2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-2-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-2-3" data-type="ROOF" data-search="roof-flat-2-3 Кровля ceiling, roof">
+<a href="renders/roof-flat-2-3.webp"><img width="440" height="275" alt="roof-flat-2-3 · VILLAGE Building Kit" src="renders/roof-flat-2-3.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-2-3</h2><p>Кровля · 2 × 0,2 × 3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-2-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-2-4" data-type="ROOF" data-search="roof-flat-2-4 Кровля ceiling, roof">
+<a href="renders/roof-flat-2-4.webp"><img width="440" height="275" alt="roof-flat-2-4 · VILLAGE Building Kit" src="renders/roof-flat-2-4.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-2-4</h2><p>Кровля · 2 × 0,2 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-2-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-gable-3-4" data-type="ROOF" data-search="roof-gable-3-4 Кровля ceiling, metal, roof, trim">
+<a href="renders/roof-gable-3-4.webp"><img width="440" height="275" alt="roof-gable-3-4 · VILLAGE Building Kit" src="renders/roof-gable-3-4.webp" loading="lazy"></a>
+<div class="data"><h2>roof-gable-3-4</h2><p>Кровля · 3 × 2,4 × 8,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · gable-4</dd>
+<dt>Геометрия</dt><dd>256 треуг. · v1 · 28 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-gable-3-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-gable-3-5" data-type="ROOF" data-search="roof-gable-3-5 Кровля ceiling, metal, roof, trim">
+<a href="renders/roof-gable-3-5.webp"><img width="440" height="275" alt="roof-gable-3-5 · VILLAGE Building Kit" src="renders/roof-gable-3-5.webp" loading="lazy"></a>
+<div class="data"><h2>roof-gable-3-5</h2><p>Кровля · 3 × 3,36 × 10,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · gable-5</dd>
+<dt>Геометрия</dt><dd>256 треуг. · v1 · 34 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-gable-3-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-3-5" data-type="ROOF" data-search="roof-shed-3-5 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-3-5.webp"><img width="440" height="275" alt="roof-shed-3-5 · VILLAGE Building Kit" src="renders/roof-shed-3-5.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-3-5</h2><p>Кровля · 3 × 0,93 × 5,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-5</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 17 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-3-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-3-8" data-type="ROOF" data-search="roof-shed-3-8 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-3-8.webp"><img width="440" height="275" alt="roof-shed-3-8 · VILLAGE Building Kit" src="renders/roof-shed-3-8.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-3-8</h2><p>Кровля · 3 × 1,18 × 8,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-8</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 27 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-3-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-3-10" data-type="ROOF" data-search="roof-shed-3-10 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-3-10.webp"><img width="440" height="275" alt="roof-shed-3-10 · VILLAGE Building Kit" src="renders/roof-shed-3-10.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-3-10</h2><p>Кровля · 3 × 1,18 × 10,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-10</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 33 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-3-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-3-1" data-type="ROOF" data-search="roof-flat-3-1 Кровля ceiling, roof">
+<a href="renders/roof-flat-3-1.webp"><img width="440" height="275" alt="roof-flat-3-1 · VILLAGE Building Kit" src="renders/roof-flat-3-1.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-3-1</h2><p>Кровля · 3 × 0,2 × 1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-3-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-3-2" data-type="ROOF" data-search="roof-flat-3-2 Кровля ceiling, roof">
+<a href="renders/roof-flat-3-2.webp"><img width="440" height="275" alt="roof-flat-3-2 · VILLAGE Building Kit" src="renders/roof-flat-3-2.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-3-2</h2><p>Кровля · 3 × 0,2 × 2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-3-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-3-4" data-type="ROOF" data-search="roof-flat-3-4 Кровля ceiling, roof">
+<a href="renders/roof-flat-3-4.webp"><img width="440" height="275" alt="roof-flat-3-4 · VILLAGE Building Kit" src="renders/roof-flat-3-4.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-3-4</h2><p>Кровля · 3 × 0,2 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-3-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-gable-4-4" data-type="ROOF" data-search="roof-gable-4-4 Кровля ceiling, metal, roof, trim">
+<a href="renders/roof-gable-4-4.webp"><img width="440" height="275" alt="roof-gable-4-4 · VILLAGE Building Kit" src="renders/roof-gable-4-4.webp" loading="lazy"></a>
+<div class="data"><h2>roof-gable-4-4</h2><p>Кровля · 4 × 2,4 × 8,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · gable-4</dd>
+<dt>Геометрия</dt><dd>256 треуг. · v1 · 28 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-gable-4-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-gable-4-5" data-type="ROOF" data-search="roof-gable-4-5 Кровля ceiling, metal, roof, trim">
+<a href="renders/roof-gable-4-5.webp"><img width="440" height="275" alt="roof-gable-4-5 · VILLAGE Building Kit" src="renders/roof-gable-4-5.webp" loading="lazy"></a>
+<div class="data"><h2>roof-gable-4-5</h2><p>Кровля · 4 × 3,36 × 10,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · gable-5</dd>
+<dt>Геометрия</dt><dd>256 треуг. · v1 · 34 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-gable-4-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-4-5" data-type="ROOF" data-search="roof-shed-4-5 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-4-5.webp"><img width="440" height="275" alt="roof-shed-4-5 · VILLAGE Building Kit" src="renders/roof-shed-4-5.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-4-5</h2><p>Кровля · 4 × 0,93 × 5,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-5</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 17 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-4-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-4-8" data-type="ROOF" data-search="roof-shed-4-8 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-4-8.webp"><img width="440" height="275" alt="roof-shed-4-8 · VILLAGE Building Kit" src="renders/roof-shed-4-8.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-4-8</h2><p>Кровля · 4 × 1,18 × 8,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-8</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 27 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-4-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-shed-4-10" data-type="ROOF" data-search="roof-shed-4-10 Кровля ceiling, roof, trim">
+<a href="renders/roof-shed-4-10.webp"><img width="440" height="275" alt="roof-shed-4-10 · VILLAGE Building Kit" src="renders/roof-shed-4-10.webp" loading="lazy"></a>
+<div class="data"><h2>roof-shed-4-10</h2><p>Кровля · 4 × 1,18 × 10,5 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof, trim</dd>
+<dt>Разъёмы</dt><dd>2 · shed-10</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 33 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-shed-4-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-4-1" data-type="ROOF" data-search="roof-flat-4-1 Кровля ceiling, roof">
+<a href="renders/roof-flat-4-1.webp"><img width="440" height="275" alt="roof-flat-4-1 · VILLAGE Building Kit" src="renders/roof-flat-4-1.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-4-1</h2><p>Кровля · 4 × 0,2 × 1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-4-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-4-2" data-type="ROOF" data-search="roof-flat-4-2 Кровля ceiling, roof">
+<a href="renders/roof-flat-4-2.webp"><img width="440" height="275" alt="roof-flat-4-2 · VILLAGE Building Kit" src="renders/roof-flat-4-2.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-4-2</h2><p>Кровля · 4 × 0,2 × 2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-4-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-4-3" data-type="ROOF" data-search="roof-flat-4-3 Кровля ceiling, roof">
+<a href="renders/roof-flat-4-3.webp"><img width="440" height="275" alt="roof-flat-4-3 · VILLAGE Building Kit" src="renders/roof-flat-4-3.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-4-3</h2><p>Кровля · 4 × 0,2 × 3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-4-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="roof-flat-4-4" data-type="ROOF" data-search="roof-flat-4-4 Кровля ceiling, roof">
+<a href="renders/roof-flat-4-4.webp"><img width="440" height="275" alt="roof-flat-4-4 · VILLAGE Building Kit" src="renders/roof-flat-4-4.webp" loading="lazy"></a>
+<div class="data"><h2>roof-flat-4-4</h2><p>Кровля · 4 × 0,2 × 4 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, roof</dd>
+<dt>Разъёмы</dt><dd>2 · flat-roof</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/roof-flat-4-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="gable-end-4" data-type="GABLE" data-search="gable-end-4 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/gable-end-4.webp"><img width="440" height="275" alt="gable-end-4 · VILLAGE Building Kit" src="renders/gable-end-4.webp" loading="lazy"></a>
+<div class="data"><h2>gable-end-4</h2><p>Фронтоны · 8 × 2,22 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · gable-end-4</dd>
+<dt>Геометрия</dt><dd>16 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/gable-end-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="gable-end-5" data-type="GABLE" data-search="gable-end-5 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/gable-end-5.webp"><img width="440" height="275" alt="gable-end-5 · VILLAGE Building Kit" src="renders/gable-end-5.webp" loading="lazy"></a>
+<div class="data"><h2>gable-end-5</h2><p>Фронтоны · 10 × 3,18 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · gable-end-5</dd>
+<dt>Геометрия</dt><dd>16 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/gable-end-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-end-left-5" data-type="GABLE" data-search="shed-end-left-5 Фронтоны wallExterior, wallInterior">
+<a href="renders/shed-end-left-5.webp"><img width="440" height="275" alt="shed-end-left-5 · VILLAGE Building Kit" src="renders/shed-end-left-5.webp" loading="lazy"></a>
+<div class="data"><h2>shed-end-left-5</h2><p>Фронтоны · 5 × 0,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>16 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-end-left-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-end-right-5" data-type="GABLE" data-search="shed-end-right-5 Фронтоны wallExterior, wallInterior">
+<a href="renders/shed-end-right-5.webp"><img width="440" height="275" alt="shed-end-right-5 · VILLAGE Building Kit" src="renders/shed-end-right-5.webp" loading="lazy"></a>
+<div class="data"><h2>shed-end-right-5</h2><p>Фронтоны · 5 × 0,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>16 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-end-right-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-half-5" data-type="GABLE" data-search="shed-high-half-5 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-half-5.webp"><img width="440" height="275" alt="shed-high-half-5 · VILLAGE Building Kit" src="renders/shed-high-half-5.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-half-5</h2><p>Фронтоны · 0,5 × 0,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-half-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-1-5" data-type="GABLE" data-search="shed-high-1-5 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-1-5.webp"><img width="440" height="275" alt="shed-high-1-5 · VILLAGE Building Kit" src="renders/shed-high-1-5.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-1-5</h2><p>Фронтоны · 1 × 0,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-1-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-2-5" data-type="GABLE" data-search="shed-high-2-5 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-2-5.webp"><img width="440" height="275" alt="shed-high-2-5 · VILLAGE Building Kit" src="renders/shed-high-2-5.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-2-5</h2><p>Фронтоны · 2 × 0,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-2-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-3-5" data-type="GABLE" data-search="shed-high-3-5 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-3-5.webp"><img width="440" height="275" alt="shed-high-3-5 · VILLAGE Building Kit" src="renders/shed-high-3-5.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-3-5</h2><p>Фронтоны · 3 × 0,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-3-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-4-5" data-type="GABLE" data-search="shed-high-4-5 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-4-5.webp"><img width="440" height="275" alt="shed-high-4-5 · VILLAGE Building Kit" src="renders/shed-high-4-5.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-4-5</h2><p>Фронтоны · 4 × 0,75 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-4-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-end-left-8" data-type="GABLE" data-search="shed-end-left-8 Фронтоны wallExterior, wallInterior">
+<a href="renders/shed-end-left-8.webp"><img width="440" height="275" alt="shed-end-left-8 · VILLAGE Building Kit" src="renders/shed-end-left-8.webp" loading="lazy"></a>
+<div class="data"><h2>shed-end-left-8</h2><p>Фронтоны · 8 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>16 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-end-left-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-end-right-8" data-type="GABLE" data-search="shed-end-right-8 Фронтоны wallExterior, wallInterior">
+<a href="renders/shed-end-right-8.webp"><img width="440" height="275" alt="shed-end-right-8 · VILLAGE Building Kit" src="renders/shed-end-right-8.webp" loading="lazy"></a>
+<div class="data"><h2>shed-end-right-8</h2><p>Фронтоны · 8 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>16 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-end-right-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-half-8" data-type="GABLE" data-search="shed-high-half-8 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-half-8.webp"><img width="440" height="275" alt="shed-high-half-8 · VILLAGE Building Kit" src="renders/shed-high-half-8.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-half-8</h2><p>Фронтоны · 0,5 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-half-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-1-8" data-type="GABLE" data-search="shed-high-1-8 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-1-8.webp"><img width="440" height="275" alt="shed-high-1-8 · VILLAGE Building Kit" src="renders/shed-high-1-8.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-1-8</h2><p>Фронтоны · 1 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-1-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-2-8" data-type="GABLE" data-search="shed-high-2-8 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-2-8.webp"><img width="440" height="275" alt="shed-high-2-8 · VILLAGE Building Kit" src="renders/shed-high-2-8.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-2-8</h2><p>Фронтоны · 2 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-2-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-3-8" data-type="GABLE" data-search="shed-high-3-8 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-3-8.webp"><img width="440" height="275" alt="shed-high-3-8 · VILLAGE Building Kit" src="renders/shed-high-3-8.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-3-8</h2><p>Фронтоны · 3 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-3-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-4-8" data-type="GABLE" data-search="shed-high-4-8 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-4-8.webp"><img width="440" height="275" alt="shed-high-4-8 · VILLAGE Building Kit" src="renders/shed-high-4-8.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-4-8</h2><p>Фронтоны · 4 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-4-8.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-end-left-10" data-type="GABLE" data-search="shed-end-left-10 Фронтоны wallExterior, wallInterior">
+<a href="renders/shed-end-left-10.webp"><img width="440" height="275" alt="shed-end-left-10 · VILLAGE Building Kit" src="renders/shed-end-left-10.webp" loading="lazy"></a>
+<div class="data"><h2>shed-end-left-10</h2><p>Фронтоны · 10 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>16 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-end-left-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-end-right-10" data-type="GABLE" data-search="shed-end-right-10 Фронтоны wallExterior, wallInterior">
+<a href="renders/shed-end-right-10.webp"><img width="440" height="275" alt="shed-end-right-10 · VILLAGE Building Kit" src="renders/shed-end-right-10.webp" loading="lazy"></a>
+<div class="data"><h2>shed-end-right-10</h2><p>Фронтоны · 10 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>16 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-end-right-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-half-10" data-type="GABLE" data-search="shed-high-half-10 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-half-10.webp"><img width="440" height="275" alt="shed-high-half-10 · VILLAGE Building Kit" src="renders/shed-high-half-10.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-half-10</h2><p>Фронтоны · 0,5 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-half-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-1-10" data-type="GABLE" data-search="shed-high-1-10 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-1-10.webp"><img width="440" height="275" alt="shed-high-1-10 · VILLAGE Building Kit" src="renders/shed-high-1-10.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-1-10</h2><p>Фронтоны · 1 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-1-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-2-10" data-type="GABLE" data-search="shed-high-2-10 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-2-10.webp"><img width="440" height="275" alt="shed-high-2-10 · VILLAGE Building Kit" src="renders/shed-high-2-10.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-2-10</h2><p>Фронтоны · 2 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-2-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-3-10" data-type="GABLE" data-search="shed-high-3-10 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-3-10.webp"><img width="440" height="275" alt="shed-high-3-10 · VILLAGE Building Kit" src="renders/shed-high-3-10.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-3-10</h2><p>Фронтоны · 3 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-3-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="shed-high-4-10" data-type="GABLE" data-search="shed-high-4-10 Фронтоны trim, wallExterior, wallInterior">
+<a href="renders/shed-high-4-10.webp"><img width="440" height="275" alt="shed-high-4-10 · VILLAGE Building Kit" src="renders/shed-high-4-10.webp" loading="lazy"></a>
+<div class="data"><h2>shed-high-4-10</h2><p>Фронтоны · 4 × 1 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallExterior, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · roof-closure</dd>
+<dt>Геометрия</dt><dd>12 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/shed-high-4-10.glb">Открыть GLB</a></details></div>
+</article>
+<article id="column-porch" data-type="COLUMN" data-search="column-porch Колонны foundation, trim">
+<a href="renders/column-porch.webp"><img width="440" height="275" alt="column-porch · VILLAGE Building Kit" src="renders/column-porch.webp" loading="lazy"></a>
+<div class="data"><h2>column-porch</h2><p>Колонны · 0,21 × 3 × 0,21 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · column-base, column-cap</dd>
+<dt>Геометрия</dt><dd>324 треуг. · v1 · 3 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/column-porch.glb">Открыть GLB</a></details></div>
+</article>
+<article id="column-low" data-type="COLUMN" data-search="column-low Колонны foundation, trim">
+<a href="renders/column-low.webp"><img width="440" height="275" alt="column-low · VILLAGE Building Kit" src="renders/column-low.webp" loading="lazy"></a>
+<div class="data"><h2>column-low</h2><p>Колонны · 0,21 × 1,1 × 0,21 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>foundation, trim</dd>
+<dt>Разъёмы</dt><dd>2 · column-base, column-cap</dd>
+<dt>Геометрия</dt><dd>324 треуг. · v1 · 3 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/column-low.glb">Открыть GLB</a></details></div>
+</article>
+<article id="rail-1" data-type="RAIL" data-search="rail-1 Перила trim">
+<a href="renders/rail-1.webp"><img width="440" height="275" alt="rail-1 · VILLAGE Building Kit" src="renders/rail-1.webp" loading="lazy"></a>
+<div class="data"><h2>rail-1</h2><p>Перила · 1 × 1,06 × 0,12 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim</dd>
+<dt>Разъёмы</dt><dd>1 · deck-edge</dd>
+<dt>Геометрия</dt><dd>756 треуг. · v1 · 7 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/rail-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="rail-2" data-type="RAIL" data-search="rail-2 Перила trim">
+<a href="renders/rail-2.webp"><img width="440" height="275" alt="rail-2 · VILLAGE Building Kit" src="renders/rail-2.webp" loading="lazy"></a>
+<div class="data"><h2>rail-2</h2><p>Перила · 2 × 1,06 × 0,12 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim</dd>
+<dt>Разъёмы</dt><dd>1 · deck-edge</dd>
+<dt>Геометрия</dt><dd>1,404 треуг. · v1 · 13 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/rail-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="rail-3" data-type="RAIL" data-search="rail-3 Перила trim">
+<a href="renders/rail-3.webp"><img width="440" height="275" alt="rail-3 · VILLAGE Building Kit" src="renders/rail-3.webp" loading="lazy"></a>
+<div class="data"><h2>rail-3</h2><p>Перила · 3 × 1,06 × 0,12 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim</dd>
+<dt>Разъёмы</dt><dd>1 · deck-edge</dd>
+<dt>Геометрия</dt><dd>2,052 треуг. · v1 · 19 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/rail-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="partition-reveal-20" data-type="TRIM" data-search="partition-reveal-20 Отделочные элементы trim, wallInterior">
+<a href="renders/partition-reveal-20.webp"><img width="440" height="275" alt="partition-reveal-20 · VILLAGE Building Kit" src="renders/partition-reveal-20.webp" loading="lazy"></a>
+<div class="data"><h2>partition-reveal-20</h2><p>Отделочные элементы · 0,2 × 2,75 × 0,1 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim, wallInterior</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>444 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/partition-reveal-20.glb">Открыть GLB</a></details></div>
+</article>
+<article id="fascia-half" data-type="TRIM" data-search="fascia-half Отделочные элементы metal, trim">
+<a href="renders/fascia-half.webp"><img width="440" height="275" alt="fascia-half · VILLAGE Building Kit" src="renders/fascia-half.webp" loading="lazy"></a>
+<div class="data"><h2>fascia-half</h2><p>Отделочные элементы · 0,5 × 0,35 × 0,17 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>metal, trim</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>228 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/fascia-half.glb">Открыть GLB</a></details></div>
+</article>
+<article id="fascia-1" data-type="TRIM" data-search="fascia-1 Отделочные элементы metal, trim">
+<a href="renders/fascia-1.webp"><img width="440" height="275" alt="fascia-1 · VILLAGE Building Kit" src="renders/fascia-1.webp" loading="lazy"></a>
+<div class="data"><h2>fascia-1</h2><p>Отделочные элементы · 1 × 0,35 × 0,17 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>metal, trim</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>228 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/fascia-1.glb">Открыть GLB</a></details></div>
+</article>
+<article id="fascia-2" data-type="TRIM" data-search="fascia-2 Отделочные элементы metal, trim">
+<a href="renders/fascia-2.webp"><img width="440" height="275" alt="fascia-2 · VILLAGE Building Kit" src="renders/fascia-2.webp" loading="lazy"></a>
+<div class="data"><h2>fascia-2</h2><p>Отделочные элементы · 2 × 0,35 × 0,17 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>metal, trim</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>228 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/fascia-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="fascia-3" data-type="TRIM" data-search="fascia-3 Отделочные элементы metal, trim">
+<a href="renders/fascia-3.webp"><img width="440" height="275" alt="fascia-3 · VILLAGE Building Kit" src="renders/fascia-3.webp" loading="lazy"></a>
+<div class="data"><h2>fascia-3</h2><p>Отделочные элементы · 3 × 0,35 × 0,17 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>metal, trim</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>228 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/fascia-3.glb">Открыть GLB</a></details></div>
+</article>
+<article id="fascia-4" data-type="TRIM" data-search="fascia-4 Отделочные элементы metal, trim">
+<a href="renders/fascia-4.webp"><img width="440" height="275" alt="fascia-4 · VILLAGE Building Kit" src="renders/fascia-4.webp" loading="lazy"></a>
+<div class="data"><h2>fascia-4</h2><p>Отделочные элементы · 4 × 0,35 × 0,17 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>metal, trim</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>228 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/fascia-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="gable-rake-4" data-type="TRIM" data-search="gable-rake-4 Отделочные элементы trim">
+<a href="renders/gable-rake-4.webp"><img width="440" height="275" alt="gable-rake-4 · VILLAGE Building Kit" src="renders/gable-rake-4.webp" loading="lazy"></a>
+<div class="data"><h2>gable-rake-4</h2><p>Отделочные элементы · 0,1 × 2,59755 × 8,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/gable-rake-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="gable-rake-5" data-type="TRIM" data-search="gable-rake-5 Отделочные элементы trim">
+<a href="renders/gable-rake-5.webp"><img width="440" height="275" alt="gable-rake-5 · VILLAGE Building Kit" src="renders/gable-rake-5.webp" loading="lazy"></a>
+<div class="data"><h2>gable-rake-5</h2><p>Отделочные элементы · 0,1 × 3,59076 × 10,82 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/gable-rake-5.glb">Открыть GLB</a></details></div>
+</article>
+<article id="ridge-cap-2" data-type="TRIM" data-search="ridge-cap-2 Отделочные элементы metal">
+<a href="renders/ridge-cap-2.webp"><img width="440" height="275" alt="ridge-cap-2 · VILLAGE Building Kit" src="renders/ridge-cap-2.webp" loading="lazy"></a>
+<div class="data"><h2>ridge-cap-2</h2><p>Отделочные элементы · 2 × 0,19 × 0,28 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>metal</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/ridge-cap-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="ridge-cap-4" data-type="TRIM" data-search="ridge-cap-4 Отделочные элементы metal">
+<a href="renders/ridge-cap-4.webp"><img width="440" height="275" alt="ridge-cap-4 · VILLAGE Building Kit" src="renders/ridge-cap-4.webp" loading="lazy"></a>
+<div class="data"><h2>ridge-cap-4</h2><p>Отделочные элементы · 4 × 0,19 × 0,28 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>metal</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>20 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/ridge-cap-4.glb">Открыть GLB</a></details></div>
+</article>
+<article id="ceiling-lamp" data-type="TRIM" data-search="ceiling-lamp Отделочные элементы ceiling, metal">
+<a href="renders/ceiling-lamp.webp"><img width="440" height="275" alt="ceiling-lamp · VILLAGE Building Kit" src="renders/ceiling-lamp.webp" loading="lazy"></a>
+<div class="data"><h2>ceiling-lamp</h2><p>Отделочные элементы · 0,3 × 0,12 × 0,3 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>ceiling, metal</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>216 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/ceiling-lamp.glb">Открыть GLB</a></details></div>
+</article>
+<article id="kitchen-ledge-2" data-type="TRIM" data-search="kitchen-ledge-2 Отделочные элементы trim">
+<a href="renders/kitchen-ledge-2.webp"><img width="440" height="275" alt="kitchen-ledge-2 · VILLAGE Building Kit" src="renders/kitchen-ledge-2.webp" loading="lazy"></a>
+<div class="data"><h2>kitchen-ledge-2</h2><p>Отделочные элементы · 2 × 0,11 × 0,24 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>108 треуг. · v1 · 1 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/kitchen-ledge-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="cornice-2" data-type="TRIM" data-search="cornice-2 Отделочные элементы trim">
+<a href="renders/cornice-2.webp"><img width="440" height="275" alt="cornice-2 · VILLAGE Building Kit" src="renders/cornice-2.webp" loading="lazy"></a>
+<div class="data"><h2>cornice-2</h2><p>Отделочные элементы · 2 × 0,22 × 0,2 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>trim</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>216 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/cornice-2.glb">Открыть GLB</a></details></div>
+</article>
+<article id="gable-loft-window" data-type="TRIM" data-search="gable-loft-window Отделочные элементы glass, windowFrame">
+<a href="renders/gable-loft-window.webp"><img width="440" height="275" alt="gable-loft-window · VILLAGE Building Kit" src="renders/gable-loft-window.webp" loading="lazy"></a>
+<div class="data"><h2>gable-loft-window</h2><p>Отделочные элементы · 0,9 × 0,9 × 0,13 м</p>
+<details><summary>Геометрия и соединения</summary>
+<dl><dt>Слоты отделки</dt><dd>glass, windowFrame</dd>
+<dt>Разъёмы</dt><dd>1 · finish-mount</dd>
+<dt>Геометрия</dt><dd>324 треуг. · v1 · 0 объёмов коллизии</dd>
+<dt>Авторство</dt><dd>VILLAGE Building Kit</dd>
+</dl><a href="../../core/src/main/resources/building/modules/gable-loft-window.glb">Открыть GLB</a></details></div>
+</article></div></main>
+<script>
+const input=document.getElementById('query');
+const type=document.getElementById('type');
+const count=document.getElementById('count');
+const cards=[...document.querySelectorAll('article')];
+function filter() {
+    const terms=input.value.toLowerCase().trim().split(/\s+/);
+    let showing=0;
+    for(const card of cards) {
+        const matches=terms.every(term=>card.dataset.search.toLowerCase().includes(term));
+        card.hidden=!matches || type.value!=='' && card.dataset.type!==type.value;
+        if(!card.hidden) showing++;
+    }
+    count.textContent=showing ? 'Модулей · '+showing : 'Модули не найдены';
+}
+input.addEventListener('input',filter);
+type.addEventListener('change',filter);
+</script></body></html>

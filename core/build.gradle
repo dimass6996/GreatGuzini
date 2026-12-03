@@ -1,0 +1,51 @@
+dependencies {
+    api "com.badlogicgames.gdx:gdx:${rootProject.gdxVersion}"
+    implementation 'com.github.mgsx-dev.gdx-gltf:gltf:2.2.1'
+    testImplementation platform("org.junit:junit-bom:${rootProject.junitVersion}")
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('processResources') {
+    from(rootProject.file('ASSET_CATALOG.json'))
+}
+
+tasks.register('auditRegion', JavaExec) {
+    group = 'verification'
+    description = 'Measure the authored road profiles, crossings and access.'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'village.region.RegionAudit'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+}
+
+tasks.register('auditForest', JavaExec) {
+    group = 'verification'
+    description = 'Export stand counts, height ranges and inputs for region briefing maps.'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'village.region.ForestAudit'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+}
+
+tasks.register('auditCliff', JavaExec) {
+    group = 'verification'
+    description = 'Audit the cliff study geometry and protected road corridors.'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'village.region.CliffAudit'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+}
+
+tasks.register('auditLandscape', JavaExec) {
+    group = 'verification'
+    description = 'Compare the generated terrain with the survey and verify the river sections.'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'village.region.LandscapeAudit'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+}
+
+tasks.register('auditBuildingGround', JavaExec) {
+    group = 'verification'
+    description = 'Survey Building Kit footing depths against the existing eleven plot heightfields.'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'village.region.BuildingGroundProbe'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+}
