@@ -1,0 +1,39 @@
+{
+  "mass": 75,
+  "friction": 0.76,
+  "restitution": 0.04,
+  "linearDamping": 0.10,
+  "angularDamping": 0.38,
+  "passiveJointDamping": 0.52,
+  "active": { "walkSpeed": 1.65, "fallThreshold": 1.0, "jumpHeight": 0.71,
+    "gait": { "pelvisHeight": 0.97, "support": 0.86, "damping": 19, "forceLimit": 1.58,
+      "stepLength": 0.84, "lift": 0.29, "cadence": 3.25, "width": 1.08,
+      "knees": 1, "ankles": 1.18, "sway": 1 }
+  },
+  "muscles": {
+    "pelvis":    { "kp": 126, "kd": 21, "torque": 190, "reaction": 14 },
+    "chest":     { "kp": 54, "kd": 7.3, "torque": 76, "reaction": 13 },
+    "head":      { "kp": 45, "kd": 6.0, "torque": 39, "reaction": 21 },
+    "upper_arm": { "kp": 32, "kd": 4.1, "torque": 37, "reaction": 11 },
+    "forearm":   { "kp": 21, "kd": 3.0, "torque": 27, "reaction": 15 },
+    "hand":      { "kp": 9, "kd": 1.3, "torque": 13, "reaction": 17 },
+    "thigh":     { "kp": 74, "kd": 5.7, "torque": 106, "reaction": 18 },
+    "shin":      { "kp": 53, "kd": 4.2, "torque": 80, "reaction": 22 },
+    "foot":      { "kp": 27, "kd": 1.9, "torque": 35, "reaction": 23 }
+  },
+  "parts": {
+    "pelvis": 15, "chest": 33, "head": 10,
+    "upper_arm": 3.8, "forearm": 2.4, "hand": 1.4,
+    "thigh": 6.5, "shin": 4.2, "foot": 1.7
+  },
+  "joints": {
+    "chest":      { "cone": [22, 18, 19], "kp": 36, "kd": 6.2, "torque": 58 },
+    "head":       { "cone": [32, 29, 42], "kp": 14, "kd": 2.9, "torque": 20 },
+    "upper_arm":  { "cone": [74, 80, 52], "kp": 26, "kd": 3.8, "torque": 33 },
+    "forearm":    { "hinge": [-5, 136],   "kp": 16, "kd": 2.4, "torque": 24 },
+    "hand":       { "cone": [32, 38, 21], "kp": 7,  "kd": 1.1, "torque": 10 },
+    "thigh":      { "cone": [57, 48, 28], "kp": 34, "kd": 5.2, "torque": 49 },
+    "shin":       { "hinge": [-5, 131],   "kp": 24, "kd": 3.9, "torque": 36 },
+    "foot":       { "cone": [28, 19, 16], "kp": 11, "kd": 1.7, "torque": 15 }
+  }
+}

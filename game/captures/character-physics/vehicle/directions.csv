@@ -1,0 +1,5 @@
+shot,yaw,pedal,input_right,right_displacement,right_heading,physical_yaw,rendered_yaw,rendered_rim_side
+direction-a,0.0,1.0,-0.48,-1.6321,-0.4174,12.533,12.571,-0.851
+direction-d,23.0,1.0,0.48,1.5403,0.3946,-10.986,-11.015,0.852
+direction-reverse-a,-20.0,-1.0,-0.48,-0.5241,0.4062,12.858,12.894,-0.863
+direction-reverse-d,16.0,-1.0,0.48,0.4371,-0.3827,-11.233,-11.259,0.864

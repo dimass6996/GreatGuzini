@@ -149,14 +149,14 @@ final class CoreEditor {
             Grid a=resize(w.edge().a(),old,grown),b=resize(w.edge().b(),old,grown);
             if(a.equals(w.edge().a()) && b.equals(w.edge().b())) continue;
             Edge newEdge=new Edge(a,b);
-            updates.add(new Wall(w.id(),w.level(),newEdge,true));
+            updates.add(new Wall(w.id(),w.level(),newEdge,true,w.heightMm(),w.baseMm()));
             for(Opening o:p.all(Opening.class)) if(o.wall().equals(w.id())) {
                 int shift=w.edge().alongX()?w.edge().a().x()-newEdge.a().x():w.edge().a().z()-newEdge.a().z();
-                updates.add(new Opening(o.id(),o.wall(),o.along()+shift,o.width(),o.sillMm(),o.heightMm(),o.mountMm(),o.kind(),o.motion(),o.inward()));
+                updates.add(new Opening(o.id(),o.wall(),o.along()+shift,o.width(),o.sillMm(),o.heightMm(),o.mountMm(),o.kind(),o.motion(),o.inward(),o.leaf(),o.open()));
             }
         }
         for(Roof r:p.all(Roof.class)) if(r.level()==deck.level() && r.area().equals(old))
-            updates.add(new Roof(r.id(),r.level(),grown,r.form(),r.uphill(),r.riseMm(),r.overhangMm(),r.thicknessMm()));
+            updates.add(new Roof(r.id(),r.level(),grown,r.form(),r.uphill(),r.riseMm(),r.overhangMm(),r.thicknessMm(),r.liftMm()));
     }
 
     private static Grid resize(Grid p,Area a,Area b) {

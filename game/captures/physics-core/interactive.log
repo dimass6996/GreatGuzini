@@ -1,0 +1,14 @@
+> Task :core:compileJava UP-TO-DATE
+> Task :core:processResources UP-TO-DATE
+> Task :core:classes UP-TO-DATE
+> Task :core:jar UP-TO-DATE
+> Task :lwjgl3:compileJava UP-TO-DATE
+> Task :lwjgl3:processResources NO-SOURCE
+> Task :lwjgl3:classes UP-TO-DATE
+
+> Task :lwjgl3:runPhysicsCore
+Physics Core Lab | Bullet 287 | Mesa Intel(R) Graphics (RPL-P) | 1280x720
+
+BUILD SUCCESSFUL in 2s
+5 actionable tasks: 1 executed, 4 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.2/userguide/configuration_cache_enabling.html

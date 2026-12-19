@@ -130,7 +130,7 @@ public final class CoreExamples {
     }
 
     private Example done(String name,CoreGeometry.Ground ground,double x,double z,List<Bands> graphics) {
-        return new Example(name,new Blueprint(name,0,0,parts,finishes,graphics),ground,x,z);
+        return new Example(name,ExplicitOpenings.fromLegacy(new Blueprint(name,0,0,parts,finishes,graphics)),ground,x,z);
     }
 
     private void deck(String name,int level,Area area,DeckUse use) {

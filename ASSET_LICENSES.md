@@ -17,3 +17,5 @@
 Обязательная подпись для моделей текущей сцены — **3D Assets by SimplePolygon**. [Сайт автора](https://simplepolygon.net) · [Sketchfab](https://sketchfab.com/SimplePolygon) · [itch.io](https://simplepolygon.itch.io)
 
 Панель галереи использует растровый атлас Red Hat Text Medium. [SIL Open Font License](core/src/main/resources/fonts/LICENSE-Red-Hat-Text.txt)
+
+Источники и лицензии двигателя, колёс и остальных звуков автополигона перечислены в документации транспорта. [Звук и источники](VEHICLE_PHYSICS_LAB.md#звук-и-источники)

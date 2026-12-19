@@ -14,6 +14,7 @@ import com.badlogic.gdx.math.Intersector;
 import com.badlogic.gdx.math.Matrix4;
 import com.badlogic.gdx.math.Vector3;
 import com.badlogic.gdx.math.collision.BoundingBox;
+import village.dev.LabHud;
 import village.dev.FlyCamera;
 import village.dev.FrameCapture;
 import village.dev.FrameMetrics;
@@ -77,7 +78,7 @@ public final class BuildingCoreLab extends ApplicationAdapter {
         camera.near=.04f;camera.far=115;
         shapes=new ShapeRenderer();
         batch=new SpriteBatch();
-        font=new BitmapFont();
+        font=LabHud.font();
         metrics=new FrameMetrics(SAMPLES);
         renderer=new CoreLabRenderer(standard,camera);
         resize(Gdx.graphics.getWidth(),Gdx.graphics.getHeight());
@@ -476,9 +477,10 @@ public final class BuildingCoreLab extends ApplicationAdapter {
     }
 
     private void hud() {
-        int w=Gdx.graphics.getWidth(),h=Gdx.graphics.getHeight();
+        var layout = LabHud.current();
+        float w = layout.width(), h = layout.height();
         Gdx.gl.glDisable(GL20.GL_DEPTH_TEST);
-        shapes.setProjectionMatrix(screen);
+        shapes.setProjectionMatrix(layout.project(screen));
         shapes.begin(ShapeRenderer.ShapeType.Filled);
         shapes.setColor(.065f,.12f,.16f,.94f);shapes.rect(0,h-58,w,58);shapes.rect(0,0,w,64);
         float tab=w/(float)CoreEditor.Tool.values().length;
@@ -486,6 +488,7 @@ public final class BuildingCoreLab extends ApplicationAdapter {
             shapes.setColor(.16f,.37f,.42f,1);shapes.rect(tool.ordinal()*tab,h-54,tab-3,23);
         }
         shapes.end();
+        batch.setProjectionMatrix(screen);
         batch.begin();
         font.setColor(Color.WHITE);
         font.draw(batch,"VILLAGE / BUILDING CORE     "+session.plan().id()+"     ["+level+"]    "+(walking?"WALK":"EDIT")
@@ -510,8 +513,6 @@ public final class BuildingCoreLab extends ApplicationAdapter {
 
     @Override public void resize(int width,int height) {
         camera.viewportWidth=width;camera.viewportHeight=height;camera.update();
-        screen.setToOrtho2D(0,0,width,height);
-        if(batch!=null) batch.setProjectionMatrix(screen);
     }
 
     @Override public void dispose() {

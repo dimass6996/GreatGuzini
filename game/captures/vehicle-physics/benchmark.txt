@@ -1,0 +1,14 @@
+renderer=Mesa Intel(R) Graphics (RPL-P)
+width=1280
+height=720
+frames=150
+frame_mean_ms=23.250
+frame_p95_ms=31.465
+fps=43.01
+draws_min=680
+draws_max=680
+bullet_and_wheels_mean_ms=0.3293
+airborne_ticks=21
+landed=true
+item_contact=true
+two_car_contact=true

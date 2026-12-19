@@ -1,0 +1,2388 @@
+{
+"schema": 4,
+"id": "Building plot",
+"revision": 115,
+"elevationMm": 0,
+"elements": [
+	[ "level", "level-0", 0 ],
+	[
+		"foundation",
+		"piece-1-base",
+		[ 0, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-1-deck",
+		0,
+		[ 0, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-1",
+		"FOUNDATION",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[ "piece-1-base", "piece-1-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-2-base",
+		[ 6, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-2-deck",
+		0,
+		[ 6, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-2",
+		"FOUNDATION",
+		0,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-2-base", "piece-2-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-3-base",
+		[ 12, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-3-deck",
+		0,
+		[ 12, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-3",
+		"FOUNDATION",
+		0,
+		[ 12, 0 ],
+		"SOUTH",
+		[ "piece-3-base", "piece-3-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-4-base",
+		[ 0, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-4-deck",
+		0,
+		[ 0, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-4",
+		"FOUNDATION",
+		0,
+		[ 0, 6 ],
+		"SOUTH",
+		[ "piece-4-base", "piece-4-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-5-base",
+		[ 6, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-5-deck",
+		0,
+		[ 6, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-5",
+		"FOUNDATION",
+		0,
+		[ 6, 6 ],
+		"SOUTH",
+		[ "piece-5-base", "piece-5-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-6-base",
+		[ 12, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-6-deck",
+		0,
+		[ 12, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-6",
+		"FOUNDATION",
+		0,
+		[ 12, 6 ],
+		"SOUTH",
+		[ "piece-6-base", "piece-6-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-7-base",
+		[ 0, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-7-deck",
+		0,
+		[ 0, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-7",
+		"FOUNDATION",
+		0,
+		[ 0, 12 ],
+		"SOUTH",
+		[ "piece-7-base", "piece-7-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-8-base",
+		[ 6, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-8-deck",
+		0,
+		[ 6, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-8",
+		"FOUNDATION",
+		0,
+		[ 6, 12 ],
+		"SOUTH",
+		[ "piece-8-base", "piece-8-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-9-base",
+		[ 12, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-9-deck",
+		0,
+		[ 12, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-9",
+		"FOUNDATION",
+		0,
+		[ 12, 12 ],
+		"SOUTH",
+		[ "piece-9-base", "piece-9-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-10-base",
+		[ 0, 18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-10-deck",
+		0,
+		[ 0, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-10",
+		"FOUNDATION",
+		0,
+		[ 0, 18 ],
+		"SOUTH",
+		[ "piece-10-base", "piece-10-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-11-base",
+		[ 6, 18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-11-deck",
+		0,
+		[ 6, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-11",
+		"FOUNDATION",
+		0,
+		[ 6, 18 ],
+		"SOUTH",
+		[ "piece-11-base", "piece-11-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-12-base",
+		[ 12, 18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-12-deck",
+		0,
+		[ 12, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-12",
+		"FOUNDATION",
+		0,
+		[ 12, 18 ],
+		"SOUTH",
+		[ "piece-12-base", "piece-12-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-13-base",
+		[ 18, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-13-deck",
+		0,
+		[ 18, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-13",
+		"FOUNDATION",
+		0,
+		[ 18, 6 ],
+		"SOUTH",
+		[ "piece-13-base", "piece-13-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-14-base",
+		[ 18, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-14-deck",
+		0,
+		[ 18, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-14",
+		"FOUNDATION",
+		0,
+		[ 18, 12 ],
+		"SOUTH",
+		[ "piece-14-base", "piece-14-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-15-base",
+		[ 0, -6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-15-deck",
+		0,
+		[ 0, -6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-15",
+		"FOUNDATION",
+		0,
+		[ 0, -6 ],
+		"SOUTH",
+		[ "piece-15-base", "piece-15-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-16-base",
+		[ 6, -3, 6, 3 ]
+	],
+	[
+		"deck",
+		"piece-16-deck",
+		0,
+		[ 6, -3, 6, 3 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-16",
+		"HALF_FOUNDATION",
+		0,
+		[ 6, -3 ],
+		"SOUTH",
+		[ "piece-16-base", "piece-16-deck" ],
+		"",
+		"brick-collection.hearth.half_foundation"
+	],
+	[
+		"wall",
+		"piece-17-wall",
+		0,
+		[
+			[ 0, 0 ],
+			[ 6, 0 ]
+		],
+		false,
+		0,
+		0
+	],
+	[ "opening", "piece-17-opening", "piece-17-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", 1, true, true ],
+	[
+		"piece",
+		"piece-17",
+		"DOOR_WALL",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[ "piece-17-wall", "piece-17-opening" ],
+		"",
+		"brick-collection.hearth.door_wall"
+	],
+	[
+		"piece",
+		"piece-18",
+		"DOOR",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[],
+		"piece-17-opening",
+		"brick-collection.hearth.door"
+	],
+	[
+		"wall",
+		"piece-19-wall",
+		0,
+		[
+			[ 0, 24 ],
+			[ 6, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-19",
+		"WALL",
+		0,
+		[ 0, 24 ],
+		"NORTH",
+		[ "piece-19-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-20-wall",
+		0,
+		[
+			[ 6, 0 ],
+			[ 12, 0 ]
+		],
+		false,
+		0,
+		0
+	],
+	[ "opening", "piece-20-opening", "piece-20-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-20",
+		"WINDOW_WALL",
+		0,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-20-wall", "piece-20-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-21-frame", "piece-20-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-21",
+		"WINDOW",
+		0,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-21-frame" ],
+		"piece-20-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-22-wall",
+		0,
+		[
+			[ 6, 24 ],
+			[ 12, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-22",
+		"WALL",
+		0,
+		[ 6, 24 ],
+		"NORTH",
+		[ "piece-22-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-23-wall",
+		0,
+		[
+			[ 12, 0 ],
+			[ 18, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-23-opening", "piece-23-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-23",
+		"WINDOW_WALL",
+		0,
+		[ 12, 0 ],
+		"SOUTH",
+		[ "piece-23-wall", "piece-23-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-24-frame", "piece-23-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-24",
+		"WINDOW",
+		0,
+		[ 12, 0 ],
+		"SOUTH",
+		[ "piece-24-frame" ],
+		"piece-23-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-25-wall",
+		0,
+		[
+			[ 12, 24 ],
+			[ 18, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-25",
+		"WALL",
+		0,
+		[ 12, 24 ],
+		"NORTH",
+		[ "piece-25-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-26-wall",
+		0,
+		[
+			[ 0, 0 ],
+			[ 0, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-26-opening", "piece-26-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-26",
+		"WINDOW_WALL",
+		0,
+		[ 0, 0 ],
+		"EAST",
+		[ "piece-26-wall", "piece-26-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-27-frame", "piece-26-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-27",
+		"WINDOW",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[ "piece-27-frame" ],
+		"piece-26-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-28-wall",
+		0,
+		[
+			[ 18, 0 ],
+			[ 18, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-28",
+		"WALL",
+		0,
+		[ 18, 0 ],
+		"WEST",
+		[ "piece-28-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-29-wall",
+		0,
+		[
+			[ 0, 6 ],
+			[ 0, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-29",
+		"WALL",
+		0,
+		[ 0, 6 ],
+		"EAST",
+		[ "piece-29-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-30-wall",
+		0,
+		[
+			[ 18, 6 ],
+			[ 18, 12 ]
+		],
+		false,
+		0,
+		0
+	],
+	[ "opening", "piece-30-opening", "piece-30-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", -1, false, false ],
+	[
+		"piece",
+		"piece-30",
+		"DOOR_WALL",
+		0,
+		[ 18, 6 ],
+		"WEST",
+		[ "piece-30-wall", "piece-30-opening" ],
+		"",
+		"brick-collection.hearth.door_wall"
+	],
+	[
+		"wall",
+		"piece-31-wall",
+		0,
+		[
+			[ 0, 12 ],
+			[ 0, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-31-opening", "piece-31-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-31",
+		"WINDOW_WALL",
+		0,
+		[ 0, 12 ],
+		"EAST",
+		[ "piece-31-wall", "piece-31-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-32-frame", "piece-31-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-32",
+		"WINDOW",
+		0,
+		[ 0, 12 ],
+		"SOUTH",
+		[ "piece-32-frame" ],
+		"piece-31-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-33-wall",
+		0,
+		[
+			[ 18, 12 ],
+			[ 18, 18 ]
+		],
+		false,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-33",
+		"WALL",
+		0,
+		[ 18, 12 ],
+		"WEST",
+		[ "piece-33-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-34-wall",
+		0,
+		[
+			[ 0, 18 ],
+			[ 0, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-34",
+		"WALL",
+		0,
+		[ 0, 18 ],
+		"EAST",
+		[ "piece-34-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-35-wall",
+		0,
+		[
+			[ 18, 18 ],
+			[ 18, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-35",
+		"WALL",
+		0,
+		[ 18, 18 ],
+		"WEST",
+		[ "piece-35-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-36-wall",
+		0,
+		[
+			[ 18, 6 ],
+			[ 24, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-36-opening", "piece-36-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-36",
+		"WINDOW_WALL",
+		0,
+		[ 18, 6 ],
+		"SOUTH",
+		[ "piece-36-wall", "piece-36-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-37-frame", "piece-36-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-37",
+		"WINDOW",
+		0,
+		[ 18, 6 ],
+		"SOUTH",
+		[ "piece-37-frame" ],
+		"piece-36-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-38-wall",
+		0,
+		[
+			[ 24, 6 ],
+			[ 24, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-38-opening", "piece-38-wall", 1, 4, 260, 2200, 0, "PANORAMA", "NONE", -1, true, false ],
+	[
+		"piece",
+		"piece-38",
+		"PANORAMA_WALL",
+		0,
+		[ 24, 6 ],
+		"WEST",
+		[ "piece-38-wall", "piece-38-opening" ],
+		"",
+		"brick-collection.hearth.panorama_wall"
+	],
+	[
+		"piece",
+		"piece-39",
+		"PANORAMA",
+		0,
+		[ 24, 6 ],
+		"SOUTH",
+		[],
+		"piece-38-opening",
+		"brick-collection.hearth.panorama"
+	],
+	[
+		"wall",
+		"piece-40-wall",
+		0,
+		[
+			[ 24, 12 ],
+			[ 24, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-40",
+		"WALL",
+		0,
+		[ 24, 12 ],
+		"WEST",
+		[ "piece-40-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-41-wall",
+		0,
+		[
+			[ 18, 18 ],
+			[ 24, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-41",
+		"WALL",
+		0,
+		[ 18, 18 ],
+		"NORTH",
+		[ "piece-41-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"roof",
+		"piece-42-roof",
+		0,
+		[ 18, 6, 6, 3 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-42",
+		"HALF_SHED",
+		0,
+		[ 18, 6 ],
+		"WEST",
+		[ "piece-42-roof" ],
+		"",
+		"brick-collection.hearth.half_shed"
+	],
+	[
+		"roof",
+		"piece-43-roof",
+		0,
+		[ 18, 9, 6, 3 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-43",
+		"HALF_SHED",
+		0,
+		[ 18, 9 ],
+		"WEST",
+		[ "piece-43-roof" ],
+		"",
+		"brick-collection.hearth.half_shed"
+	],
+	[
+		"roof",
+		"piece-44-roof",
+		0,
+		[ 18, 12, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-44",
+		"SHED",
+		0,
+		[ 18, 12 ],
+		"WEST",
+		[ "piece-44-roof" ],
+		"",
+		"brick-collection.hearth.shed"
+	],
+	[
+		"gable-panel",
+		"piece-45-panel",
+		"piece-36-wall",
+		"piece-42-roof",
+		[
+			[ 18, 6 ],
+			[ 24, 6 ]
+		]
+	],
+	[
+		"piece",
+		"piece-45",
+		"GABLE_PANEL",
+		0,
+		[ 18, 6 ],
+		"WEST",
+		[ "piece-45-panel" ],
+		"",
+		"brick-collection.hearth.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-46-panel",
+		"piece-41-wall",
+		"piece-44-roof",
+		[
+			[ 18, 18 ],
+			[ 24, 18 ]
+		]
+	],
+	[
+		"piece",
+		"piece-46",
+		"GABLE_PANEL",
+		0,
+		[ 18, 18 ],
+		"WEST",
+		[ "piece-46-panel" ],
+		"",
+		"brick-collection.hearth.gable_panel"
+	],
+	[
+		"column",
+		"piece-47-column",
+		0,
+		[ 0, -6 ],
+		"piece-15-deck",
+		0
+	],
+	[
+		"piece",
+		"piece-47",
+		"COLUMN",
+		0,
+		[ 0, -6 ],
+		"WEST",
+		[ "piece-47-column" ],
+		"",
+		"countryside.honey.column"
+	],
+	[
+		"column",
+		"piece-48-column",
+		0,
+		[ 6, -6 ],
+		"piece-15-deck",
+		0
+	],
+	[
+		"piece",
+		"piece-48",
+		"COLUMN",
+		0,
+		[ 6, -6 ],
+		"WEST",
+		[ "piece-48-column" ],
+		"",
+		"countryside.honey.column"
+	],
+	[
+		"roof",
+		"piece-49-roof",
+		0,
+		[ 0, -6, 6, 6 ],
+		"GABLE",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-49",
+		"RIDGE",
+		0,
+		[ 0, -6 ],
+		"EAST",
+		[ "piece-49-roof" ],
+		"",
+		"brick-collection.hearth.ridge"
+	],
+	[
+		"access",
+		"piece-50-access",
+		"piece-15-deck",
+		[ 6, -9 ],
+		"SOUTH",
+		6,
+		3,
+		false
+	],
+	[
+		"piece",
+		"piece-50",
+		"STEPS",
+		0,
+		[ 0, -6 ],
+		"SOUTH",
+		[ "piece-50-access" ],
+		"",
+		"countryside.honey.steps"
+	],
+	[ "level", "level-1", 1 ],
+	[
+		"deck",
+		"piece-51-deck",
+		1,
+		[ 0, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-51",
+		"FLOOR",
+		1,
+		[ 0, 0 ],
+		"EAST",
+		[ "piece-51-deck" ],
+		"",
+		"brick-collection.hearth.floor"
+	],
+	[
+		"deck",
+		"piece-52-deck",
+		1,
+		[ 12, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-52",
+		"FLOOR",
+		1,
+		[ 12, 0 ],
+		"EAST",
+		[ "piece-52-deck" ],
+		"",
+		"brick-collection.hearth.floor"
+	],
+	[
+		"deck",
+		"piece-53-deck",
+		1,
+		[ 6, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-53",
+		"FLOOR",
+		1,
+		[ 6, 0 ],
+		"EAST",
+		[ "piece-53-deck" ],
+		"",
+		"brick-collection.hearth.floor"
+	],
+	[
+		"deck",
+		"piece-54-deck",
+		1,
+		[ 0, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-54",
+		"FLOOR",
+		1,
+		[ 0, 6 ],
+		"EAST",
+		[ "piece-54-deck" ],
+		"",
+		"brick-collection.hearth.floor"
+	],
+	[
+		"deck",
+		"piece-55-deck",
+		1,
+		[ 12, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-55",
+		"FLOOR",
+		1,
+		[ 12, 6 ],
+		"EAST",
+		[ "piece-55-deck" ],
+		"",
+		"brick-collection.hearth.floor"
+	],
+	[
+		"deck",
+		"piece-56-deck",
+		1,
+		[ 6, 6, 3, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-56",
+		"HALF_FLOOR",
+		1,
+		[ 6, 6 ],
+		"EAST",
+		[ "piece-56-deck" ],
+		"",
+		"brick-collection.hearth.half_floor"
+	],
+	[
+		"deck",
+		"piece-57-deck",
+		1,
+		[ 0, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-57",
+		"FLOOR",
+		1,
+		[ 0, 12 ],
+		"EAST",
+		[ "piece-57-deck" ],
+		"",
+		"brick-collection.hearth.floor"
+	],
+	[
+		"deck",
+		"piece-58-deck",
+		1,
+		[ 12, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-58",
+		"FLOOR",
+		1,
+		[ 12, 12 ],
+		"EAST",
+		[ "piece-58-deck" ],
+		"",
+		"brick-collection.hearth.floor"
+	],
+	[
+		"deck",
+		"piece-59-deck",
+		1,
+		[ 6, 12, 3, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-59",
+		"HALF_FLOOR",
+		1,
+		[ 6, 12 ],
+		"EAST",
+		[ "piece-59-deck" ],
+		"",
+		"brick-collection.hearth.half_floor"
+	],
+	[
+		"deck",
+		"piece-60-deck",
+		1,
+		[ 0, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-60",
+		"FLOOR",
+		1,
+		[ 0, 18 ],
+		"EAST",
+		[ "piece-60-deck" ],
+		"",
+		"brick-collection.hearth.floor"
+	],
+	[
+		"deck",
+		"piece-61-deck",
+		1,
+		[ 12, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-61",
+		"FLOOR",
+		1,
+		[ 12, 18 ],
+		"EAST",
+		[ "piece-61-deck" ],
+		"",
+		"brick-collection.hearth.floor"
+	],
+	[
+		"deck",
+		"piece-62-deck",
+		1,
+		[ 6, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-62",
+		"FLOOR",
+		1,
+		[ 6, 18 ],
+		"EAST",
+		[ "piece-62-deck" ],
+		"",
+		"brick-collection.hearth.floor"
+	],
+	[
+		"stair",
+		"piece-63-stair",
+		0,
+		[ 6, 6 ],
+		"SOUTH",
+		3,
+		17,
+		281,
+		"STRAIGHT",
+		8,
+		true,
+		"STRAIGHT"
+	],
+	[
+		"piece",
+		"piece-63",
+		"STRAIGHT",
+		0,
+		[ 6, 6 ],
+		"SOUTH",
+		[ "piece-63-stair" ],
+		"",
+		"countryside.honey.straight"
+	],
+	[
+		"wall",
+		"piece-64-wall",
+		1,
+		[
+			[ 0, 0 ],
+			[ 6, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-64-opening", "piece-64-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-64",
+		"WINDOW_WALL",
+		1,
+		[ 0, 0 ],
+		"SOUTH",
+		[ "piece-64-wall", "piece-64-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-65-frame", "piece-64-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-65",
+		"WINDOW",
+		1,
+		[ 0, 0 ],
+		"SOUTH",
+		[ "piece-65-frame" ],
+		"piece-64-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-66-wall",
+		1,
+		[
+			[ 0, 24 ],
+			[ 6, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-66-opening", "piece-66-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", -1, true, false ],
+	[
+		"piece",
+		"piece-66",
+		"WINDOW_WALL",
+		1,
+		[ 0, 24 ],
+		"NORTH",
+		[ "piece-66-wall", "piece-66-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-67-frame", "piece-66-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-67",
+		"WINDOW",
+		1,
+		[ 0, 24 ],
+		"SOUTH",
+		[ "piece-67-frame" ],
+		"piece-66-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-68-wall",
+		1,
+		[
+			[ 6, 0 ],
+			[ 12, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-68-opening", "piece-68-wall", 1, 4, 260, 2200, 0, "PANORAMA", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-68",
+		"PANORAMA_WALL",
+		1,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-68-wall", "piece-68-opening" ],
+		"",
+		"brick-collection.hearth.panorama_wall"
+	],
+	[
+		"piece",
+		"piece-69",
+		"PANORAMA",
+		1,
+		[ 6, 0 ],
+		"SOUTH",
+		[],
+		"piece-68-opening",
+		"brick-collection.hearth.panorama"
+	],
+	[
+		"wall",
+		"piece-70-wall",
+		1,
+		[
+			[ 6, 24 ],
+			[ 12, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-70",
+		"WALL",
+		1,
+		[ 6, 24 ],
+		"NORTH",
+		[ "piece-70-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-71-wall",
+		1,
+		[
+			[ 12, 0 ],
+			[ 18, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-71-opening", "piece-71-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-71",
+		"WINDOW_WALL",
+		1,
+		[ 12, 0 ],
+		"SOUTH",
+		[ "piece-71-wall", "piece-71-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-72-frame", "piece-71-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-72",
+		"WINDOW",
+		1,
+		[ 12, 0 ],
+		"SOUTH",
+		[ "piece-72-frame" ],
+		"piece-71-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-73-wall",
+		1,
+		[
+			[ 12, 24 ],
+			[ 18, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-73-opening", "piece-73-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", -1, true, false ],
+	[
+		"piece",
+		"piece-73",
+		"WINDOW_WALL",
+		1,
+		[ 12, 24 ],
+		"NORTH",
+		[ "piece-73-wall", "piece-73-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-74-frame", "piece-73-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-74",
+		"WINDOW",
+		1,
+		[ 12, 24 ],
+		"SOUTH",
+		[ "piece-74-frame" ],
+		"piece-73-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-75-wall",
+		1,
+		[
+			[ 0, 0 ],
+			[ 0, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-75",
+		"WALL",
+		1,
+		[ 0, 0 ],
+		"EAST",
+		[ "piece-75-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-76-wall",
+		1,
+		[
+			[ 18, 0 ],
+			[ 18, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-76",
+		"WALL",
+		1,
+		[ 18, 0 ],
+		"WEST",
+		[ "piece-76-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-77-wall",
+		1,
+		[
+			[ 0, 6 ],
+			[ 0, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-77-opening", "piece-77-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-77",
+		"WINDOW_WALL",
+		1,
+		[ 0, 6 ],
+		"EAST",
+		[ "piece-77-wall", "piece-77-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-78-frame", "piece-77-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-78",
+		"WINDOW",
+		1,
+		[ 0, 6 ],
+		"SOUTH",
+		[ "piece-78-frame" ],
+		"piece-77-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-79-wall",
+		1,
+		[
+			[ 18, 6 ],
+			[ 18, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-79-opening", "piece-79-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", -1, true, false ],
+	[
+		"piece",
+		"piece-79",
+		"WINDOW_WALL",
+		1,
+		[ 18, 6 ],
+		"WEST",
+		[ "piece-79-wall", "piece-79-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-80-frame", "piece-79-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-80",
+		"WINDOW",
+		1,
+		[ 18, 6 ],
+		"SOUTH",
+		[ "piece-80-frame" ],
+		"piece-79-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-81-wall",
+		1,
+		[
+			[ 0, 12 ],
+			[ 0, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-81-opening", "piece-81-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-81",
+		"WINDOW_WALL",
+		1,
+		[ 0, 12 ],
+		"EAST",
+		[ "piece-81-wall", "piece-81-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-82-frame", "piece-81-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-82",
+		"WINDOW",
+		1,
+		[ 0, 12 ],
+		"SOUTH",
+		[ "piece-82-frame" ],
+		"piece-81-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-83-wall",
+		1,
+		[
+			[ 18, 12 ],
+			[ 18, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-83-opening", "piece-83-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", -1, true, false ],
+	[
+		"piece",
+		"piece-83",
+		"WINDOW_WALL",
+		1,
+		[ 18, 12 ],
+		"WEST",
+		[ "piece-83-wall", "piece-83-opening" ],
+		"",
+		"brick-collection.hearth.window_wall"
+	],
+	[ "insert", "piece-84-frame", "piece-83-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-84",
+		"WINDOW",
+		1,
+		[ 18, 12 ],
+		"SOUTH",
+		[ "piece-84-frame" ],
+		"piece-83-opening",
+		"brick-collection.hearth.window"
+	],
+	[
+		"wall",
+		"piece-85-wall",
+		1,
+		[
+			[ 0, 18 ],
+			[ 0, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-85",
+		"WALL",
+		1,
+		[ 0, 18 ],
+		"EAST",
+		[ "piece-85-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-86-wall",
+		1,
+		[
+			[ 18, 18 ],
+			[ 18, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-86",
+		"WALL",
+		1,
+		[ 18, 18 ],
+		"WEST",
+		[ "piece-86-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"roof",
+		"piece-87-roof",
+		1,
+		[ 0, 0, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-87",
+		"SHED",
+		1,
+		[ 0, 0 ],
+		"EAST",
+		[ "piece-87-roof" ],
+		"",
+		"brick-collection.hearth.shed"
+	],
+	[
+		"roof",
+		"piece-88-roof",
+		1,
+		[ 12, 0, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-88",
+		"SHED",
+		1,
+		[ 12, 0 ],
+		"WEST",
+		[ "piece-88-roof" ],
+		"",
+		"brick-collection.hearth.shed"
+	],
+	[
+		"roof",
+		"piece-89-roof",
+		1,
+		[ 6, 0, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-89",
+		"RIDGE",
+		1,
+		[ 6, 0 ],
+		"EAST",
+		[ "piece-89-roof" ],
+		"",
+		"brick-collection.hearth.ridge"
+	],
+	[
+		"roof",
+		"piece-90-roof",
+		1,
+		[ 0, 6, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-90",
+		"SHED",
+		1,
+		[ 0, 6 ],
+		"EAST",
+		[ "piece-90-roof" ],
+		"",
+		"brick-collection.hearth.shed"
+	],
+	[
+		"roof",
+		"piece-91-roof",
+		1,
+		[ 12, 6, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-91",
+		"SHED",
+		1,
+		[ 12, 6 ],
+		"WEST",
+		[ "piece-91-roof" ],
+		"",
+		"brick-collection.hearth.shed"
+	],
+	[
+		"roof",
+		"piece-92-roof",
+		1,
+		[ 6, 6, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-92",
+		"RIDGE",
+		1,
+		[ 6, 6 ],
+		"EAST",
+		[ "piece-92-roof" ],
+		"",
+		"brick-collection.hearth.ridge"
+	],
+	[
+		"roof",
+		"piece-93-roof",
+		1,
+		[ 0, 12, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-93",
+		"SHED",
+		1,
+		[ 0, 12 ],
+		"EAST",
+		[ "piece-93-roof" ],
+		"",
+		"brick-collection.hearth.shed"
+	],
+	[
+		"roof",
+		"piece-94-roof",
+		1,
+		[ 12, 12, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-94",
+		"SHED",
+		1,
+		[ 12, 12 ],
+		"WEST",
+		[ "piece-94-roof" ],
+		"",
+		"brick-collection.hearth.shed"
+	],
+	[
+		"roof",
+		"piece-95-roof",
+		1,
+		[ 6, 12, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-95",
+		"RIDGE",
+		1,
+		[ 6, 12 ],
+		"EAST",
+		[ "piece-95-roof" ],
+		"",
+		"brick-collection.hearth.ridge"
+	],
+	[
+		"roof",
+		"piece-96-roof",
+		1,
+		[ 0, 18, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-96",
+		"SHED",
+		1,
+		[ 0, 18 ],
+		"EAST",
+		[ "piece-96-roof" ],
+		"",
+		"brick-collection.hearth.shed"
+	],
+	[
+		"roof",
+		"piece-97-roof",
+		1,
+		[ 12, 18, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-97",
+		"SHED",
+		1,
+		[ 12, 18 ],
+		"WEST",
+		[ "piece-97-roof" ],
+		"",
+		"brick-collection.hearth.shed"
+	],
+	[
+		"roof",
+		"piece-98-roof",
+		1,
+		[ 6, 18, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-98",
+		"RIDGE",
+		1,
+		[ 6, 18 ],
+		"EAST",
+		[ "piece-98-roof" ],
+		"",
+		"brick-collection.hearth.ridge"
+	],
+	[
+		"gable-panel",
+		"piece-99-panel",
+		"piece-64-wall",
+		"piece-87-roof",
+		[
+			[ 0, 0 ],
+			[ 6, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-99",
+		"GABLE_PANEL",
+		1,
+		[ 0, 0 ],
+		"EAST",
+		[ "piece-99-panel" ],
+		"",
+		"brick-collection.hearth.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-100-panel",
+		"piece-66-wall",
+		"piece-96-roof",
+		[
+			[ 0, 24 ],
+			[ 6, 24 ]
+		]
+	],
+	[
+		"piece",
+		"piece-100",
+		"GABLE_PANEL",
+		1,
+		[ 0, 24 ],
+		"EAST",
+		[ "piece-100-panel" ],
+		"",
+		"brick-collection.hearth.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-101-panel",
+		"piece-68-wall",
+		"piece-89-roof",
+		[
+			[ 6, 0 ],
+			[ 12, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-101",
+		"GABLE_PANEL",
+		1,
+		[ 6, 0 ],
+		"EAST",
+		[ "piece-101-panel" ],
+		"",
+		"brick-collection.hearth.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-102-panel",
+		"piece-70-wall",
+		"piece-98-roof",
+		[
+			[ 6, 24 ],
+			[ 12, 24 ]
+		]
+	],
+	[
+		"piece",
+		"piece-102",
+		"GABLE_PANEL",
+		1,
+		[ 6, 24 ],
+		"EAST",
+		[ "piece-102-panel" ],
+		"",
+		"brick-collection.hearth.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-103-panel",
+		"piece-71-wall",
+		"piece-88-roof",
+		[
+			[ 12, 0 ],
+			[ 18, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-103",
+		"GABLE_PANEL",
+		1,
+		[ 12, 0 ],
+		"EAST",
+		[ "piece-103-panel" ],
+		"",
+		"brick-collection.hearth.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-104-panel",
+		"piece-73-wall",
+		"piece-97-roof",
+		[
+			[ 12, 24 ],
+			[ 18, 24 ]
+		]
+	],
+	[
+		"piece",
+		"piece-104",
+		"GABLE_PANEL",
+		1,
+		[ 12, 24 ],
+		"EAST",
+		[ "piece-104-panel" ],
+		"",
+		"brick-collection.hearth.gable_panel"
+	],
+	[
+		"foundation",
+		"piece-105-base",
+		[ -24, -12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-105-deck",
+		0,
+		[ -24, -12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-105",
+		"FOUNDATION",
+		0,
+		[ -24, -12 ],
+		"EAST",
+		[ "piece-105-base", "piece-105-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-106-base",
+		[ -18, -12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-106-deck",
+		0,
+		[ -18, -12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-106",
+		"FOUNDATION",
+		0,
+		[ -18, -12 ],
+		"EAST",
+		[ "piece-106-base", "piece-106-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"foundation",
+		"piece-107-base",
+		[ -24, -6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-107-deck",
+		0,
+		[ -24, -6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-107",
+		"FOUNDATION",
+		0,
+		[ -24, -6 ],
+		"EAST",
+		[ "piece-107-base", "piece-107-deck" ],
+		"",
+		"brick-collection.hearth.foundation"
+	],
+	[
+		"wall",
+		"piece-108-wall",
+		0,
+		[
+			[ -24, -12 ],
+			[ -18, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-108",
+		"WALL",
+		0,
+		[ -24, -12 ],
+		"SOUTH",
+		[ "piece-108-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-109-wall",
+		0,
+		[
+			[ -18, -12 ],
+			[ -15, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-109",
+		"NARROW_WALL",
+		0,
+		[ -18, -12 ],
+		"SOUTH",
+		[ "piece-109-wall" ],
+		"",
+		"brick-collection.hearth.narrow_wall"
+	],
+	[
+		"wall",
+		"piece-110-wall",
+		0,
+		[
+			[ -15, -12 ],
+			[ -12, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-110",
+		"NARROW_WALL",
+		0,
+		[ -15, -12 ],
+		"SOUTH",
+		[ "piece-110-wall" ],
+		"",
+		"countryside.honey.narrow_wall"
+	],
+	[
+		"wall",
+		"piece-111-wall",
+		0,
+		[
+			[ -24, -12 ],
+			[ -24, -6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-111",
+		"WALL",
+		0,
+		[ -24, -12 ],
+		"EAST",
+		[ "piece-111-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-112-wall",
+		0,
+		[
+			[ -24, -6 ],
+			[ -24, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-112",
+		"WALL",
+		0,
+		[ -24, -6 ],
+		"EAST",
+		[ "piece-112-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	],
+	[
+		"wall",
+		"piece-113-wall",
+		0,
+		[
+			[ -18, -6 ],
+			[ -15, -6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-113",
+		"NARROW_WALL",
+		0,
+		[ -18, -6 ],
+		"NORTH",
+		[ "piece-113-wall" ],
+		"",
+		"brick-collection.hearth.narrow_wall"
+	],
+	[
+		"wall",
+		"piece-114-wall",
+		0,
+		[
+			[ -18, -6 ],
+			[ -18, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-114",
+		"WALL",
+		0,
+		[ -18, -6 ],
+		"WEST",
+		[ "piece-114-wall" ],
+		"",
+		"brick-collection.hearth.wall"
+	]
+],
+"paint": [],
+"graphics": []
+}

@@ -11,6 +11,8 @@ import com.badlogic.gdx.graphics.g2d.SpriteBatch;
 import com.badlogic.gdx.math.Matrix4;
 import com.badlogic.gdx.math.Vector3;
 
+import village.dev.LabHud;
+
 import java.util.Locale;
 
 final class RegionOverlay implements AutoCloseable {
@@ -35,9 +37,10 @@ final class RegionOverlay implements AutoCloseable {
     }
 
     void resize(int w, int h) {
-        width = w;
-        height = h;
-        batch.setProjectionMatrix(projection.setToOrtho2D(0, 0, w, h));
+        var layout = LabHud.fit(w, h);
+        width = layout.width();
+        height = layout.height();
+        batch.setProjectionMatrix(layout.project(projection));
     }
 
     void render(RegionDesign design, RegionGround ground, Camera camera, boolean map,
@@ -59,7 +62,6 @@ final class RegionOverlay implements AutoCloseable {
         String mode = view.replace('-', ' ') + "   /   " + cameraMode;
         if (progress >= 0) mode += String.format(Locale.ROOT, "   %d%%", Math.round(progress * 100));
         right(mode, width - 22, height - 15, 0.70f, INK);
-        bar(0, 0, width, 33, PAPER);
         String controls = geologyReview ? "Tab views   M map   G eye / fly   F4 geometry   C toggle look   F12 capture"
             : cliffStudy ? "Tab views   G eye / fly   F4 geometry   C toggle look   F12 capture"
                 : "Tab views   M map   G eye / fly   1–3 route   C toggle look   F12 capture";
@@ -67,11 +69,14 @@ final class RegionOverlay implements AutoCloseable {
         if (artMode != null) controls = "Tab views   G eye / fly   V vegetation   C toggle look   F12 capture";
         if (cliffDebug > 0) controls = "Cyan curve   Orange profiles   Purple module bounds   Green collision triangles";
         if (cliffDebug == 3) controls = "Green ground support   Cyan rear support   Red gap   Orange embed depth";
-        label(controls, 21, 22, 0.58f, INK);
         String status = supportReadout != null ? supportReadout : fixed ? "2,920 × 2,720 m   /   NORTH = -Z" : String.format(Locale.ROOT,
             "%d FPS   %.1f ms   %d draws   %d tiles", Gdx.graphics.getFramesPerSecond(),
             Gdx.graphics.getDeltaTime() * 1000, draws, tiles);
-        right(status, width - 22, 22, 0.57f, GREEN);
+        final float hintScale = .66f;
+        boolean twoRows = textWidth(controls, hintScale) + textWidth(status, hintScale) + 60 > width;
+        bar(0, 0, width, twoRows ? 50 : 33, PAPER);
+        label(controls, 21, twoRows ? 42 : 22, hintScale, INK);
+        right(status, width - 22, 22, hintScale, GREEN);
         if (map) labels(design, ground, camera);
         batch.end();
     }
@@ -118,9 +123,13 @@ final class RegionOverlay implements AutoCloseable {
     }
 
     private void right(String value, float x, float y, float scale, Color color) {
+        label(value, x - textWidth(value, scale), y, scale, color);
+    }
+
+    private float textWidth(String value, float scale) {
         font.getData().setScale(scale);
         measure.setText(font, value);
-        label(value, x - measure.width, y, scale, color);
+        return measure.width;
     }
 
     private void bar(float x, float y, float w, float h, Color fill) {

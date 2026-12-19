@@ -1,0 +1,16 @@
+Equal fall A, tick 23: max Y difference 0.00000000 m (2 vs 42 kg)
+A  Gravity and mass | Pairs fall from the same height. Left 2 kg, right 42 kg.
+B  Friction lanes | wood 7.89 m / 0.00 m/s    soil 5.40 m / 0.00 m/s    asphalt 4.19 m / 0.00 m/s    ice 16.83 m / 5.22 m/s    
+C  Slopes | Left to right   5 / 15 / 30 / 45 / 60 degrees   R drops the same sphere and box on each
+Slope 5 deg: sphere Z -0.684, 0.000 m/s; box Z -0.970, 0.000 m/s
+Slope 15 deg: sphere Z 4.420, 2.987 m/s; box Z -0.283, 0.000 m/s
+Slope 30 deg: sphere Z 5.586, 1.840 m/s; box Z 3.009, 0.012 m/s
+Slope 45 deg: sphere Z 5.232, 1.561 m/s; box Z 2.859, 0.206 m/s
+Slope 60 deg: sphere Z 4.644, 0.899 m/s; box Z 4.265, 0.002 m/s
+D  Physical items | Wood crates, kiln blocks, barrels, boards, logs and a 120 kg load
+5th crate center Y 3.418 m, 14 of 17 dynamic bodies sleeping
+E  Construction | Bridge probe  wood #4  surface Y 2.45 m   Deck Y 2.45 m
+Bridge ball center Y 2.930 m; actual deck contact true
+F  Terrain seam | Grass heightfield to gravel triangle mesh   Seam at X = 0 m
+Seam probe X -1.350 to 0.502 m; Y 0.674 m; support gravel
+G  Load test | Enter applies equal wake impulses. Pause removes simulation cost from the frame.

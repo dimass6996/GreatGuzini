@@ -1,0 +1,34 @@
+> Task :core:compileJava UP-TO-DATE
+> Task :core:processResources
+> Task :core:classes
+> Task :core:jar
+> Task :lwjgl3:compileJava UP-TO-DATE
+> Task :lwjgl3:processResources NO-SOURCE
+> Task :lwjgl3:classes UP-TO-DATE
+
+> Task :lwjgl3:captureCharacterCustomization
+[GLTF] compute tangents for primitive Village Character · Reduced mesh with source UVs
+[GLTF] compute tangents for primitive Village Character · Reduced mesh with source UVs
+[GLTF] compute tangents for primitive Village Character · Reduced mesh with source UVs
+[GLTF] compute tangents for primitive Village Character · Reduced mesh with source UVs
+[GLTF] compute tangents for primitive Village Character · Reduced mesh with source UVs
+[GLTF] compute tangents for primitive Village Character · Reduced mesh with source UVs
+[GLTF] compute tangents for primitive Village Character · Reduced mesh with source UVs
+[GLTF] compute tangents for primitive Village Character · Reduced mesh with source UVs
+Verified 972 animated wardrobe poses across 6 clips
+Character Customization Lab | Mesa Intel(R) Graphics (RPL-P) | 1280x720
+renderer,width,height,samples,mean_ms,p95_ms,fps,min_draw_calls,max_draw_calls,registered_triangles,submitted_indices
+Mesa Intel(R) Graphics (RPL-P),1280,720,180,19.2480,28.5103,51.95,134,134,190572,887436
+
+> Task :core:compileTestJava UP-TO-DATE
+> Task :core:processTestResources NO-SOURCE
+> Task :core:testClasses UP-TO-DATE
+> Task :core:test
+> Task :lwjgl3:compileTestJava NO-SOURCE
+> Task :lwjgl3:processTestResources NO-SOURCE
+> Task :lwjgl3:testClasses UP-TO-DATE
+> Task :lwjgl3:test NO-SOURCE
+
+BUILD SUCCESSFUL in 25s
+7 actionable tasks: 4 executed, 3 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.2/userguide/configuration_cache_enabling.html

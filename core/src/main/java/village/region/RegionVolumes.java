@@ -26,6 +26,10 @@ final class RegionVolumes {
     private RegionVolumes() {}
 
     static void buildings(RegionDesign design, RegionGround ground, RegionBatch batches) {
+        buildings(design,ground,batches,null);
+    }
+
+    static void buildings(RegionDesign design, RegionGround ground, RegionBatch batches, String emptyPlot) {
         Material house = Daylight.matte("ded4b6");
         Material roof = Daylight.matte("9b6147");
         Material window = Daylight.matte("667e8a");
@@ -39,7 +43,7 @@ final class RegionVolumes {
             Vector3 center = at(area, -area.width() * 0.19f, -area.depth() * 0.23f, area.grade());
             float y = ground.height(center.x, center.z);
             center.y = y;
-            house(builder, center, plot.houseWidth(), plot.houseDepth(), plot.houseHeight(), area.heading(), house, roof, window);
+            if(!plot.id().equals(emptyPlot)) house(builder, center, plot.houseWidth(), plot.houseDepth(), plot.houseHeight(), area.heading(), house, roof, window);
             var yard = builder.part("yard", GL20.GL_TRIANGLES, RegionMeshes.SOLID, drive);
             var pad = at(area, -area.width() * 0.19f, 0, area.grade());
             RegionMeshes.box(yard, pad.x, ground.height(pad.x, pad.z) + 0.07f, pad.z, 7.4f, 0.18f,

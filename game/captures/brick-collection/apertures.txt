@@ -1,0 +1,38 @@
+14:35:40 | INFO: Data are loaded, start creating Blender stuff
+14:35:40 | INFO: Blender create Mesh node hearth-corner
+14:35:40 | INFO: Blender create Mesh node hearth-deck
+14:35:40 | INFO: Blender create Mesh node hearth-door
+14:35:40 | INFO: Blender create Mesh node hearth-door_wall
+14:35:40 | INFO: Blender create Mesh node hearth-fascia
+14:35:40 | INFO: Blender create Mesh node hearth-footing
+14:35:40 | INFO: Blender create Mesh node hearth-gable-fill
+14:35:40 | INFO: Blender create Mesh node hearth-gable-rake
+14:35:40 | INFO: Blender create Mesh node hearth-half_wall
+14:35:40 | INFO: Blender create Mesh node hearth-narrow_door_wall
+14:35:40 | INFO: Blender create Mesh node hearth-narrow_wall
+14:35:40 | INFO: Blender create Mesh node hearth-panorama
+14:35:40 | INFO: Blender create Mesh node hearth-panorama_wall
+14:35:40 | INFO: Blender create Mesh node hearth-plinth
+14:35:40 | INFO: Blender create Mesh node hearth-ridge
+14:35:40 | INFO: Blender create Mesh node hearth-roof
+14:35:40 | INFO: Blender create Mesh node hearth-small_wall
+14:35:40 | INFO: Blender create Mesh node hearth-stringcourse
+14:35:40 | INFO: Blender create Mesh node hearth-truss
+14:35:40 | INFO: Blender create Mesh node hearth-wall
+14:35:40 | INFO: Blender create Mesh node hearth-window
+14:35:40 | INFO: Blender create Mesh node hearth-window_wall
+14:35:40 | INFO: glTF import finished in 0.20s
+window_wall 1333 unobstructed aperture samples, 6 solid jamb samples
+door_wall 1333 unobstructed aperture samples, 6 solid jamb samples
+narrow_door_wall 1333 unobstructed aperture samples, 6 solid jamb samples
+panorama_wall 1333 unobstructed aperture samples, 6 solid jamb samples
+wall 3 m × 2.75 m
+narrow_wall 1.5 m × 2.75 m
+half_wall 3 m × 1.5 m
+small_wall 1.5 m × 1.5 m
+full / narrow wall: matched relief across 9 split courses
+window_wall one reveal surface at all six tested jamb points
+panorama_wall one reveal surface at all six tested jamb points
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:35:05)
+
+Blender quit

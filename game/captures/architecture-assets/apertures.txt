@@ -1,0 +1,60 @@
+13:41:55 | INFO: Data are loaded, start creating Blender stuff
+13:41:55 | INFO: Blender create Mesh node town_wall_out_brick_doorway.001
+13:41:56 | INFO: Blender create Mesh node town_wall_out_brick.011
+13:41:56 | INFO: Blender create Mesh node town_wall_out_brick.029
+13:41:56 | INFO: Blender create Mesh node town_wall_out_brick.031
+13:41:56 | INFO: Blender create Mesh node town_wall_out_brick_doorway.003
+13:41:56 | INFO: Blender create Mesh node town_wall_out_brick.007
+13:41:56 | INFO: Blender create Mesh node town_wall_out_brick.017
+13:41:56 | INFO: Blender create Mesh node town_wall_out_brick.001
+13:41:56 | INFO: Blender create Mesh node town_wall_out_brick_window.001
+13:41:56 | INFO: Blender create Mesh node town_wall_out_brick_window_open.001
+13:41:56 | INFO: Blender create Mesh node town_roof_clay.001
+13:41:56 | INFO: Blender create Mesh node town_roof_ridge_clay.001
+13:41:56 | INFO: Blender create Mesh node town_post_timber.001
+13:41:56 | INFO: Blender create Mesh node town_post_pillar_stone.001
+13:41:56 | INFO: Blender create Mesh node town_post_timber.003
+13:41:56 | INFO: Blender create Mesh node town_door_round.001
+13:41:56 | INFO: Blender create Mesh node roof-flat-patch-large.001
+13:41:56 | INFO: Blender create Mesh node wall-doorway-square.001
+13:41:56 | INFO: Blender create Mesh node floor.001
+13:41:56 | INFO: Blender create Mesh node roof-flat-square.001
+13:41:56 | INFO: Blender create Mesh node wall.001
+13:41:56 | INFO: Blender create Mesh node town_wall_out_brick_doorway.005
+13:41:56 | INFO: Blender create Mesh node wall-window-square-detailed.001
+13:41:56 | INFO: Blender create Mesh node Plane.002
+13:41:56 | INFO: Blender create Mesh node Cube.003
+13:41:56 | INFO: Blender create Mesh node town_roof_clay.003
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber_window.003
+13:41:56 | INFO: Blender create Mesh node town_floor_in_parquet.001
+13:41:56 | INFO: Blender create Mesh node town_floor_in_planks_light.001
+13:41:56 | INFO: Blender create Mesh node town_floor_foundation_stone.001
+13:41:56 | INFO: Blender create Mesh node Cylinder.001
+13:41:56 | INFO: Blender create Mesh node Cube.005
+13:41:56 | INFO: Blender create Mesh node Plane.004
+13:41:56 | INFO: Blender create Mesh node Cube.004
+13:41:56 | INFO: Blender create Mesh node town_prop_fence_rail.001
+13:41:56 | INFO: Blender create Mesh node Plane.001
+13:41:56 | INFO: Blender create Mesh node town_roof_slate.001
+13:41:56 | INFO: Blender create Mesh node town_roof_ridge_slate.001
+13:41:56 | INFO: Blender create Mesh node Cube.001
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber_doorway.001
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber.011
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber.029
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber.031
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber_doorway.003
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber.007
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber.017
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber.001
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber_window.001
+13:41:56 | INFO: Blender create Mesh node town_wall_out_timber_window_open.001
+13:41:56 | INFO: glTF import finished in 1.02s
+timber-door_wall: 513 clear aperture rays and 6 closed jamb checks
+timber-narrow_door_wall: 513 clear aperture rays and 6 closed jamb checks
+timber-window_wall: 513 clear aperture rays and 6 closed jamb checks
+brick-door_wall: 513 clear aperture rays and 6 closed jamb checks
+brick-narrow_door_wall: 513 clear aperture rays and 6 closed jamb checks
+brick-window_wall: 513 clear aperture rays and 6 closed jamb checks
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:35:05)
+
+Blender quit

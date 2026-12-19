@@ -1,0 +1,188 @@
+> Task :core:compileJava
+> Task :core:processResources UP-TO-DATE
+> Task :core:classes
+> Task :core:jar
+> Task :lwjgl3:compileJava UP-TO-DATE
+> Task :lwjgl3:processResources NO-SOURCE
+> Task :lwjgl3:classes UP-TO-DATE
+
+> Task :lwjgl3:run
+Regional geology | 28 mapped rock formations | 105 cliff sections
+Cliff lower-canyon-terraces | 218.8 m | 5 modules / 14 attempts | min 21 triangles in contact | 30 scree | 16632 collision triangles | 365 ms setup
+Cliff canyon-inner-wall | 218.5 m | 4 modules / 11 attempts | min 89 triangles in contact | 2 scree | 10080 collision triangles | 149 ms setup
+Cliff silver-granite-wall | 191.2 m | 5 modules / 8 attempts | min 42 triangles in contact | 8 scree | 10628 collision triangles | 101 ms setup
+Cliff r10-canyon-rim | 219.9 m | 3 modules / 12 attempts | min 79 triangles in contact | 15 scree | 13012 collision triangles | 78 ms setup
+Cliff silver-lower-bank | 138.7 m | 6 modules / 17 attempts | min 31 triangles in contact | 31 scree | 12028 collision triangles | 129 ms setup
+Cliff r6-natural-shelf | 297.1 m | 9 modules / 20 attempts | min 22 triangles in contact | 32 scree | 21680 collision triangles | 177 ms setup
+Cliff giant-boulders-shoulder | 219.4 m | 1 modules / 16 attempts | min 24 triangles in contact | 13 scree | 8152 collision triangles | 33 ms setup
+Cliff b4-quarry-headwall | 207.1 m | 0 modules / 0 attempts | min 0 triangles in contact | 1 scree | 8502 collision triangles | 19 ms setup
+Cliff northwest-massif-1 | 265.4 m | 10 modules / 19 attempts | min 21 triangles in contact | 9 scree | 10476 collision triangles | 143 ms setup
+Cliff northwest-massif-2 | 252.1 m | 6 modules / 17 attempts | min 10 triangles in contact | 7 scree | 8570 collision triangles | 130 ms setup
+Cliff northwest-massif-3 | 318.3 m | 2 modules / 18 attempts | min 24 triangles in contact | 15 scree | 10528 collision triangles | 39 ms setup
+Cliff northwest-massif-4 | 255.4 m | 11 modules / 19 attempts | min 15 triangles in contact | 7 scree | 11532 collision triangles | 145 ms setup
+Cliff northwest-massif-5 | 165.6 m | 7 modules / 11 attempts | min 21 triangles in contact | 5 scree | 7426 collision triangles | 74 ms setup
+Cliff west-silver-wall-1 | 221.4 m | 4 modules / 15 attempts | min 23 triangles in contact | 3 scree | 6066 collision triangles | 103 ms setup
+Cliff west-silver-wall-2 | 262.2 m | 5 modules / 19 attempts | min 29 triangles in contact | 5 scree | 8208 collision triangles | 141 ms setup
+Cliff west-silver-wall-3 | 274.5 m | 8 modules / 19 attempts | min 19 triangles in contact | 10 scree | 8362 collision triangles | 141 ms setup
+Cliff west-silver-wall-4 | 258.5 m | 6 modules / 19 attempts | min 23 triangles in contact | 9 scree | 8446 collision triangles | 135 ms setup
+Cliff silver-upper-shelf-1 | 69.5 m | 0 modules / 5 attempts | min 0 triangles in contact | 2 scree | 2094 collision triangles | 22 ms setup
+Cliff silver-upper-shelf-2 | 109.4 m | 3 modules / 7 attempts | min 23 triangles in contact | 2 scree | 4460 collision triangles | 40 ms setup
+Cliff northern-conifer-ridge-1 | 241.7 m | 8 modules / 17 attempts | min 23 triangles in contact | 11 scree | 10352 collision triangles | 118 ms setup
+Cliff northern-conifer-ridge-2 | 260.1 m | 10 modules / 19 attempts | min 23 triangles in contact | 10 scree | 11426 collision triangles | 137 ms setup
+Cliff northern-conifer-ridge-3 | 253.9 m | 6 modules / 18 attempts | min 23 triangles in contact | 7 scree | 8570 collision triangles | 128 ms setup
+Cliff northern-conifer-ridge-4 | 274.0 m | 10 modules / 19 attempts | min 24 triangles in contact | 9 scree | 12262 collision triangles | 140 ms setup
+Cliff northern-conifer-ridge-5 | 266.5 m | 12 modules / 19 attempts | min 12 triangles in contact | 8 scree | 12070 collision triangles | 142 ms setup
+Cliff north-mountain-ridge-1 | 243.1 m | 8 modules / 16 attempts | min 16 triangles in contact | 2 scree | 8202 collision triangles | 108 ms setup
+Cliff north-mountain-ridge-2 | 264.6 m | 5 modules / 18 attempts | min 25 triangles in contact | 5 scree | 6656 collision triangles | 130 ms setup
+Cliff north-mountain-ridge-3 | 247.7 m | 6 modules / 17 attempts | min 24 triangles in contact | 8 scree | 7992 collision triangles | 121 ms setup
+Cliff high-plateau-1 | 265.9 m | 8 modules / 19 attempts | min 19 triangles in contact | 4 scree | 7558 collision triangles | 140 ms setup
+Cliff high-plateau-2 | 161.3 m | 2 modules / 10 attempts | min 24 triangles in contact | 1 scree | 3466 collision triangles | 58 ms setup
+Cliff high-plateau-3 | 81.7 m | 0 modules / 5 attempts | min 0 triangles in contact | 3 scree | 2618 collision triangles | 11 ms setup
+Cliff high-plateau-4 | 237.1 m | 3 modules / 16 attempts | min 23 triangles in contact | 5 scree | 5950 collision triangles | 109 ms setup
+Cliff ridge-lookout-escarpment-1 | 68.2 m | 2 modules / 5 attempts | min 24 triangles in contact | 1 scree | 2386 collision triangles | 23 ms setup
+Cliff ridge-lookout-escarpment-2 | 298.6 m | 9 modules / 21 attempts | min 20 triangles in contact | 9 scree | 10222 collision triangles | 158 ms setup
+Cliff ridge-lookout-escarpment-3 | 268.4 m | 8 modules / 19 attempts | min 20 triangles in contact | 4 scree | 9134 collision triangles | 135 ms setup
+Cliff ridge-lookout-escarpment-4 | 44.7 m | 0 modules / 2 attempts | min 0 triangles in contact | 1 scree | 1290 collision triangles | 5 ms setup
+Cliff ridge-lookout-escarpment-5 | 251.0 m | 9 modules / 18 attempts | min 19 triangles in contact | 9 scree | 9358 collision triangles | 124 ms setup
+Cliff stone-terrace-lower-step-1 | 265.3 m | 5 modules / 19 attempts | min 24 triangles in contact | 8 scree | 10036 collision triangles | 84 ms setup
+Cliff stone-terrace-lower-step-2 | 176.0 m | 4 modules / 13 attempts | min 25 triangles in contact | 8 scree | 7198 collision triangles | 60 ms setup
+Cliff stone-terrace-lower-step-3 | 62.1 m | 0 modules / 3 attempts | min 0 triangles in contact | 3 scree | 2198 collision triangles | 6 ms setup
+Cliff stone-terrace-upper-step-1 | 48.8 m | 0 modules / 3 attempts | min 0 triangles in contact | 5 scree | 2678 collision triangles | 10 ms setup
+Cliff stone-terrace-upper-step-2 | 212.2 m | 5 modules / 15 attempts | min 24 triangles in contact | 4 scree | 7054 collision triangles | 98 ms setup
+Cliff stone-terrace-upper-step-3 | 274.6 m | 4 modules / 19 attempts | min 23 triangles in contact | 6 scree | 7778 collision triangles | 136 ms setup
+Cliff canyon-west-wall-1 | 259.2 m | 7 modules / 22 attempts | min 23 triangles in contact | 4 scree | 6510 collision triangles | 162 ms setup
+Cliff canyon-west-wall-2 | 269.5 m | 6 modules / 22 attempts | min 24 triangles in contact | 5 scree | 7680 collision triangles | 158 ms setup
+Cliff canyon-west-wall-3 | 187.1 m | 5 modules / 15 attempts | min 22 triangles in contact | 6 scree | 6252 collision triangles | 93 ms setup
+Cliff canyon-east-wall-1 | 149.3 m | 1 modules / 10 attempts | min 29 triangles in contact | 4 scree | 3880 collision triangles | 56 ms setup
+Cliff canyon-east-wall-2 | 49.7 m | 0 modules / 3 attempts | min 0 triangles in contact | 3 scree | 1918 collision triangles | 12 ms setup
+Cliff canyon-east-wall-3 | 196.0 m | 3 modules / 13 attempts | min 20 triangles in contact | 4 scree | 5712 collision triangles | 80 ms setup
+Cliff quarry-headwall-1 | 68.5 m | 0 modules / 4 attempts | min 0 triangles in contact | 3 scree | 2058 collision triangles | 24 ms setup
+Cliff canyon-escarpment-1 | 269.9 m | 7 modules / 22 attempts | min 17 triangles in contact | 3 scree | 8852 collision triangles | 165 ms setup
+Cliff canyon-escarpment-2 | 267.3 m | 6 modules / 22 attempts | min 20 triangles in contact | 9 scree | 7786 collision triangles | 152 ms setup
+Cliff canyon-escarpment-3 | 68.1 m | 0 modules / 5 attempts | min 0 triangles in contact | 2 scree | 2094 collision triangles | 20 ms setup
+Cliff r8-foothills-1 | 261.7 m | 8 modules / 20 attempts | min 21 triangles in contact | 13 scree | 12270 collision triangles | 114 ms setup
+Cliff r8-foothills-2 | 258.1 m | 5 modules / 20 attempts | min 23 triangles in contact | 3 scree | 7202 collision triangles | 99 ms setup
+Cliff r8-foothills-3 | 279.6 m | 5 modules / 22 attempts | min 29 triangles in contact | 3 scree | 9184 collision triangles | 108 ms setup
+Cliff giant-boulders-slope-1 | 272.8 m | 9 modules / 19 attempts | min 19 triangles in contact | 6 scree | 9000 collision triangles | 136 ms setup
+Cliff giant-boulders-slope-2 | 272.7 m | 9 modules / 19 attempts | min 19 triangles in contact | 10 scree | 10752 collision triangles | 140 ms setup
+Cliff r4-river-terrace-1 | 96.8 m | 0 modules / 4 attempts | min 0 triangles in contact | 7 scree | 3594 collision triangles | 7 ms setup
+Cliff r4-river-terrace-2 | 254.6 m | 1 modules / 14 attempts | min 24 triangles in contact | 6 scree | 6328 collision triangles | 26 ms setup
+Cliff r4-river-terrace-3 | 123.6 m | 2 modules / 7 attempts | min 24 triangles in contact | 9 scree | 4788 collision triangles | 19 ms setup
+Cliff southwest-mountain-spur-1 | 259.7 m | 6 modules / 18 attempts | min 23 triangles in contact | 4 scree | 7978 collision triangles | 126 ms setup
+Cliff southwest-mountain-spur-2 | 272.9 m | 10 modules / 19 attempts | min 27 triangles in contact | 6 scree | 10684 collision triangles | 132 ms setup
+Cliff southwest-mountain-spur-3 | 271.9 m | 11 modules / 19 attempts | min 18 triangles in contact | 4 scree | 10280 collision triangles | 138 ms setup
+Cliff southwest-mountain-spur-4 | 260.7 m | 12 modules / 19 attempts | min 24 triangles in contact | 10 scree | 12418 collision triangles | 132 ms setup
+Cliff southwest-mountain-spur-5 | 250.4 m | 9 modules / 18 attempts | min 23 triangles in contact | 4 scree | 10514 collision triangles | 130 ms setup
+Cliff southwest-mountain-spur-6 | 257.9 m | 7 modules / 19 attempts | min 28 triangles in contact | 7 scree | 9548 collision triangles | 132 ms setup
+Cliff southwest-mountain-spur-7 | 96.9 m | 4 modules / 6 attempts | min 14 triangles in contact | 7 scree | 5554 collision triangles | 39 ms setup
+Cliff panorama-lower-terrace-1 | 144.3 m | 4 modules / 10 attempts | min 24 triangles in contact | 3 scree | 5266 collision triangles | 38 ms setup
+Cliff panorama-lower-terrace-2 | 270.3 m | 8 modules / 19 attempts | min 20 triangles in contact | 7 scree | 8360 collision triangles | 136 ms setup
+Cliff panorama-lower-terrace-3 | 274.8 m | 6 modules / 19 attempts | min 23 triangles in contact | 6 scree | 8746 collision triangles | 138 ms setup
+Cliff panorama-lower-terrace-4 | 273.8 m | 6 modules / 19 attempts | min 17 triangles in contact | 10 scree | 8970 collision triangles | 143 ms setup
+Cliff panorama-lower-terrace-5 | 96.2 m | 4 modules / 7 attempts | min 29 triangles in contact | 5 scree | 5436 collision triangles | 35 ms setup
+Cliff panorama-upper-terrace-1 | 90.8 m | 3 modules / 6 attempts | min 23 triangles in contact | 4 scree | 4222 collision triangles | 23 ms setup
+Cliff panorama-upper-terrace-2 | 82.4 m | 0 modules / 6 attempts | min 0 triangles in contact | 0 scree | 1886 collision triangles | 25 ms setup
+Cliff panorama-upper-terrace-3 | 207.2 m | 1 modules / 15 attempts | min 28 triangles in contact | 4 scree | 4930 collision triangles | 94 ms setup
+Cliff panorama-upper-terrace-4 | 254.0 m | 7 modules / 20 attempts | min 18 triangles in contact | 7 scree | 9750 collision triangles | 97 ms setup
+Cliff panorama-upper-terrace-5 | 214.0 m | 8 modules / 16 attempts | min 24 triangles in contact | 5 scree | 10086 collision triangles | 91 ms setup
+Cliff south-ridge-1 | 248.9 m | 10 modules / 17 attempts | min 14 triangles in contact | 8 scree | 9928 collision triangles | 112 ms setup
+Cliff south-ridge-2 | 265.1 m | 10 modules / 19 attempts | min 24 triangles in contact | 5 scree | 9500 collision triangles | 133 ms setup
+Cliff south-ridge-3 | 271.3 m | 7 modules / 19 attempts | min 21 triangles in contact | 9 scree | 10292 collision triangles | 143 ms setup
+Cliff south-ridge-4 | 267.4 m | 14 modules / 19 attempts | min 11 triangles in contact | 8 scree | 12238 collision triangles | 133 ms setup
+Cliff south-ridge-5 | 79.9 m | 2 modules / 6 attempts | min 14 triangles in contact | 3 scree | 2716 collision triangles | 25 ms setup
+Cliff southeast-escarpment-1 | 251.3 m | 1 modules / 13 attempts | min 25 triangles in contact | 5 scree | 6014 collision triangles | 18 ms setup
+Cliff southeast-escarpment-2 | 71.4 m | 1 modules / 4 attempts | min 30 triangles in contact | 4 scree | 2736 collision triangles | 7 ms setup
+Cliff southeast-escarpment-3 | 255.6 m | 11 modules / 18 attempts | min 11 triangles in contact | 11 scree | 12484 collision triangles | 129 ms setup
+Cliff southeast-escarpment-4 | 251.3 m | 9 modules / 18 attempts | min 26 triangles in contact | 9 scree | 10958 collision triangles | 131 ms setup
+Cliff southeast-escarpment-5 | 257.5 m | 1 modules / 15 attempts | min 29 triangles in contact | 8 scree | 6816 collision triangles | 42 ms setup
+Cliff east-boundary-ridge-1 | 102.7 m | 2 modules / 7 attempts | min 22 triangles in contact | 4 scree | 3148 collision triangles | 35 ms setup
+Cliff east-boundary-ridge-2 | 255.7 m | 8 modules / 18 attempts | min 18 triangles in contact | 6 scree | 8612 collision triangles | 129 ms setup
+Cliff east-boundary-ridge-3 | 128.8 m | 4 modules / 8 attempts | min 25 triangles in contact | 9 scree | 6626 collision triangles | 48 ms setup
+Cliff northwest-shoulder-1 | 269.8 m | 10 modules / 19 attempts | min 14 triangles in contact | 5 scree | 9640 collision triangles | 141 ms setup
+Cliff north-dividing-summit-1 | 268.9 m | 9 modules / 19 attempts | min 21 triangles in contact | 5 scree | 9462 collision triangles | 134 ms setup
+Cliff north-dividing-summit-2 | 185.4 m | 2 modules / 13 attempts | min 36 triangles in contact | 5 scree | 4932 collision triangles | 79 ms setup
+Cliff north-eastern-summit-1 | 243.6 m | 7 modules / 18 attempts | min 26 triangles in contact | 4 scree | 8606 collision triangles | 130 ms setup
+Cliff north-eastern-summit-2 | 279.8 m | 9 modules / 19 attempts | min 20 triangles in contact | 5 scree | 11248 collision triangles | 143 ms setup
+Cliff canyon-ridge-spur-1 | 165.0 m | 4 modules / 10 attempts | min 19 triangles in contact | 1 scree | 4528 collision triangles | 60 ms setup
+Cliff canyon-ridge-spur-2 | 256.0 m | 5 modules / 18 attempts | min 23 triangles in contact | 2 scree | 6560 collision triangles | 122 ms setup
+Cliff canyon-ridge-spur-3 | 260.9 m | 7 modules / 19 attempts | min 12 triangles in contact | 8 scree | 9862 collision triangles | 140 ms setup
+Cliff canyon-ridge-spur-4 | 235.8 m | 5 modules / 16 attempts | min 6 triangles in contact | 7 scree | 7430 collision triangles | 105 ms setup
+Cliff canyon-ridge-spur-5 | 127.4 m | 5 modules / 8 attempts | min 21 triangles in contact | 3 scree | 5246 collision triangles | 46 ms setup
+Cliff south-mountain-shoulder-1 | 253.5 m | 7 modules / 18 attempts | min 24 triangles in contact | 5 scree | 8214 collision triangles | 126 ms setup
+Cliff south-mountain-shoulder-2 | 259.6 m | 8 modules / 19 attempts | min 23 triangles in contact | 9 scree | 10214 collision triangles | 129 ms setup
+Cliff south-mountain-shoulder-3 | 92.2 m | 3 modules / 6 attempts | min 15 triangles in contact | 6 scree | 4286 collision triangles | 31 ms setup
+Cliff canyon-source-shoulder-1 | 110.6 m | 3 modules / 7 attempts | min 26 triangles in contact | 1 scree | 3440 collision triangles | 39 ms setup
+Cliff canyon-source-shoulder-2 | 99.1 m | 1 modules / 5 attempts | min 28 triangles in contact | 1 scree | 2238 collision triangles | 12 ms setup
+Geology | 16 authored rock placements replaced by continuous cliff mass
+Tree terrain review | unchanged region 136 | local checked 15681 | reseated 14007 | rejected 1266
+Placement wall-modules | proposals 1349 | initial problems 1255 | corrected 470 | rejected 785 | retained base gap max 0.165 m
+Placement scree | proposals 834 | initial problems 776 | corrected 628 | rejected 148 | retained base gap max 0.055 m
+Placement authored-rocks | proposals 12 | initial problems 8 | corrected 1 | rejected 7 | retained base gap max 0.000 m
+Placement understory | proposals 183 | initial problems 103 | corrected 103 | rejected 0 | retained base gap max 0.042 m
+Placement shelf-vegetation | proposals 295 | initial problems 224 | corrected 194 | rejected 30 | retained base gap max 0.040 m
+Tree import | kaykit-tree-4-c.glb | 6.24 x 18.00 x 4.79 m
+Tree import | kaykit-tree-1-a.glb | 13.76 x 18.00 x 14.07 m
+Tree import | kaykit-tree-4-a.glb | 6.85 x 18.00 x 6.84 m
+Tree import | kaykit-tree-4-b.glb | 6.67 x 18.00 x 5.89 m
+Tree import | kaykit-tree-1-b.glb | 14.63 x 18.00 x 12.58 m
+Tree import | kaykit-tree-2-d.glb | 10.55 x 18.00 x 8.98 m
+Tree import | kaykit-tree-1-c.glb | 15.41 x 18.00 x 13.25 m
+Tree import | kaykit-tree-2-e.glb | 12.39 x 18.00 x 11.62 m
+Tree import | kaykit-tree-3-c.glb | 17.50 x 18.00 x 14.37 m
+Tree import | kaykit-tree-3-a.glb | 15.88 x 18.00 x 15.88 m
+Tree import | birch.glb | 5.95 x 12.00 x 5.73 m
+Tree import | kaykit-tree-3-b.glb | 17.08 x 18.00 x 17.08 m
+AUDIT INVENTORY terrain_nodes=318825 rock_layers=106 rock_triangles=814350 rock_buckets_sum=15836 trees=14613 forest_buckets=10735 visual_pavement_triangles=10732 dynamic_bodies=0
+AUDIT R2 revision=401 boxes=1044 roof_or_ramp_planes=3 gables=0 leaf_boxes=1 pieces=148
+AUDIT CONSTRUCTION Check[blockedBefore=false, blockedAfterPlacement=true, blockedAfterRemoval=false, blockedClosedDoor=true, blockedOpenDoor=false, jumpMetres=0.6817708333333328, landing=0.0, stairTop=1.5, reachedStairTop=1.5, fellFromSlab=true, updateMicros=2.7438750666666665]
+AUDIT TERRAIN_MESH hits=12/12 max_abs_height_delta=0.00018311 m
+AUDIT NETWORK roads=29 auto_connected=26 bridges=4
+AUDIT ROAD valley-highway length=3178.6 width=8.00 max_grade=3.9458 min_radius=42.00 center_blocked=27/793 bridge_blocked=27/56 edge_delta=15.050 mesh_minus_ground=15.066
+AUDIT ROAD east-loop length=979.1 width=6.50 max_grade=3.0674 min_radius=30.00 center_blocked=0/243 bridge_blocked=0/0 edge_delta=0.881 mesh_minus_ground=0.808
+AUDIT ROAD west-bank length=1357.1 width=5.50 max_grade=6.9313 min_radius=21.00 center_blocked=0/338 bridge_blocked=0/0 edge_delta=1.651 mesh_minus_ground=1.355
+AUDIT ROAD r5-access length=260.6 width=4.50 max_grade=7.6008 min_radius=15.00 center_blocked=0/64 bridge_blocked=0/0 edge_delta=1.447 mesh_minus_ground=1.352
+AUDIT ROAD r4-access length=126.4 width=4.50 max_grade=10.8112 min_radius=15.00 center_blocked=0/30 bridge_blocked=0/0 edge_delta=1.357 mesh_minus_ground=1.376
+AUDIT ROAD r3-access length=248.0 width=4.50 max_grade=8.4649 min_radius=15.00 center_blocked=0/61 bridge_blocked=0/0 edge_delta=2.035 mesh_minus_ground=1.814
+AUDIT ROAD north-bank length=375.1 width=5.50 max_grade=12.6191 min_radius=21.00 center_blocked=0/92 bridge_blocked=0/0 edge_delta=1.612 mesh_minus_ground=1.537
+AUDIT ROAD r8-loop length=266.2 width=4.50 max_grade=4.2515 min_radius=15.00 center_blocked=0/65 bridge_blocked=0/0 edge_delta=1.029 mesh_minus_ground=0.979
+AUDIT ROAD forest-climb length=1897.1 width=5.50 max_grade=12.9260 min_radius=21.00 center_blocked=0/473 bridge_blocked=0/0 edge_delta=2.680 mesh_minus_ground=2.309
+AUDIT ROAD r7-access length=104.0 width=4.50 max_grade=7.0239 min_radius=15.00 center_blocked=0/25 bridge_blocked=0/0 edge_delta=1.116 mesh_minus_ground=1.088
+AUDIT ROAD r6-access length=290.1 width=4.50 max_grade=9.0839 min_radius=15.00 center_blocked=0/71 bridge_blocked=0/0 edge_delta=2.226 mesh_minus_ground=1.883
+AUDIT ROAD terrace-drive length=752.5 width=5.50 max_grade=12.2920 min_radius=21.00 center_blocked=1/187 bridge_blocked=0/0 edge_delta=10.709 mesh_minus_ground=7.612
+AUDIT ROAD lookout-access length=422.4 width=4.50 max_grade=11.3550 min_radius=15.00 center_blocked=0/104 bridge_blocked=0/0 edge_delta=1.309 mesh_minus_ground=1.773
+AUDIT ROAD r10-access length=827.0 width=5.50 max_grade=8.8227 min_radius=21.00 center_blocked=0/205 bridge_blocked=0/0 edge_delta=1.217 mesh_minus_ground=1.256
+AUDIT ROAD hub-access length=996.4 width=6.50 max_grade=2.3503 min_radius=30.00 center_blocked=0/248 bridge_blocked=0/0 edge_delta=0.862 mesh_minus_ground=0.787
+AUDIT ROAD depot-access length=785.1 width=6.50 max_grade=3.4622 min_radius=30.00 center_blocked=0/195 bridge_blocked=0/0 edge_delta=0.849 mesh_minus_ground=0.840
+AUDIT ROAD workshop-quarry length=951.1 width=6.50 max_grade=9.8118 min_radius=30.00 center_blocked=0/236 bridge_blocked=0/0 edge_delta=1.288 mesh_minus_ground=1.370
+AUDIT ROAD field-panorama length=1090.9 width=5.50 max_grade=11.8894 min_radius=21.00 center_blocked=0/271 bridge_blocked=0/0 edge_delta=2.012 mesh_minus_ground=1.701
+AUDIT ROAD east-shore-access length=277.9 width=4.50 max_grade=8.2283 min_radius=15.00 center_blocked=0/68 bridge_blocked=0/0 edge_delta=1.172 mesh_minus_ground=1.401
+AUDIT ROAD west-shore-access length=73.6 width=4.50 max_grade=1.4631 min_radius=15.00 center_blocked=0/17 bridge_blocked=0/0 edge_delta=0.697 mesh_minus_ground=0.675
+AUDIT ROAD r9-access length=184.9 width=4.50 max_grade=10.5211 min_radius=15.00 center_blocked=6/45 bridge_blocked=6/11 edge_delta=24.692 mesh_minus_ground=24.774
+AUDIT ROAD meadow-access length=403.6 width=5.50 max_grade=5.9629 min_radius=21.00 center_blocked=0/99 bridge_blocked=0/0 edge_delta=0.987 mesh_minus_ground=1.018
+AUDIT ROAD picnic-access length=499.6 width=5.50 max_grade=2.3850 min_radius=21.00 center_blocked=0/123 bridge_blocked=0/0 edge_delta=0.710 mesh_minus_ground=0.717
+AUDIT ROAD camp-trail length=553.2 width=2.50 max_grade=5.7082 min_radius=10.00 center_blocked=0/137 bridge_blocked=0/0 edge_delta=0.889 mesh_minus_ground=0.888
+AUDIT ROAD panorama-trail length=484.6 width=2.50 max_grade=29.8341 min_radius=10.00 center_blocked=0/120 bridge_blocked=0/0 edge_delta=2.329 mesh_minus_ground=2.302
+AUDIT ROAD west-footbridge length=313.5 width=2.50 max_grade=5.8401 min_radius=10.00 center_blocked=18/77 bridge_blocked=18/28 edge_delta=16.166 mesh_minus_ground=16.115
+AUDIT ROAD b2-service length=189.2 width=6.50 max_grade=3.9890 min_radius=30.00 center_blocked=0/46 bridge_blocked=0/0 edge_delta=1.142 mesh_minus_ground=0.938
+AUDIT ROAD b4-service length=149.7 width=6.50 max_grade=7.7077 min_radius=30.00 center_blocked=0/36 bridge_blocked=0/0 edge_delta=1.160 mesh_minus_ground=1.207
+AUDIT ROAD field-service length=242.8 width=5.50 max_grade=2.5174 min_radius=21.00 center_blocked=0/59 bridge_blocked=0/0 edge_delta=1.014 mesh_minus_ground=0.927
+AUDIT RAY Hit[origin=(1519.8951,99.31683,978.6141), point=(1519.8951,94.316826,978.6141), normal=(-0.58938956,0.8037782,-0.0809971), source=rock collision triangle]
+AUDIT ROCK RockProbe[point=(1519.8951,93.10775,978.6141), foot=94.10775, segment=true]
+AUDIT BANK dry=Sample[x=1031.0, z=1799.0, terrain=14.246053, visual=14.246053, walking=14.246053, support=14.246053, slope=17.86403, riverEdge=0.39614105, surface=terrain, enter=true, rock=false] wet=Sample[x=1031.0, z=1799.5, terrain=13.922754, visual=13.922754, walking=13.922754, support=13.922754, slope=16.962494, riverEdge=-0.084617615, surface=submerged terrain, enter=false, rock=false]
+Region review | Mesa Intel(R) Graphics (RPL-P) | 2920 × 2720 m | 14613 trees | 1079 tiles | 1280x720 | MSAA 0
+Forest | 751 chunks | sample core crown footprint 54.6% | height 3.4–37.5 m
+AUDIT 01-meadow,1480.000,1722.500,39.6518,39.6518,39.6518,39.6518,0.0000,0.0000,0.68,Infinity,terrain,true,false,7.998,0.000,0.0910,94.131,162.144,17.377,17.656,422,291,443.89,1134.05
+AUDIT 02-forest,1017.379,702.346,81.2018,81.2018,81.2018,81.2018,0.0000,0.0000,26.13,Infinity,terrain,false,false,2.800,0.000,0.1487,56.476,111.199,17.882,18.640,70,23,449.89,1138.18
+AUDIT 03-river-bank,1031.000,1799.000,14.2461,14.2461,14.2461,14.2461,0.0000,0.0000,17.86,0.396,terrain,true,false,0.000,0.000,0.0000,88.638,158.023,17.296,17.450,501,334,453.89,1138.47
+AUDIT 04-rock-terrace,1523.895,979.614,94.4057,95.1260,95.1260,95.1260,0.0000,0.7203,8.01,Infinity,rock,true,false,7.998,0.000,1.1398,368.521,171.297,17.423,17.488,272,175,157.01,1167.01
+AUDIT 05-mountain-slope,1360.000,355.000,154.0277,154.0277,154.0277,154.0277,0.0000,0.0000,28.18,Infinity,terrain,true,false,7.998,0.000,-4.2248,59.504,97.944,17.477,19.019,61,34,197.15,1175.29
+AUDIT 06-canyon,2481.055,637.924,92.2005,94.1086,94.1086,94.1086,0.0000,1.9081,83.50,5.946,rock,false,true,0.000,0.000,0.0000,40.420,66.080,17.292,17.431,98,65,203.15,1175.43
+AUDIT 07-r2-plot,2015.000,1971.000,30.8353,30.8353,30.8353,30.8353,0.0000,0.0000,0.86,Infinity,terrain,true,false,7.998,0.000,-0.0880,65.312,93.623,17.270,17.430,372,251,253.15,1175.61
+AUDIT 08-highway,598.644,1236.788,33.1623,33.7608,33.7608,33.1623,0.0000,0.5986,0.42,Infinity,road profile,true,false,0.000,7.998,0.0204,61.126,98.387,17.296,17.434,305,212,256.15,1175.71
+AUDIT 09-bridge,852.509,1199.783,22.1497,33.1100,33.1100,22.1497,0.0000,10.9603,11.86,-18.721,bridge profile,false,false,0.000,0.000,0.0000,33.019,49.566,18.845,23.108,331,220,355.86,1175.84
+AUDIT 10-tile-boundary,1540.000,1722.500,37.4379,37.4379,37.4379,37.4379,0.0000,0.0000,2.13,Infinity,terrain,true,false,7.998,0.000,-0.0894,68.270,94.001,17.310,17.427,416,286,358.86,1175.94
+AUDIT BOUNDARY x=1540.0, 2 mm span dy=-0.00002289 m, visible=286 of 938 region tiles
+
+BUILD SUCCESSFUL in 36s
+5 actionable tasks: 3 executed, 2 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.2/userguide/configuration_cache_enabling.html

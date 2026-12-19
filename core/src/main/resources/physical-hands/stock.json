@@ -1,0 +1,101 @@
+[
+  {
+    "id": "bottle-1",
+    "item": "bottle",
+    "position": [
+      -0.42,
+      0.841,
+      -11.26
+    ]
+  },
+  {
+    "id": "bottle-2",
+    "item": "bottle",
+    "position": [
+      -0.9,
+      0.841,
+      -10.98
+    ]
+  },
+  {
+    "id": "brick-3",
+    "item": "brick",
+    "position": [
+      0.02,
+      0.743,
+      -11.24
+    ]
+  },
+  {
+    "id": "brick-4",
+    "item": "brick",
+    "position": [
+      1.58,
+      0.065,
+      -11.6
+    ]
+  },
+  {
+    "id": "hammer-5",
+    "item": "hammer",
+    "position": [
+      0.4,
+      0.87,
+      -11.02
+    ]
+  },
+  {
+    "id": "plank-6",
+    "item": "plank",
+    "position": [
+      0.86,
+      0.724,
+      -10.94
+    ]
+  },
+  {
+    "id": "small-box-7",
+    "item": "small-box",
+    "position": [
+      2.0,
+      0.145,
+      -12.15
+    ]
+  },
+  {
+    "id": "small-box-8",
+    "item": "small-box",
+    "position": [
+      2.5,
+      0.145,
+      -12.25
+    ]
+  },
+  {
+    "id": "large-box-9",
+    "item": "large-box",
+    "position": [
+      1.65,
+      0.876,
+      -9.6
+    ]
+  },
+  {
+    "id": "sack-10",
+    "item": "sack",
+    "position": [
+      4.56,
+      0.13,
+      -10.7
+    ]
+  },
+  {
+    "id": "barrel-11",
+    "item": "barrel",
+    "position": [
+      5.48,
+      0.425,
+      -10.1
+    ]
+  }
+]

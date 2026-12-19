@@ -1,0 +1,6 @@
+Timber: three full roof bays and six independent end panels
+Opened the separate archived door with F and walked inside through the Core opening
+E rejected SMALL_FLOOR: Stair clearance blocked by a slab; leave a separate opening [piece-75-deck]
+Brick: two full stories, mixed slabs surrounding an explicit stair opening, ascent and descent passed
+Preserved IDs, geometry, attachment IDs and open door state across file round trip
+Placed 108 modules; rejected 1 attempts

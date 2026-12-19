@@ -54,6 +54,7 @@ public final class Construction {
     public enum Hole { WINDOW, PANORAMA, DOOR, GARAGE }
     public enum Motion { NONE, HINGE_LEFT, HINGE_RIGHT, LIFT }
     public enum Flight { STRAIGHT, TURN_RIGHT }
+    public enum StairBay { TECHNICAL, STRAIGHT, COMPACT, CORNER, SWITCHBACK, MINI }
     public enum RoofForm { FLAT, GABLE, SHED }
     public enum Annex { GARAGE, VERANDA, EXTENSION }
     public enum Slot {
@@ -61,41 +62,91 @@ public final class Construction {
         FRAME, GLASS, CASING, SILL, HARDWARE, LEAF
     }
 
-    public sealed interface Element permits Level, Wall, Opening, Insert, Deck, Void, Foundation, Stair, Column, Rail, Roof, Access, Addition {
+    public sealed interface Element permits Level, Wall, Opening, Insert, Deck, Void, Foundation, Stair, Column, Rail, Roof, GablePanel, Access, Addition, Piece {
         String id();
         default List<String> depends() { return List.of(); }
     }
     public record Level(String id,int number) implements Element {}
-    public record Wall(String id,int level,Edge edge,boolean exterior) implements Element {}
+    public record Wall(String id,int level,Edge edge,boolean exterior,int heightMm,int baseMm) implements Element {
+        public Wall(String id,int level,Edge edge,boolean exterior) { this(id,level,edge,exterior,0,0); }
+        public Wall(String id,int level,Edge edge,boolean exterior,int heightMm) {this(id,level,edge,exterior,heightMm,0);}
+        public double base() {return BuildingStandard.mm(baseMm);}
+        public double top(BuildingStandard s) {return heightMm==0?s.clear():base()+BuildingStandard.mm(heightMm);}
+        public double height(BuildingStandard s) {return top(s)-base();}
+
+    }
     public record Opening(String id,String wall,int along,int width,int sillMm,int heightMm,int mountMm,
-                          Hole kind,Motion motion,int inward) implements Element {
+                          Hole kind,Motion motion,int inward,boolean leaf,boolean open) implements Element {
+        public Opening(String id,String wall,int along,int width,int sillMm,int heightMm,int mountMm,Hole kind,Motion motion,int inward) {
+            this(id,wall,along,width,sillMm,heightMm,mountMm,kind,motion,inward,true,false);
+        }
+        public Opening withLeaf(boolean fitted,boolean opened) {
+            return new Opening(id,wall,along,width,sillMm,heightMm,mountMm,kind,motion,inward,fitted,opened);
+        }
         @Override public List<String> depends() { return List.of(wall); }
         public boolean passage() { return kind == Hole.DOOR || kind == Hole.GARAGE; }
     }
     public record Insert(String id,String opening,String asset) implements Element {
         @Override public List<String> depends() { return List.of(opening); }
     }
-    public record Deck(String id,int level,Area area,DeckUse use) implements Element {}
+    public record Deck(String id,int level,Area area,DeckUse use,int offsetMm) implements Element {
+        public Deck(String id,int level,Area area,DeckUse use) {this(id,level,area,use,0);}
+    }
     public record Void(String id,String deck,Area area) implements Element {
         @Override public List<String> depends() { return List.of(deck); }
     }
     public record Foundation(String id,Area area) implements Element {}
     public record Stair(String id,int from,Grid start,Dir dir,int widthTicks,int risers,int treadMm,
-                        Flight layout,int firstRisers,boolean rails) implements Element {}
-    public record Column(String id,int level,Grid at,String support) implements Element {
+                        Flight layout,int firstRisers,boolean rails,StairBay bay,int offsetMm) implements Element {
+        public Stair(String id,int from,Grid start,Dir dir,int widthTicks,int risers,int treadMm,
+                     Flight layout,int firstRisers,boolean rails,StairBay bay) {
+            this(id,from,start,dir,widthTicks,risers,treadMm,layout,firstRisers,rails,bay,0);
+        }
+        public Stair(String id,int from,Grid start,Dir dir,int widthTicks,int risers,int treadMm,
+                     Flight layout,int firstRisers,boolean rails) {
+            this(id,from,start,dir,widthTicks,risers,treadMm,layout,firstRisers,rails,StairBay.TECHNICAL);
+        }
+    }
+    public record Column(String id,int level,Grid at,String support,int heightMm) implements Element {
+        public Column(String id,int level,Grid at,String support){this(id,level,at,support,0);}
+        public double height(BuildingStandard s) {return heightMm==0?s.clear():BuildingStandard.mm(heightMm);}
         @Override public List<String> depends() { return List.of(support); }
     }
     public record Rail(String id,int level,Edge edge,String support) implements Element {
         @Override public List<String> depends() { return List.of(support); }
     }
     public record Roof(String id,int level,Area area,RoofForm form,Dir uphill,int riseMm,int overhangMm,
-                       int thicknessMm) implements Element {}
+                       int thicknessMm,int liftMm) implements Element {
+        public Roof(String id,int level,Area area,RoofForm form,Dir uphill,int riseMm,int overhangMm,int thicknessMm) {
+            this(id,level,area,form,uphill,riseMm,overhangMm,thicknessMm,0);
+        }
+    }
+    public record GablePanel(String id,String wall,String roof,Edge edge) implements Element {
+        @Override public List<String> depends() {return List.of(wall,roof);}
+    }
     public record Access(String id,String deck,Grid start,Dir up,int widthTicks,int lengthTicks,boolean ramp) implements Element {
         @Override public List<String> depends() { return List.of(deck); }
     }
     public record Addition(String id,Annex type,List<String> structure) implements Element {
         public Addition { structure=List.copyOf(structure); }
         @Override public List<String> depends() { return structure; }
+    }
+
+    /** Gameplay identity and installation data attached to the same authoritative blueprint. */
+    public record Piece(String id,String definition,int level,Grid anchor,Dir direction,List<String> owned,String mount,
+                        String variant) implements Element {
+        public Piece(String id,String definition,int level,Grid anchor,Dir direction,List<String> owned,String mount) {
+            this(id,definition,level,anchor,direction,owned,mount,"");
+        }
+        public Piece {
+            owned=List.copyOf(owned);
+            if(variant==null || !variant.matches("[a-zA-Z0-9._-]{0,96}"))
+                throw new IllegalArgumentException("Invalid building variant ID");
+        }
+        @Override public List<String> depends() {
+            if(mount==null || mount.isEmpty()) return owned;
+            var ids=new ArrayList<>(owned);ids.add(mount);return List.copyOf(ids);
+        }
     }
 
     public record Paint(String element,Slot slot,String rgb) {

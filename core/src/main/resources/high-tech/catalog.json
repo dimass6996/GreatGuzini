@@ -1,0 +1,434 @@
+{
+  "id": "high-tech",
+  "name": "High-Tech Collection",
+  "geometry": "MODERN",
+  "default": "graphite",
+  "styles": [
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "material": "high-tech.graphite",
+      "interior": "ffffff",
+      "roof": "3b4144",
+      "types": [
+        "FOUNDATION",
+        "HALF_FOUNDATION",
+        "SMALL_FOUNDATION",
+        "FLOOR",
+        "HALF_FLOOR",
+        "SMALL_FLOOR",
+        "WALL",
+        "NARROW_WALL",
+        "WINDOW_WALL",
+        "PANORAMA_WALL",
+        "DOOR_WALL",
+        "NARROW_DOOR_WALL",
+        "GARAGE_WALL",
+        "WINDOW",
+        "PANORAMA",
+        "DOOR",
+        "GATE",
+        "STRAIGHT",
+        "COMPACT",
+        "TURN",
+        "SWITCHBACK",
+        "MINI_STAIR",
+        "FLAT",
+        "HALF_FLAT",
+        "COLUMN",
+        "HALF_COLUMN",
+        "RAIL",
+        "SHORT_RAIL",
+        "HALF_WALL",
+        "SMALL_WALL",
+        "STEPS",
+        "RAMP"
+      ],
+      "fittings": {
+        "FOUNDATION": [
+          "ivory-deck",
+          "stone-footing"
+        ],
+        "HALF_FOUNDATION": [
+          "ivory-deck",
+          "stone-footing"
+        ],
+        "SMALL_FOUNDATION": [
+          "ivory-deck",
+          "stone-footing"
+        ],
+        "FLOOR": [
+          "graphite-deck"
+        ],
+        "HALF_FLOOR": [
+          "graphite-deck"
+        ],
+        "SMALL_FLOOR": [
+          "graphite-deck"
+        ],
+        "WALL": [
+          "graphite-wall"
+        ],
+        "NARROW_WALL": [
+          "graphite-narrow_wall"
+        ],
+        "WINDOW_WALL": [
+          "graphite-window_wall"
+        ],
+        "PANORAMA_WALL": [
+          "graphite-panorama_wall"
+        ],
+        "DOOR_WALL": [
+          "graphite-door_wall"
+        ],
+        "NARROW_DOOR_WALL": [
+          "graphite-narrow_door_wall"
+        ],
+        "GARAGE_WALL": [
+          "graphite-garage_wall"
+        ],
+        "WINDOW": [
+          "graphite-window"
+        ],
+        "PANORAMA": [
+          "graphite-panorama"
+        ],
+        "DOOR": [
+          "graphite-door"
+        ],
+        "GATE": [
+          "graphite-gate"
+        ],
+        "STRAIGHT": [
+          "timber-tread",
+          "timber-deck",
+          "graphite-column"
+        ],
+        "COMPACT": [
+          "timber-tread",
+          "timber-deck",
+          "graphite-column"
+        ],
+        "TURN": [
+          "timber-tread",
+          "timber-deck",
+          "graphite-column"
+        ],
+        "SWITCHBACK": [
+          "timber-tread",
+          "timber-deck",
+          "graphite-column"
+        ],
+        "MINI_STAIR": [
+          "timber-tread",
+          "timber-deck",
+          "graphite-column"
+        ],
+        "FLAT": [
+          "flat-roof-field",
+          "graphite-fascia"
+        ],
+        "HALF_FLAT": [
+          "flat-roof-field",
+          "graphite-fascia"
+        ],
+        "COLUMN": [
+          "graphite-column"
+        ],
+        "HALF_COLUMN": [
+          "graphite-column"
+        ],
+        "RAIL": [
+          "graphite-rail"
+        ],
+        "SHORT_RAIL": [
+          "graphite-rail"
+        ],
+        "HALF_WALL": [
+          "graphite-half_wall"
+        ],
+        "SMALL_WALL": [
+          "graphite-small_wall"
+        ],
+        "STEPS": [
+          "access-tread"
+        ],
+        "RAMP": [
+          "access-tread"
+        ]
+      }
+    },
+    {
+      "id": "warm-timber",
+      "name": "Warm Timber",
+      "material": "high-tech.warm-timber",
+      "interior": "ffffff",
+      "roof": "a2784b",
+      "types": [
+        "WALL",
+        "NARROW_WALL",
+        "HALF_WALL",
+        "SMALL_WALL",
+        "WINDOW_WALL",
+        "PANORAMA_WALL",
+        "DOOR_WALL",
+        "NARROW_DOOR_WALL",
+        "GARAGE_WALL",
+        "FLOOR",
+        "HALF_FLOOR",
+        "SMALL_FLOOR",
+        "COLUMN",
+        "HALF_COLUMN"
+      ],
+      "fittings": {
+        "WALL": [
+          "warm-timber-wall"
+        ],
+        "NARROW_WALL": [
+          "warm-timber-narrow_wall"
+        ],
+        "HALF_WALL": [
+          "warm-timber-half_wall"
+        ],
+        "SMALL_WALL": [
+          "warm-timber-small_wall"
+        ],
+        "WINDOW_WALL": [
+          "warm-timber-window_wall"
+        ],
+        "PANORAMA_WALL": [
+          "warm-timber-panorama_wall"
+        ],
+        "DOOR_WALL": [
+          "warm-timber-door_wall"
+        ],
+        "NARROW_DOOR_WALL": [
+          "warm-timber-narrow_door_wall"
+        ],
+        "GARAGE_WALL": [
+          "warm-timber-garage_wall"
+        ],
+        "FLOOR": [
+          "timber-deck"
+        ],
+        "HALF_FLOOR": [
+          "timber-deck"
+        ],
+        "SMALL_FLOOR": [
+          "timber-deck"
+        ],
+        "COLUMN": [
+          "warm-timber-column"
+        ],
+        "HALF_COLUMN": [
+          "warm-timber-column"
+        ]
+      }
+    },
+    {
+      "id": "architectural-stone",
+      "name": "Architectural Stone",
+      "material": "high-tech.architectural-stone",
+      "interior": "ffffff",
+      "roof": "6e716e",
+      "types": [
+        "WALL",
+        "NARROW_WALL",
+        "HALF_WALL",
+        "SMALL_WALL",
+        "WINDOW_WALL",
+        "PANORAMA_WALL",
+        "DOOR_WALL",
+        "NARROW_DOOR_WALL",
+        "GARAGE_WALL",
+        "FOUNDATION",
+        "HALF_FOUNDATION",
+        "SMALL_FOUNDATION",
+        "FLOOR",
+        "HALF_FLOOR",
+        "SMALL_FLOOR",
+        "COLUMN",
+        "HALF_COLUMN"
+      ],
+      "fittings": {
+        "WALL": [
+          "architectural-stone-wall"
+        ],
+        "NARROW_WALL": [
+          "architectural-stone-narrow_wall"
+        ],
+        "HALF_WALL": [
+          "architectural-stone-half_wall"
+        ],
+        "SMALL_WALL": [
+          "architectural-stone-small_wall"
+        ],
+        "WINDOW_WALL": [
+          "architectural-stone-window_wall"
+        ],
+        "PANORAMA_WALL": [
+          "architectural-stone-panorama_wall"
+        ],
+        "DOOR_WALL": [
+          "architectural-stone-door_wall"
+        ],
+        "NARROW_DOOR_WALL": [
+          "architectural-stone-narrow_door_wall"
+        ],
+        "GARAGE_WALL": [
+          "architectural-stone-garage_wall"
+        ],
+        "FOUNDATION": [
+          "stone-deck",
+          "stone-footing"
+        ],
+        "HALF_FOUNDATION": [
+          "stone-deck",
+          "stone-footing"
+        ],
+        "SMALL_FOUNDATION": [
+          "stone-deck",
+          "stone-footing"
+        ],
+        "FLOOR": [
+          "stone-deck"
+        ],
+        "HALF_FLOOR": [
+          "stone-deck"
+        ],
+        "SMALL_FLOOR": [
+          "stone-deck"
+        ],
+        "COLUMN": [
+          "architectural-stone-column"
+        ],
+        "HALF_COLUMN": [
+          "architectural-stone-column"
+        ]
+      }
+    },
+    {
+      "id": "ivory-concrete",
+      "name": "Ivory Concrete",
+      "material": "high-tech.ivory-concrete",
+      "interior": "ffffff",
+      "roof": "e2d9c7",
+      "types": [
+        "WALL",
+        "NARROW_WALL",
+        "HALF_WALL",
+        "SMALL_WALL",
+        "WINDOW_WALL",
+        "PANORAMA_WALL",
+        "DOOR_WALL",
+        "NARROW_DOOR_WALL",
+        "GARAGE_WALL",
+        "FOUNDATION",
+        "HALF_FOUNDATION",
+        "SMALL_FOUNDATION",
+        "FLOOR",
+        "HALF_FLOOR",
+        "SMALL_FLOOR",
+        "FLAT",
+        "HALF_FLAT",
+        "COLUMN",
+        "HALF_COLUMN"
+      ],
+      "fittings": {
+        "WALL": [
+          "ivory-concrete-wall"
+        ],
+        "NARROW_WALL": [
+          "ivory-concrete-narrow_wall"
+        ],
+        "HALF_WALL": [
+          "ivory-concrete-half_wall"
+        ],
+        "SMALL_WALL": [
+          "ivory-concrete-small_wall"
+        ],
+        "WINDOW_WALL": [
+          "ivory-concrete-window_wall"
+        ],
+        "PANORAMA_WALL": [
+          "ivory-concrete-panorama_wall"
+        ],
+        "DOOR_WALL": [
+          "ivory-concrete-door_wall"
+        ],
+        "NARROW_DOOR_WALL": [
+          "ivory-concrete-narrow_door_wall"
+        ],
+        "GARAGE_WALL": [
+          "ivory-concrete-garage_wall"
+        ],
+        "FOUNDATION": [
+          "ivory-deck",
+          "stone-footing"
+        ],
+        "HALF_FOUNDATION": [
+          "ivory-deck",
+          "stone-footing"
+        ],
+        "SMALL_FOUNDATION": [
+          "ivory-deck",
+          "stone-footing"
+        ],
+        "FLOOR": [
+          "ivory-deck"
+        ],
+        "HALF_FLOOR": [
+          "ivory-deck"
+        ],
+        "SMALL_FLOOR": [
+          "ivory-deck"
+        ],
+        "FLAT": [
+          "flat-roof-field",
+          "ivory-concrete-fascia"
+        ],
+        "HALF_FLAT": [
+          "flat-roof-field",
+          "ivory-concrete-fascia"
+        ],
+        "COLUMN": [
+          "ivory-concrete-column"
+        ],
+        "HALF_COLUMN": [
+          "ivory-concrete-column"
+        ]
+      }
+    },
+    {
+      "id": "architectural-glass",
+      "name": "Architectural Glass",
+      "material": "high-tech.architectural-glass",
+      "interior": "ffffff",
+      "roof": "434e51",
+      "types": [
+        "WINDOW",
+        "PANORAMA",
+        "DOOR",
+        "RAIL",
+        "SHORT_RAIL"
+      ],
+      "fittings": {
+        "WINDOW": [
+          "architectural-glass-window"
+        ],
+        "PANORAMA": [
+          "architectural-glass-panorama"
+        ],
+        "DOOR": [
+          "architectural-glass-door"
+        ],
+        "RAIL": [
+          "architectural-glass-rail"
+        ],
+        "SHORT_RAIL": [
+          "architectural-glass-rail"
+        ]
+      }
+    }
+  ]
+}

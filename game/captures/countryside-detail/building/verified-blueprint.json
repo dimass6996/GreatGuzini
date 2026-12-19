@@ -1,0 +1,1662 @@
+{
+"schema": 3,
+"id": "Building plot",
+"revision": 80,
+"elevationMm": 0,
+"labSite": "meadow",
+"elements": [
+	[ "level", "level-0", 0 ],
+	[
+		"foundation",
+		"piece-1-base",
+		[ 0, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-1-deck",
+		0,
+		[ 0, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-1",
+		"FOUNDATION",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[ "piece-1-base", "piece-1-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-2-base",
+		[ 6, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-2-deck",
+		0,
+		[ 6, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-2",
+		"FOUNDATION",
+		0,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-2-base", "piece-2-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-3-base",
+		[ 12, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-3-deck",
+		0,
+		[ 12, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-3",
+		"FOUNDATION",
+		0,
+		[ 12, 0 ],
+		"SOUTH",
+		[ "piece-3-base", "piece-3-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-4-base",
+		[ 0, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-4-deck",
+		0,
+		[ 0, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-4",
+		"FOUNDATION",
+		0,
+		[ 0, 6 ],
+		"SOUTH",
+		[ "piece-4-base", "piece-4-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-5-base",
+		[ 6, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-5-deck",
+		0,
+		[ 6, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-5",
+		"FOUNDATION",
+		0,
+		[ 6, 6 ],
+		"SOUTH",
+		[ "piece-5-base", "piece-5-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-6-base",
+		[ 12, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-6-deck",
+		0,
+		[ 12, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-6",
+		"FOUNDATION",
+		0,
+		[ 12, 6 ],
+		"SOUTH",
+		[ "piece-6-base", "piece-6-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-7-base",
+		[ 0, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-7-deck",
+		0,
+		[ 0, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-7",
+		"FOUNDATION",
+		0,
+		[ 0, 12 ],
+		"SOUTH",
+		[ "piece-7-base", "piece-7-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-8-base",
+		[ 6, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-8-deck",
+		0,
+		[ 6, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-8",
+		"FOUNDATION",
+		0,
+		[ 6, 12 ],
+		"SOUTH",
+		[ "piece-8-base", "piece-8-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-9-base",
+		[ 12, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-9-deck",
+		0,
+		[ 12, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-9",
+		"FOUNDATION",
+		0,
+		[ 12, 12 ],
+		"SOUTH",
+		[ "piece-9-base", "piece-9-deck" ],
+		""
+	],
+	[
+		"wall",
+		"piece-10-wall",
+		0,
+		[
+			[ 0, 0 ],
+			[ 6, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-10-opening", "piece-10-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", 1, true, true ],
+	[
+		"piece",
+		"piece-10",
+		"DOOR_WALL",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[ "piece-10-wall", "piece-10-opening" ],
+		""
+	],
+	[
+		"wall",
+		"piece-11-wall",
+		0,
+		[
+			[ 0, 18 ],
+			[ 6, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-11",
+		"WALL",
+		0,
+		[ 0, 18 ],
+		"NORTH",
+		[ "piece-11-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-12-wall",
+		0,
+		[
+			[ 6, 0 ],
+			[ 12, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-12-opening", "piece-12-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-12",
+		"WINDOW_WALL",
+		0,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-12-wall", "piece-12-opening" ],
+		""
+	],
+	[
+		"wall",
+		"piece-13-wall",
+		0,
+		[
+			[ 6, 18 ],
+			[ 12, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-13",
+		"WALL",
+		0,
+		[ 6, 18 ],
+		"NORTH",
+		[ "piece-13-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-14-wall",
+		0,
+		[
+			[ 12, 0 ],
+			[ 18, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-14",
+		"WALL",
+		0,
+		[ 12, 0 ],
+		"SOUTH",
+		[ "piece-14-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-15-wall",
+		0,
+		[
+			[ 12, 18 ],
+			[ 18, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-15",
+		"WALL",
+		0,
+		[ 12, 18 ],
+		"NORTH",
+		[ "piece-15-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-17-wall",
+		0,
+		[
+			[ 18, 0 ],
+			[ 18, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-17",
+		"WALL",
+		0,
+		[ 18, 0 ],
+		"WEST",
+		[ "piece-17-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-18-wall",
+		0,
+		[
+			[ 0, 6 ],
+			[ 0, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-18",
+		"WALL",
+		0,
+		[ 0, 6 ],
+		"EAST",
+		[ "piece-18-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-19-wall",
+		0,
+		[
+			[ 18, 6 ],
+			[ 18, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-19",
+		"WALL",
+		0,
+		[ 18, 6 ],
+		"WEST",
+		[ "piece-19-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-20-wall",
+		0,
+		[
+			[ 0, 12 ],
+			[ 0, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-20",
+		"WALL",
+		0,
+		[ 0, 12 ],
+		"EAST",
+		[ "piece-20-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-21-wall",
+		0,
+		[
+			[ 18, 12 ],
+			[ 18, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-21",
+		"WALL",
+		0,
+		[ 18, 12 ],
+		"WEST",
+		[ "piece-21-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-22-wall",
+		0,
+		[
+			[ 0, 6 ],
+			[ 6, 6 ]
+		],
+		false,
+		0,
+		0
+	],
+	[ "opening", "piece-22-opening", "piece-22-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", -1, false, false ],
+	[
+		"piece",
+		"piece-22",
+		"DOOR_WALL",
+		0,
+		[ 0, 6 ],
+		"NORTH",
+		[ "piece-22-wall", "piece-22-opening" ],
+		""
+	],
+	[
+		"wall",
+		"piece-23-wall",
+		0,
+		[
+			[ 12, 6 ],
+			[ 18, 6 ]
+		],
+		false,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-23",
+		"WALL",
+		0,
+		[ 12, 6 ],
+		"NORTH",
+		[ "piece-23-wall" ],
+		""
+	],
+	[
+		"roof",
+		"piece-24-roof",
+		0,
+		[ 0, 0, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-24",
+		"FLAT",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[ "piece-24-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-25-roof",
+		0,
+		[ 6, 0, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-25",
+		"FLAT",
+		0,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-25-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-26-roof",
+		0,
+		[ 12, 0, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-26",
+		"FLAT",
+		0,
+		[ 12, 0 ],
+		"SOUTH",
+		[ "piece-26-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-27-roof",
+		0,
+		[ 0, 6, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-27",
+		"FLAT",
+		0,
+		[ 0, 6 ],
+		"SOUTH",
+		[ "piece-27-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-28-roof",
+		0,
+		[ 6, 6, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-28",
+		"FLAT",
+		0,
+		[ 6, 6 ],
+		"SOUTH",
+		[ "piece-28-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-29-roof",
+		0,
+		[ 12, 6, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-29",
+		"FLAT",
+		0,
+		[ 12, 6 ],
+		"SOUTH",
+		[ "piece-29-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-30-roof",
+		0,
+		[ 0, 12, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-30",
+		"FLAT",
+		0,
+		[ 0, 12 ],
+		"SOUTH",
+		[ "piece-30-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-31-roof",
+		0,
+		[ 6, 12, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-31",
+		"FLAT",
+		0,
+		[ 6, 12 ],
+		"SOUTH",
+		[ "piece-31-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-32-roof",
+		0,
+		[ 12, 12, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-32",
+		"FLAT",
+		0,
+		[ 12, 12 ],
+		"SOUTH",
+		[ "piece-32-roof" ],
+		""
+	],
+	[ "insert", "piece-33-frame", "piece-12-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-33",
+		"WINDOW",
+		0,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-33-frame" ],
+		"piece-12-opening"
+	],
+	[
+		"piece",
+		"piece-34",
+		"DOOR",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[],
+		"piece-10-opening"
+	],
+	[
+		"foundation",
+		"piece-35-base",
+		[ -6, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-35-deck",
+		0,
+		[ -6, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-35",
+		"FOUNDATION",
+		0,
+		[ -6, 0 ],
+		"SOUTH",
+		[ "piece-35-base", "piece-35-deck" ],
+		""
+	],
+	[
+		"wall",
+		"piece-36-wall",
+		0,
+		[
+			[ -6, 0 ],
+			[ 0, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-36",
+		"WALL",
+		0,
+		[ -6, 0 ],
+		"SOUTH",
+		[ "piece-36-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-37-wall",
+		0,
+		[
+			[ -6, 0 ],
+			[ -6, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-37",
+		"WALL",
+		0,
+		[ -6, 0 ],
+		"EAST",
+		[ "piece-37-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-38-wall",
+		0,
+		[
+			[ -6, 6 ],
+			[ 0, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-38-opening", "piece-38-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", -1, false, false ],
+	[
+		"piece",
+		"piece-38",
+		"WINDOW_WALL",
+		0,
+		[ -6, 6 ],
+		"NORTH",
+		[ "piece-38-wall", "piece-38-opening" ],
+		""
+	],
+	[
+		"roof",
+		"piece-39-roof",
+		0,
+		[ -6, 0, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-39",
+		"FLAT",
+		0,
+		[ -6, 0 ],
+		"SOUTH",
+		[ "piece-39-roof" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-40-base",
+		[ 24, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-40-deck",
+		0,
+		[ 24, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-40",
+		"FOUNDATION",
+		0,
+		[ 24, 0 ],
+		"SOUTH",
+		[ "piece-40-base", "piece-40-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-41-base",
+		[ 30, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-41-deck",
+		0,
+		[ 30, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-41",
+		"FOUNDATION",
+		0,
+		[ 30, 0 ],
+		"SOUTH",
+		[ "piece-41-base", "piece-41-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-42-base",
+		[ 24, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-42-deck",
+		0,
+		[ 24, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-42",
+		"FOUNDATION",
+		0,
+		[ 24, 6 ],
+		"SOUTH",
+		[ "piece-42-base", "piece-42-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-43-base",
+		[ 30, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-43-deck",
+		0,
+		[ 30, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-43",
+		"FOUNDATION",
+		0,
+		[ 30, 6 ],
+		"SOUTH",
+		[ "piece-43-base", "piece-43-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-44-base",
+		[ 24, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-44-deck",
+		0,
+		[ 24, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-44",
+		"FOUNDATION",
+		0,
+		[ 24, 12 ],
+		"SOUTH",
+		[ "piece-44-base", "piece-44-deck" ],
+		""
+	],
+	[
+		"foundation",
+		"piece-45-base",
+		[ 30, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-45-deck",
+		0,
+		[ 30, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-45",
+		"FOUNDATION",
+		0,
+		[ 30, 12 ],
+		"SOUTH",
+		[ "piece-45-base", "piece-45-deck" ],
+		""
+	],
+	[
+		"wall",
+		"piece-46-wall",
+		0,
+		[
+			[ 24, 0 ],
+			[ 30, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-46-opening", "piece-46-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", 1, false, false ],
+	[
+		"piece",
+		"piece-46",
+		"DOOR_WALL",
+		0,
+		[ 24, 0 ],
+		"SOUTH",
+		[ "piece-46-wall", "piece-46-opening" ],
+		""
+	],
+	[
+		"wall",
+		"piece-47-wall",
+		0,
+		[
+			[ 24, 18 ],
+			[ 30, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-47",
+		"WALL",
+		0,
+		[ 24, 18 ],
+		"NORTH",
+		[ "piece-47-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-48-wall",
+		0,
+		[
+			[ 30, 0 ],
+			[ 36, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-48-opening", "piece-48-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, false, false ],
+	[
+		"piece",
+		"piece-48",
+		"WINDOW_WALL",
+		0,
+		[ 30, 0 ],
+		"SOUTH",
+		[ "piece-48-wall", "piece-48-opening" ],
+		""
+	],
+	[
+		"wall",
+		"piece-49-wall",
+		0,
+		[
+			[ 30, 18 ],
+			[ 36, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-49",
+		"WALL",
+		0,
+		[ 30, 18 ],
+		"NORTH",
+		[ "piece-49-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-50-wall",
+		0,
+		[
+			[ 24, 0 ],
+			[ 24, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-50",
+		"WALL",
+		0,
+		[ 24, 0 ],
+		"EAST",
+		[ "piece-50-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-51-wall",
+		0,
+		[
+			[ 36, 0 ],
+			[ 36, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-51",
+		"WALL",
+		0,
+		[ 36, 0 ],
+		"WEST",
+		[ "piece-51-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-52-wall",
+		0,
+		[
+			[ 24, 6 ],
+			[ 24, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-52",
+		"WALL",
+		0,
+		[ 24, 6 ],
+		"EAST",
+		[ "piece-52-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-53-wall",
+		0,
+		[
+			[ 36, 6 ],
+			[ 36, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-53",
+		"WALL",
+		0,
+		[ 36, 6 ],
+		"WEST",
+		[ "piece-53-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-54-wall",
+		0,
+		[
+			[ 24, 12 ],
+			[ 24, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-54",
+		"WALL",
+		0,
+		[ 24, 12 ],
+		"EAST",
+		[ "piece-54-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-55-wall",
+		0,
+		[
+			[ 36, 12 ],
+			[ 36, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-55",
+		"WALL",
+		0,
+		[ 36, 12 ],
+		"WEST",
+		[ "piece-55-wall" ],
+		""
+	],
+	[ "level", "level-1", 1 ],
+	[
+		"deck",
+		"piece-56-deck",
+		1,
+		[ 24, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-56",
+		"FLOOR",
+		1,
+		[ 24, 0 ],
+		"SOUTH",
+		[ "piece-56-deck" ],
+		""
+	],
+	[
+		"deck",
+		"piece-57-deck",
+		1,
+		[ 24, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-57",
+		"FLOOR",
+		1,
+		[ 24, 6 ],
+		"SOUTH",
+		[ "piece-57-deck" ],
+		""
+	],
+	[
+		"deck",
+		"piece-58-deck",
+		1,
+		[ 24, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-58",
+		"FLOOR",
+		1,
+		[ 24, 12 ],
+		"SOUTH",
+		[ "piece-58-deck" ],
+		""
+	],
+	[
+		"deck",
+		"piece-59-deck",
+		1,
+		[ 30, 0, 3, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-59",
+		"HALF_FLOOR",
+		1,
+		[ 30, 0 ],
+		"EAST",
+		[ "piece-59-deck" ],
+		""
+	],
+	[
+		"deck",
+		"piece-60-deck",
+		1,
+		[ 30, 6, 3, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-60",
+		"HALF_FLOOR",
+		1,
+		[ 30, 6 ],
+		"EAST",
+		[ "piece-60-deck" ],
+		""
+	],
+	[
+		"deck",
+		"piece-61-deck",
+		1,
+		[ 30, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-61",
+		"FLOOR",
+		1,
+		[ 30, 12 ],
+		"EAST",
+		[ "piece-61-deck" ],
+		""
+	],
+	[
+		"stair",
+		"piece-62-stair",
+		0,
+		[ 30, 0 ],
+		"SOUTH",
+		3,
+		17,
+		281,
+		"STRAIGHT",
+		8,
+		true,
+		"STRAIGHT"
+	],
+	[
+		"piece",
+		"piece-62",
+		"STRAIGHT",
+		0,
+		[ 30, 0 ],
+		"SOUTH",
+		[ "piece-62-stair" ],
+		""
+	],
+	[
+		"wall",
+		"piece-63-wall",
+		1,
+		[
+			[ 24, 0 ],
+			[ 30, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-63",
+		"WALL",
+		1,
+		[ 24, 0 ],
+		"SOUTH",
+		[ "piece-63-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-64-wall",
+		1,
+		[
+			[ 30, 0 ],
+			[ 33, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-64",
+		"NARROW_WALL",
+		1,
+		[ 30, 0 ],
+		"SOUTH",
+		[ "piece-64-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-65-wall",
+		1,
+		[
+			[ 24, 0 ],
+			[ 24, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-65",
+		"WALL",
+		1,
+		[ 24, 0 ],
+		"EAST",
+		[ "piece-65-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-66-wall",
+		1,
+		[
+			[ 24, 6 ],
+			[ 24, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-66",
+		"WALL",
+		1,
+		[ 24, 6 ],
+		"EAST",
+		[ "piece-66-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-67-wall",
+		1,
+		[
+			[ 24, 12 ],
+			[ 24, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-67",
+		"WALL",
+		1,
+		[ 24, 12 ],
+		"EAST",
+		[ "piece-67-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-68-wall",
+		1,
+		[
+			[ 33, 0 ],
+			[ 33, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-68",
+		"WALL",
+		1,
+		[ 33, 0 ],
+		"WEST",
+		[ "piece-68-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-69-wall",
+		1,
+		[
+			[ 33, 6 ],
+			[ 33, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-69",
+		"WALL",
+		1,
+		[ 33, 6 ],
+		"WEST",
+		[ "piece-69-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-70-wall",
+		1,
+		[
+			[ 36, 12 ],
+			[ 36, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-70",
+		"WALL",
+		1,
+		[ 36, 12 ],
+		"WEST",
+		[ "piece-70-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-71-wall",
+		1,
+		[
+			[ 24, 18 ],
+			[ 30, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-71",
+		"WALL",
+		1,
+		[ 24, 18 ],
+		"NORTH",
+		[ "piece-71-wall" ],
+		""
+	],
+	[
+		"wall",
+		"piece-72-wall",
+		1,
+		[
+			[ 30, 18 ],
+			[ 36, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-72",
+		"WALL",
+		1,
+		[ 30, 18 ],
+		"NORTH",
+		[ "piece-72-wall" ],
+		""
+	],
+	[
+		"roof",
+		"piece-73-roof",
+		1,
+		[ 24, 0, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-73",
+		"FLAT",
+		1,
+		[ 24, 0 ],
+		"SOUTH",
+		[ "piece-73-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-74-roof",
+		1,
+		[ 24, 6, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-74",
+		"FLAT",
+		1,
+		[ 24, 6 ],
+		"SOUTH",
+		[ "piece-74-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-75-roof",
+		1,
+		[ 24, 12, 6, 6 ],
+		"FLAT",
+		"SOUTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-75",
+		"FLAT",
+		1,
+		[ 24, 12 ],
+		"SOUTH",
+		[ "piece-75-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-76-roof",
+		1,
+		[ 30, 0, 3, 6 ],
+		"FLAT",
+		"EAST",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-76",
+		"HALF_FLAT",
+		1,
+		[ 30, 0 ],
+		"EAST",
+		[ "piece-76-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-77-roof",
+		1,
+		[ 30, 6, 3, 6 ],
+		"FLAT",
+		"EAST",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-77",
+		"HALF_FLAT",
+		1,
+		[ 30, 6 ],
+		"EAST",
+		[ "piece-77-roof" ],
+		""
+	],
+	[
+		"roof",
+		"piece-78-roof",
+		1,
+		[ 30, 12, 6, 6 ],
+		"FLAT",
+		"EAST",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-78",
+		"FLAT",
+		1,
+		[ 30, 12 ],
+		"EAST",
+		[ "piece-78-roof" ],
+		""
+	]
+],
+"paint": [],
+"graphics": []
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "countryside.window",
+    "collection": "countryside",
+    "target": "window",
+    "model": "window.glb",
+    "original": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0",
+    "fit": [
+      1,
+      1.79,
+      0.3
+    ],
+    "triangles": 172,
+    "slots": [
+      "sill",
+      "casing",
+      "glass",
+      "frame"
+    ]
+  },
+  {
+    "id": "countryside.door",
+    "collection": "countryside",
+    "target": "door",
+    "model": "door.glb",
+    "original": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorway.glb",
+    "license": "CC0",
+    "fit": [
+      1,
+      2.1,
+      0.3
+    ],
+    "triangles": 248,
+    "slots": [
+      "leaf",
+      "hardware",
+      "frame",
+      "casing"
+    ]
+  },
+  {
+    "id": "countryside.post",
+    "collection": "countryside",
+    "target": "column",
+    "model": "post.glb",
+    "original": "game/assets/unpacked/KayKit_Restaurant_Bits_1.0_FREE-75f75f0a1ae569f3/KayKit_Restaurant_Bits_1.0_FREE/Assets/gltf/pillar_A.gltf",
+    "license": "CC0",
+    "fit": [
+      0.24,
+      2.75,
+      0.24
+    ],
+    "triangles": 44,
+    "slots": [
+      "structure",
+      "iron-cap"
+    ]
+  }
+]

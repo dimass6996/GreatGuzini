@@ -29,6 +29,9 @@ final class ForestIndex {
     private final Spacing spacing;
     private float maxTrunk, maxCrown, maxRender;
 
+    int auditBuckets() { return cells.size; }
+    float auditCellSize() { return cellSide; }
+
     ForestIndex(float cellSide, Spacing spacing) {
         if (cellSide <= 0) throw new IllegalArgumentException("Invalid forest cell size");
         this.cellSide = cellSide;

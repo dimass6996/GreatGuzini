@@ -19,6 +19,8 @@ final class CliffCollision {
     private final BoundingBox bounds = new BoundingBox().inf();
 
     List<CliffMeshGenerator.Triangle> triangles() { return triangles; }
+    int auditBuckets() { return grid.size; }
+    static float auditCellSize() { return CELL; }
 
     void add(List<CliffMeshGenerator.Triangle> geometry) {
         for (var t : geometry) {

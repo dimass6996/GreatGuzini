@@ -13,6 +13,7 @@ import com.badlogic.gdx.utils.ScreenUtils;
 import net.mgsx.gltf.scene3d.attributes.FogAttribute;
 import village.assets.AssetCatalog;
 import village.assets.ModelLibrary;
+import village.building.core.GameplayBuildingLab;
 import village.dev.FlyCamera;
 import village.dev.FrameCapture;
 import village.dev.FrameMetrics;
@@ -41,6 +42,12 @@ public final class RegionReview extends ApplicationAdapter {
     private final boolean geologyBaseline;
     private final boolean terrainReview;
     private final String artMode;
+    private final boolean worldBuilding;
+    private boolean physicsAudit;
+    private WorldPhysicsAuditLab auditLab;
+    private GameplayBuildingLab buildingMode;
+    private RegionDesign.Plot buildingPlot;
+    private double buildingOriginY;
     private boolean vegetationVisible;
     private RegionBatch groundSurfaces;
     private RegionBatch undergrowth;
@@ -80,10 +87,25 @@ public final class RegionReview extends ApplicationAdapter {
     private boolean showOverlay = true;
     private float tourDistance;
 
+    public static RegionReview physicsAudit(Path models, Path capture, NatureQuality quality) {
+        var region=new RegionReview(models,capture,null,quality,false,false,null,false,false,false,false,
+            false,false,false,null);
+        region.physicsAudit=true;
+        return region;
+    }
+
     public RegionReview(Path models, Path capture, String initialView, NatureQuality quality, boolean tourCapture,
                         boolean forestStudy, String cliffPreset, boolean cliffBaseline, boolean debugCliff,
                         boolean geologyReview, boolean geologyBaseline, boolean geologyDebug,
                         boolean terrainReview, boolean bareTerrain, String artMode) {
+        this(models,capture,initialView,quality,tourCapture,forestStudy,cliffPreset,cliffBaseline,debugCliff,
+            geologyReview,geologyBaseline,geologyDebug,terrainReview,bareTerrain,artMode,false);
+    }
+
+    public RegionReview(Path models, Path capture, String initialView, NatureQuality quality, boolean tourCapture,
+                        boolean forestStudy, String cliffPreset, boolean cliffBaseline, boolean debugCliff,
+                        boolean geologyReview, boolean geologyBaseline, boolean geologyDebug,
+                        boolean terrainReview, boolean bareTerrain, String artMode, boolean worldBuilding) {
         this.models = models;
         this.capture = capture;
         this.initialView = initialView;
@@ -96,6 +118,7 @@ public final class RegionReview extends ApplicationAdapter {
         this.geologyBaseline = geologyBaseline;
         this.terrainReview = terrainReview;
         this.artMode = artMode;
+        this.worldBuilding=worldBuilding;
         vegetationVisible = !bareTerrain;
         cliffDebugMode = geologyDebug ? 3 : debugCliff ? 1 : 0;
     }
@@ -106,9 +129,12 @@ public final class RegionReview extends ApplicationAdapter {
         var artStudy = artMode == null ? null : EnvironmentArtDesign.load();
         var art = "art".equals(artMode) ? artStudy : null;
         ground = new RegionGround(design, network);
-        perspective = new PerspectiveCamera(58, Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
-        perspective.near = 0.25f;
-        perspective.far = 6200;
+        if(worldBuilding) {
+            buildingPlot=design.plots().stream().filter(p->p.id().equals("R2")).findFirst().orElseThrow();
+            perspective=new PerspectiveCamera(66,Gdx.graphics.getWidth(),Gdx.graphics.getHeight());
+            perspective.near=.04f;perspective.far=620;
+        } else perspective = new PerspectiveCamera(58, Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+        if(!worldBuilding) {perspective.near = 0.25f;perspective.far = 6200;}
         overhead = new OrthographicCamera();
         overhead.near = 0.2f;
         overhead.far = 6200;
@@ -138,7 +164,7 @@ public final class RegionReview extends ApplicationAdapter {
             art == null ? null : new ArtGround(art, design, ground));
         if (!integrate) RegionMeshes.water(design, network, batches);
         RegionMeshes.transport(network, ground, batches, art != null);
-        RegionVolumes.buildings(design, ground, batches);
+        RegionVolumes.buildings(design, ground, batches,worldBuilding?buildingPlot.id():null);
         if (integrate) {
             int replaced = RegionVolumes.supportedRocks(design, ground, network, catalog, assets, groundSurfaces, cliffs, placement);
             System.out.printf("Geology | %d authored rock placements replaced by continuous cliff mass%n", replaced);
@@ -190,7 +216,14 @@ public final class RegionReview extends ApplicationAdapter {
         else if (tourCapture) startTour(0);
         else if (initialView != null) goTo(findView(initialView));
         else if (capture == null && geologyReview) goTo(findView("geology-valley"));
-        else goTo(capture == null && artMode == null && !terrainReview && !forestStudy && cliffDefinition == null ? 1 : 0);
+        else if(!worldBuilding && !physicsAudit) goTo(capture == null && artMode == null && !terrainReview && !forestStudy && cliffDefinition == null ? 1 : 0);
+        if(worldBuilding) startWorldBuilding();
+        if(physicsAudit) {
+            camera=perspective;
+            perspective.near=.20f;
+            light.renderer().setCamera(perspective);
+            auditLab=new WorldPhysicsAuditLab(design,ground,network,forestPlan,batches,groundSurfaces,perspective,fly,eyeSurface,capture);
+        }
         System.out.printf("Region review | %s | %.0f × %.0f m | %d trees | %d tiles | %dx%d | MSAA %d%n",
             Gdx.graphics.getGLVersion().getRendererString(), design.width(), design.depth(), plan.trees.size(),
             batches.tileCount() + undergrowth.tileCount() + (groundSurfaces == null ? 0 : groundSurfaces.tileCount()), Gdx.graphics.getBackBufferWidth(), Gdx.graphics.getBackBufferHeight(),
@@ -198,6 +231,56 @@ public final class RegionReview extends ApplicationAdapter {
         System.out.printf(Locale.ROOT, "Forest | %d chunks | sample core crown footprint %.1f%% | height %.1f–%.1f m%n", forest.chunks(),
             plan.studyCanopy(0).covered() * 100, plan.trees.stream().mapToDouble(ForestPlan.Plant::height).min().orElse(0),
             plan.trees.stream().mapToDouble(ForestPlan.Plant::height).max().orElse(0));
+    }
+
+    private void startWorldBuilding() {
+        var area=buildingPlot.area();
+        double angle=Math.toRadians(area.heading()),c=Math.cos(angle),s=Math.sin(angle);
+        double originX=area.center().x(),originZ=area.center().z();
+        double originY=buildingOriginY=ground.height((float)originX,(float)originZ);
+        double[] spawn=clearBuildSpawn(-5.0,-19.0,c,s,originX,originZ);
+        double spawnX=spawn[0],spawnZ=spawn[1];
+        System.out.printf(Locale.ROOT,"World building spawn | local %.1f, %.1f | traversable=%s%n",spawnX,spawnZ,
+            eyeSurface.canEnter((float)(originX+spawnX*c+spawnZ*s),(float)(originZ-spawnX*s+spawnZ*c)));
+        buildingMode=new GameplayBuildingLab(Path.of("build/world-building/R2.json"),
+            new GameplayBuildingLab.WorldSite((x,z)->ground.height(x.floatValue(),z.floatValue()),originX,originY,originZ,
+                area.heading(),spawnX,spawnZ,(x,z,toX,toZ)->eyeSurface.canTraverse((float)x,(float)z,(float)toX,(float)toZ)));
+        buildingMode.create();
+        syncBuildingCamera();
+    }
+
+    private double[] clearBuildSpawn(double desiredX,double desiredZ,double c,double s,double originX,double originZ) {
+        double bestX=desiredX,bestZ=desiredZ,best=Double.POSITIVE_INFINITY;
+        // Pick a nearby point where the same world collision rules used during movement allow standing.
+        // The plot may have tree trunks or steep ground near its authored default spawn.
+        for(double radius=0;radius<=16;radius+=.5) {
+            for(double dz=-radius;dz<=radius+.001;dz+=.5) for(double dx=-radius;dx<=radius+.001;dx+=.5) {
+                if(Math.abs(dx)+.001<radius && Math.abs(dz)+.001<radius) continue;
+                double lx=desiredX+dx,lz=desiredZ+dz;
+                double wx=originX+lx*c+lz*s,wz=originZ-lx*s+lz*c;
+                if(!eyeSurface.canEnter((float)wx,(float)wz)) continue;
+                double distance=dx*dx+dz*dz;
+                if(distance<best) {best=distance;bestX=lx;bestZ=lz;}
+            }
+            if(best<Double.POSITIVE_INFINITY) break;
+        }
+        return new double[]{bestX,bestZ};
+    }
+
+    private void syncBuildingCamera() {
+        if(buildingMode==null) return;
+        var pose=buildingMode.worldPose();
+        perspective.position.set((float)pose.x(),(float)pose.y(),(float)pose.z());
+        perspective.direction.set((float)pose.dx(),(float)pose.dy(),(float)pose.dz()).nor();
+        perspective.up.set(Vector3.Y);perspective.update();camera=perspective;
+        light.renderer().setCamera(camera);light.sun().setCenter(perspective.position.x,ground.height(perspective.position.x,perspective.position.z)+20,perspective.position.z);
+        var local=buildingMode.worldLocalCamera();
+        // Keep the module renderer's local view exactly co-projected with the region camera.
+        local.viewportWidth=perspective.viewportWidth;local.viewportHeight=perspective.viewportHeight;
+        var transform=new com.badlogic.gdx.math.Matrix4().setToTranslation(buildingPlot.area().center().x(),(float)buildingOriginY,buildingPlot.area().center().z())
+            .rotate(Vector3.Y,buildingPlot.area().heading());
+        local.combined.set(perspective.combined).mul(transform);
+        local.invProjectionView.set(local.combined).inv();local.frustum.update(local.invProjectionView);
     }
 
     private int findView(String name) {
@@ -215,6 +298,7 @@ public final class RegionReview extends ApplicationAdapter {
         overhead.viewportWidth = overhead.viewportHeight * aspect;
         overhead.update();
         overlay.resize(w, h);
+        if(buildingMode!=null) buildingMode.resize(w,h);
     }
 
     private void goTo(int index) {
@@ -314,6 +398,7 @@ public final class RegionReview extends ApplicationAdapter {
     }
 
     private void input(float seconds) {
+        if(worldBuilding) return;
         Input input = Gdx.input;
         if (input.isKeyJustPressed(Input.Keys.ESCAPE)) Gdx.app.exit();
         if (input.isKeyJustPressed(Input.Keys.V)) {
@@ -364,7 +449,10 @@ public final class RegionReview extends ApplicationAdapter {
         frames.startFrame();
         forest.startFrame();
         float seconds = Gdx.graphics.getDeltaTime();
-        if (capture == null) input(Math.min(seconds, 0.05f));
+        boolean drawWorld=true;
+        if(auditLab!=null) drawWorld=auditLab.begin(seconds);
+        else if(worldBuilding) {buildingMode.advanceWorldInput();syncBuildingCamera();}
+        else if (capture == null) input(Math.min(seconds, 0.05f));
         waterTime += capture == null ? seconds : 1f / 60;
         if (!walk.isEmpty() && frame > WARMUP) {
             walkFrame(Math.min(walk.size() - 1, (frame - WARMUP) * (walk.size() - 1) / (SAMPLES - 1)));
@@ -372,7 +460,7 @@ public final class RegionReview extends ApplicationAdapter {
             tourDistance = tours.get(tour).length() * Math.min(0.998f, (float) (frame - WARMUP) / SAMPLES);
             routeFrame();
         }
-        light.renderer().update(seconds);
+        if(drawWorld) light.renderer().update(seconds);
         if (camera == overhead) {
             if (shadowDirty) {
                 var sun = light.sun();
@@ -384,8 +472,14 @@ public final class RegionReview extends ApplicationAdapter {
                 light.renderer().environment.shadowMap = sun;
                 shadowDirty = false;
             }
-        } else {
+        } else if(drawWorld) {
             updateShadows();
+        }
+        if(auditLab!=null && !drawWorld) {
+            ScreenUtils.clear(.055f,.085f,.10f,1,true);
+            auditLab.render();
+            auditLab.end(frames.drawCalls(),0,0);
+            return;
         }
         ScreenUtils.clear(0.78f, 0.85f, 0.86f, 1, true);
         if (camera != overhead) sky.render(camera, light.sun().direction);
@@ -399,7 +493,7 @@ public final class RegionReview extends ApplicationAdapter {
         if (vegetationVisible && grass != null) grass.render(camera, light.sun(), waterTime);
         if (waterRenderer != null) waterRenderer.render(camera, light.sun(), waterTime, camera != overhead);
         if (cliffDebugMode > 0) cliffDebug.render(camera, cliffDebugMode);
-        if (showOverlay) {
+        if (showOverlay && !worldBuilding && auditLab==null) {
             String name = !walk.isEmpty() ? "forest walk" : tour >= 0 ? tours.get(tour).design.id() + " route" : views.get(view).id();
             String mode = camera == overhead ? "NORTH-UP" : fly.eyeLevel() ? "EYE LEVEL" : tour >= 0 ? "ROUTE" : "FREE CAMERA";
             overlay.render(design, ground, camera, camera == overhead, name, mode,
@@ -407,7 +501,14 @@ public final class RegionReview extends ApplicationAdapter {
                 frames.drawCalls(), batches.visibleTiles() + (groundSurfaces == null ? 0 : groundSurfaces.visibleTiles()), capture != null, cliffPreset, cliffDebugMode, geologyReview,
                 geologyBaseline, terrainReview, vegetationVisible, artMode, cliffDebugMode == 3 ? cliffDebug.supportReadout(camera) : null);
         }
+        if(auditLab!=null) {
+            auditLab.render();
+            auditLab.end(frames.drawCalls(),batches.visibleTiles()+groundSurfaces.visibleTiles(),batches.tileCount()+groundSurfaces.tileCount());
+            return;
+        }
+        if(worldBuilding) buildingMode.renderWorldOverlay();
         if (capture != null && ++frame > WARMUP) {
+            if(worldBuilding) Gdx.gl.glFinish();
             boolean done = frames.addFrame(seconds * 1000d);
             if (tourCapture && (frame - WARMUP) == SAMPLES / 2) {
                 FrameCapture.save(capture.resolve(walk.isEmpty() ? "route-" + tours.get(tour).design.id() + ".png"
@@ -443,6 +544,13 @@ public final class RegionReview extends ApplicationAdapter {
     }
 
     private void finishCapture() {
+        if(worldBuilding) {
+            var stats=frames.summary();
+            System.out.printf(Locale.ROOT,"World building R2 | %.2f FPS | mean %.2f ms | p95 %.2f ms | %d–%d GL draws%n",
+                1000/stats.meanMs(),stats.meanMs(),stats.p95Ms(),stats.minimumDraws(),stats.maximumDraws());
+            FrameCapture.save(capture.resolve("world-building-r2.png"));
+            Gdx.app.exit();return;
+        }
         if (!walk.isEmpty()) {
             var stats = frames.summary();
             System.out.printf(Locale.ROOT, "route-forest-walk | %d/%d steps | mean %.2f ms | p95 %.2f ms | %d–%d GL draws%n",
@@ -478,6 +586,7 @@ public final class RegionReview extends ApplicationAdapter {
     }
 
     @Override public void dispose() {
+        if(auditLab!=null) auditLab.close();
         frames.close();
         sky.close();
         light.close();
@@ -495,5 +604,6 @@ public final class RegionReview extends ApplicationAdapter {
             waterRenderer.close();
         }
         library.close();
+        if(buildingMode!=null) buildingMode.dispose();
     }
 }

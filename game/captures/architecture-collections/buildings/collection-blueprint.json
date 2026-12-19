@@ -1,0 +1,3264 @@
+{
+"schema": 4,
+"id": "Building plot",
+"revision": 159,
+"elevationMm": 0,
+"labSite": "meadow",
+"elements": [
+	[ "level", "level-0", 0 ],
+	[
+		"foundation",
+		"piece-1-base",
+		[ -36, -24, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-1-deck",
+		0,
+		[ -36, -24, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-1",
+		"FOUNDATION",
+		0,
+		[ -36, -24 ],
+		"SOUTH",
+		[ "piece-1-base", "piece-1-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-2-base",
+		[ -30, -24, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-2-deck",
+		0,
+		[ -30, -24, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-2",
+		"FOUNDATION",
+		0,
+		[ -30, -24 ],
+		"SOUTH",
+		[ "piece-2-base", "piece-2-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-3-base",
+		[ -24, -24, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-3-deck",
+		0,
+		[ -24, -24, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-3",
+		"FOUNDATION",
+		0,
+		[ -24, -24 ],
+		"SOUTH",
+		[ "piece-3-base", "piece-3-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-4-base",
+		[ -36, -18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-4-deck",
+		0,
+		[ -36, -18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-4",
+		"FOUNDATION",
+		0,
+		[ -36, -18 ],
+		"SOUTH",
+		[ "piece-4-base", "piece-4-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-5-base",
+		[ -30, -18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-5-deck",
+		0,
+		[ -30, -18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-5",
+		"FOUNDATION",
+		0,
+		[ -30, -18 ],
+		"SOUTH",
+		[ "piece-5-base", "piece-5-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-6-base",
+		[ -24, -18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-6-deck",
+		0,
+		[ -24, -18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-6",
+		"FOUNDATION",
+		0,
+		[ -24, -18 ],
+		"SOUTH",
+		[ "piece-6-base", "piece-6-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-7-base",
+		[ -36, -12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-7-deck",
+		0,
+		[ -36, -12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-7",
+		"FOUNDATION",
+		0,
+		[ -36, -12 ],
+		"SOUTH",
+		[ "piece-7-base", "piece-7-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-8-base",
+		[ -30, -12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-8-deck",
+		0,
+		[ -30, -12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-8",
+		"FOUNDATION",
+		0,
+		[ -30, -12 ],
+		"SOUTH",
+		[ "piece-8-base", "piece-8-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-9-base",
+		[ -24, -12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-9-deck",
+		0,
+		[ -24, -12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-9",
+		"FOUNDATION",
+		0,
+		[ -24, -12 ],
+		"SOUTH",
+		[ "piece-9-base", "piece-9-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-10-base",
+		[ -36, -6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-10-deck",
+		0,
+		[ -36, -6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-10",
+		"FOUNDATION",
+		0,
+		[ -36, -6 ],
+		"SOUTH",
+		[ "piece-10-base", "piece-10-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-11-base",
+		[ -30, -6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-11-deck",
+		0,
+		[ -30, -6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-11",
+		"FOUNDATION",
+		0,
+		[ -30, -6 ],
+		"SOUTH",
+		[ "piece-11-base", "piece-11-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"foundation",
+		"piece-12-base",
+		[ -24, -6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-12-deck",
+		0,
+		[ -24, -6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-12",
+		"FOUNDATION",
+		0,
+		[ -24, -6 ],
+		"SOUTH",
+		[ "piece-12-base", "piece-12-deck" ],
+		"",
+		"classic.limestone.foundation"
+	],
+	[
+		"wall",
+		"piece-13-wall",
+		0,
+		[
+			[ -36, -24 ],
+			[ -30, -24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-13-opening", "piece-13-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", 1, true, false ],
+	[
+		"piece",
+		"piece-13",
+		"DOOR_WALL",
+		0,
+		[ -36, -24 ],
+		"SOUTH",
+		[ "piece-13-wall", "piece-13-opening" ],
+		"",
+		"classic.terracotta.door_wall"
+	],
+	[
+		"wall",
+		"piece-14-wall",
+		0,
+		[
+			[ -36, 0 ],
+			[ -30, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-14",
+		"WALL",
+		0,
+		[ -36, 0 ],
+		"NORTH",
+		[ "piece-14-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-15-wall",
+		0,
+		[
+			[ -30, -24 ],
+			[ -24, -24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-15-opening", "piece-15-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-15",
+		"WINDOW_WALL",
+		0,
+		[ -30, -24 ],
+		"SOUTH",
+		[ "piece-15-wall", "piece-15-opening" ],
+		"",
+		"classic.terracotta.window_wall"
+	],
+	[
+		"wall",
+		"piece-16-wall",
+		0,
+		[
+			[ -30, 0 ],
+			[ -24, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-16",
+		"WALL",
+		0,
+		[ -30, 0 ],
+		"NORTH",
+		[ "piece-16-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-17-wall",
+		0,
+		[
+			[ -24, -24 ],
+			[ -18, -24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-17",
+		"WALL",
+		0,
+		[ -24, -24 ],
+		"SOUTH",
+		[ "piece-17-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-18-wall",
+		0,
+		[
+			[ -24, 0 ],
+			[ -18, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-18",
+		"WALL",
+		0,
+		[ -24, 0 ],
+		"NORTH",
+		[ "piece-18-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-19-wall",
+		0,
+		[
+			[ -36, -24 ],
+			[ -36, -18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-19",
+		"WALL",
+		0,
+		[ -36, -24 ],
+		"EAST",
+		[ "piece-19-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-20-wall",
+		0,
+		[
+			[ -18, -24 ],
+			[ -18, -18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-20",
+		"WALL",
+		0,
+		[ -18, -24 ],
+		"WEST",
+		[ "piece-20-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-21-wall",
+		0,
+		[
+			[ -36, -18 ],
+			[ -36, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-21",
+		"WALL",
+		0,
+		[ -36, -18 ],
+		"EAST",
+		[ "piece-21-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-22-wall",
+		0,
+		[
+			[ -18, -18 ],
+			[ -18, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-22",
+		"WALL",
+		0,
+		[ -18, -18 ],
+		"WEST",
+		[ "piece-22-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-23-wall",
+		0,
+		[
+			[ -36, -12 ],
+			[ -36, -6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-23",
+		"WALL",
+		0,
+		[ -36, -12 ],
+		"EAST",
+		[ "piece-23-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-24-wall",
+		0,
+		[
+			[ -18, -12 ],
+			[ -18, -6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-24",
+		"WALL",
+		0,
+		[ -18, -12 ],
+		"WEST",
+		[ "piece-24-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-25-wall",
+		0,
+		[
+			[ -36, -6 ],
+			[ -36, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-25",
+		"WALL",
+		0,
+		[ -36, -6 ],
+		"EAST",
+		[ "piece-25-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-26-wall",
+		0,
+		[
+			[ -18, -6 ],
+			[ -18, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-26",
+		"WALL",
+		0,
+		[ -18, -6 ],
+		"WEST",
+		[ "piece-26-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"piece",
+		"piece-27",
+		"DOOR",
+		0,
+		[ -36, -24 ],
+		"SOUTH",
+		[],
+		"piece-13-opening",
+		"classic.terracotta.door"
+	],
+	[ "insert", "piece-28-frame", "piece-15-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-28",
+		"WINDOW",
+		0,
+		[ -30, -24 ],
+		"SOUTH",
+		[ "piece-28-frame" ],
+		"piece-15-opening",
+		"classic.terracotta.window"
+	],
+	[ "level", "level-1", 1 ],
+	[
+		"deck",
+		"piece-29-deck",
+		1,
+		[ -36, -24, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-29",
+		"FLOOR",
+		1,
+		[ -36, -24 ],
+		"SOUTH",
+		[ "piece-29-deck" ],
+		"",
+		"classic.terracotta.floor"
+	],
+	[
+		"deck",
+		"piece-30-deck",
+		1,
+		[ -24, -24, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-30",
+		"FLOOR",
+		1,
+		[ -24, -24 ],
+		"SOUTH",
+		[ "piece-30-deck" ],
+		"",
+		"classic.terracotta.floor"
+	],
+	[
+		"deck",
+		"piece-31-deck",
+		1,
+		[ -30, -24, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-31",
+		"FLOOR",
+		1,
+		[ -30, -24 ],
+		"SOUTH",
+		[ "piece-31-deck" ],
+		"",
+		"classic.terracotta.floor"
+	],
+	[
+		"deck",
+		"piece-32-deck",
+		1,
+		[ -36, -18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-32",
+		"FLOOR",
+		1,
+		[ -36, -18 ],
+		"SOUTH",
+		[ "piece-32-deck" ],
+		"",
+		"classic.terracotta.floor"
+	],
+	[
+		"deck",
+		"piece-33-deck",
+		1,
+		[ -24, -18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-33",
+		"FLOOR",
+		1,
+		[ -24, -18 ],
+		"SOUTH",
+		[ "piece-33-deck" ],
+		"",
+		"classic.terracotta.floor"
+	],
+	[
+		"deck",
+		"piece-34-deck",
+		1,
+		[ -30, -18, 3, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-34",
+		"HALF_FLOOR",
+		1,
+		[ -30, -18 ],
+		"EAST",
+		[ "piece-34-deck" ],
+		"",
+		"classic.terracotta.half_floor"
+	],
+	[
+		"deck",
+		"piece-35-deck",
+		1,
+		[ -36, -12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-35",
+		"FLOOR",
+		1,
+		[ -36, -12 ],
+		"EAST",
+		[ "piece-35-deck" ],
+		"",
+		"classic.terracotta.floor"
+	],
+	[
+		"deck",
+		"piece-36-deck",
+		1,
+		[ -24, -12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-36",
+		"FLOOR",
+		1,
+		[ -24, -12 ],
+		"EAST",
+		[ "piece-36-deck" ],
+		"",
+		"classic.terracotta.floor"
+	],
+	[
+		"deck",
+		"piece-37-deck",
+		1,
+		[ -30, -12, 3, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-37",
+		"HALF_FLOOR",
+		1,
+		[ -30, -12 ],
+		"EAST",
+		[ "piece-37-deck" ],
+		"",
+		"classic.terracotta.half_floor"
+	],
+	[
+		"deck",
+		"piece-38-deck",
+		1,
+		[ -36, -6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-38",
+		"FLOOR",
+		1,
+		[ -36, -6 ],
+		"EAST",
+		[ "piece-38-deck" ],
+		"",
+		"classic.terracotta.floor"
+	],
+	[
+		"deck",
+		"piece-39-deck",
+		1,
+		[ -24, -6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-39",
+		"FLOOR",
+		1,
+		[ -24, -6 ],
+		"EAST",
+		[ "piece-39-deck" ],
+		"",
+		"classic.terracotta.floor"
+	],
+	[
+		"deck",
+		"piece-40-deck",
+		1,
+		[ -30, -6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-40",
+		"FLOOR",
+		1,
+		[ -30, -6 ],
+		"EAST",
+		[ "piece-40-deck" ],
+		"",
+		"classic.terracotta.floor"
+	],
+	[
+		"stair",
+		"piece-41-stair",
+		0,
+		[ -30, -18 ],
+		"SOUTH",
+		3,
+		17,
+		281,
+		"STRAIGHT",
+		8,
+		true,
+		"STRAIGHT"
+	],
+	[
+		"piece",
+		"piece-41",
+		"STRAIGHT",
+		0,
+		[ -30, -18 ],
+		"SOUTH",
+		[ "piece-41-stair" ],
+		"",
+		"classic.terracotta.straight"
+	],
+	[
+		"wall",
+		"piece-42-wall",
+		1,
+		[
+			[ -36, -24 ],
+			[ -30, -24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-42",
+		"WALL",
+		1,
+		[ -36, -24 ],
+		"SOUTH",
+		[ "piece-42-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-43-wall",
+		1,
+		[
+			[ -36, 0 ],
+			[ -30, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-43",
+		"WALL",
+		1,
+		[ -36, 0 ],
+		"NORTH",
+		[ "piece-43-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-45-wall",
+		1,
+		[
+			[ -30, 0 ],
+			[ -24, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-45",
+		"WALL",
+		1,
+		[ -30, 0 ],
+		"NORTH",
+		[ "piece-45-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-46-wall",
+		1,
+		[
+			[ -24, -24 ],
+			[ -18, -24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-46",
+		"WALL",
+		1,
+		[ -24, -24 ],
+		"SOUTH",
+		[ "piece-46-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-47-wall",
+		1,
+		[
+			[ -24, 0 ],
+			[ -18, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-47",
+		"WALL",
+		1,
+		[ -24, 0 ],
+		"NORTH",
+		[ "piece-47-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-48-wall",
+		1,
+		[
+			[ -36, -24 ],
+			[ -36, -18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-48",
+		"WALL",
+		1,
+		[ -36, -24 ],
+		"EAST",
+		[ "piece-48-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-49-wall",
+		1,
+		[
+			[ -18, -24 ],
+			[ -18, -18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-49",
+		"WALL",
+		1,
+		[ -18, -24 ],
+		"WEST",
+		[ "piece-49-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-50-wall",
+		1,
+		[
+			[ -36, -18 ],
+			[ -36, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-50",
+		"WALL",
+		1,
+		[ -36, -18 ],
+		"EAST",
+		[ "piece-50-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-51-wall",
+		1,
+		[
+			[ -18, -18 ],
+			[ -18, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-51",
+		"WALL",
+		1,
+		[ -18, -18 ],
+		"WEST",
+		[ "piece-51-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-52-wall",
+		1,
+		[
+			[ -36, -12 ],
+			[ -36, -6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-52",
+		"WALL",
+		1,
+		[ -36, -12 ],
+		"EAST",
+		[ "piece-52-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-53-wall",
+		1,
+		[
+			[ -18, -12 ],
+			[ -18, -6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-53",
+		"WALL",
+		1,
+		[ -18, -12 ],
+		"WEST",
+		[ "piece-53-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-54-wall",
+		1,
+		[
+			[ -36, -6 ],
+			[ -36, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-54",
+		"WALL",
+		1,
+		[ -36, -6 ],
+		"EAST",
+		[ "piece-54-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-55-wall",
+		1,
+		[
+			[ -18, -6 ],
+			[ -18, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-55",
+		"WALL",
+		1,
+		[ -18, -6 ],
+		"WEST",
+		[ "piece-55-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-56-wall",
+		1,
+		[
+			[ -30, -24 ],
+			[ -24, -24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-56-opening", "piece-56-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-56",
+		"WINDOW_WALL",
+		1,
+		[ -30, -24 ],
+		"SOUTH",
+		[ "piece-56-wall", "piece-56-opening" ],
+		"",
+		"classic.terracotta.window_wall"
+	],
+	[ "insert", "piece-57-frame", "piece-56-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-57",
+		"WINDOW",
+		1,
+		[ -30, -24 ],
+		"SOUTH",
+		[ "piece-57-frame" ],
+		"piece-56-opening",
+		"classic.terracotta.window"
+	],
+	[
+		"roof",
+		"piece-58-roof",
+		1,
+		[ -36, -24, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-58",
+		"SHED",
+		1,
+		[ -36, -24 ],
+		"EAST",
+		[ "piece-58-roof" ],
+		"",
+		"classic.terracotta.shed"
+	],
+	[
+		"roof",
+		"piece-59-roof",
+		1,
+		[ -24, -24, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-59",
+		"SHED",
+		1,
+		[ -24, -24 ],
+		"WEST",
+		[ "piece-59-roof" ],
+		"",
+		"classic.terracotta.shed"
+	],
+	[
+		"roof",
+		"piece-60-roof",
+		1,
+		[ -30, -24, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-60",
+		"RIDGE",
+		1,
+		[ -30, -24 ],
+		"EAST",
+		[ "piece-60-roof" ],
+		"",
+		"classic.terracotta.ridge"
+	],
+	[
+		"roof",
+		"piece-61-roof",
+		1,
+		[ -36, -18, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-61",
+		"SHED",
+		1,
+		[ -36, -18 ],
+		"EAST",
+		[ "piece-61-roof" ],
+		"",
+		"classic.terracotta.shed"
+	],
+	[
+		"roof",
+		"piece-62-roof",
+		1,
+		[ -24, -18, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-62",
+		"SHED",
+		1,
+		[ -24, -18 ],
+		"WEST",
+		[ "piece-62-roof" ],
+		"",
+		"classic.terracotta.shed"
+	],
+	[
+		"roof",
+		"piece-63-roof",
+		1,
+		[ -30, -18, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-63",
+		"RIDGE",
+		1,
+		[ -30, -18 ],
+		"EAST",
+		[ "piece-63-roof" ],
+		"",
+		"classic.terracotta.ridge"
+	],
+	[
+		"roof",
+		"piece-64-roof",
+		1,
+		[ -36, -12, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-64",
+		"SHED",
+		1,
+		[ -36, -12 ],
+		"EAST",
+		[ "piece-64-roof" ],
+		"",
+		"classic.terracotta.shed"
+	],
+	[
+		"roof",
+		"piece-65-roof",
+		1,
+		[ -24, -12, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-65",
+		"SHED",
+		1,
+		[ -24, -12 ],
+		"WEST",
+		[ "piece-65-roof" ],
+		"",
+		"classic.terracotta.shed"
+	],
+	[
+		"roof",
+		"piece-66-roof",
+		1,
+		[ -30, -12, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-66",
+		"RIDGE",
+		1,
+		[ -30, -12 ],
+		"EAST",
+		[ "piece-66-roof" ],
+		"",
+		"classic.terracotta.ridge"
+	],
+	[
+		"roof",
+		"piece-67-roof",
+		1,
+		[ -36, -6, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-67",
+		"SHED",
+		1,
+		[ -36, -6 ],
+		"EAST",
+		[ "piece-67-roof" ],
+		"",
+		"classic.terracotta.shed"
+	],
+	[
+		"roof",
+		"piece-68-roof",
+		1,
+		[ -24, -6, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-68",
+		"SHED",
+		1,
+		[ -24, -6 ],
+		"WEST",
+		[ "piece-68-roof" ],
+		"",
+		"classic.terracotta.shed"
+	],
+	[
+		"roof",
+		"piece-69-roof",
+		1,
+		[ -30, -6, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-69",
+		"RIDGE",
+		1,
+		[ -30, -6 ],
+		"EAST",
+		[ "piece-69-roof" ],
+		"",
+		"classic.terracotta.ridge"
+	],
+	[
+		"gable-panel",
+		"piece-70-panel",
+		"piece-42-wall",
+		"piece-58-roof",
+		[
+			[ -36, -24 ],
+			[ -30, -24 ]
+		]
+	],
+	[
+		"piece",
+		"piece-70",
+		"GABLE_PANEL",
+		1,
+		[ -36, -24 ],
+		"EAST",
+		[ "piece-70-panel" ],
+		"",
+		"classic.terracotta.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-71-panel",
+		"piece-43-wall",
+		"piece-67-roof",
+		[
+			[ -36, 0 ],
+			[ -30, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-71",
+		"GABLE_PANEL",
+		1,
+		[ -36, 0 ],
+		"EAST",
+		[ "piece-71-panel" ],
+		"",
+		"classic.terracotta.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-72-panel",
+		"piece-56-wall",
+		"piece-60-roof",
+		[
+			[ -30, -24 ],
+			[ -24, -24 ]
+		]
+	],
+	[
+		"piece",
+		"piece-72",
+		"GABLE_PANEL",
+		1,
+		[ -30, -24 ],
+		"EAST",
+		[ "piece-72-panel" ],
+		"",
+		"classic.terracotta.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-73-panel",
+		"piece-45-wall",
+		"piece-69-roof",
+		[
+			[ -30, 0 ],
+			[ -24, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-73",
+		"GABLE_PANEL",
+		1,
+		[ -30, 0 ],
+		"EAST",
+		[ "piece-73-panel" ],
+		"",
+		"classic.terracotta.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-74-panel",
+		"piece-46-wall",
+		"piece-59-roof",
+		[
+			[ -24, -24 ],
+			[ -18, -24 ]
+		]
+	],
+	[
+		"piece",
+		"piece-74",
+		"GABLE_PANEL",
+		1,
+		[ -24, -24 ],
+		"EAST",
+		[ "piece-74-panel" ],
+		"",
+		"classic.terracotta.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-75-panel",
+		"piece-47-wall",
+		"piece-68-roof",
+		[
+			[ -24, 0 ],
+			[ -18, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-75",
+		"GABLE_PANEL",
+		1,
+		[ -24, 0 ],
+		"EAST",
+		[ "piece-75-panel" ],
+		"",
+		"classic.terracotta.gable_panel"
+	],
+	[
+		"foundation",
+		"piece-76-base",
+		[ 6, -24, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-76-deck",
+		0,
+		[ 6, -24, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-76",
+		"FOUNDATION",
+		0,
+		[ 6, -24 ],
+		"EAST",
+		[ "piece-76-base", "piece-76-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"foundation",
+		"piece-77-base",
+		[ 12, -24, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-77-deck",
+		0,
+		[ 12, -24, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-77",
+		"FOUNDATION",
+		0,
+		[ 12, -24 ],
+		"EAST",
+		[ "piece-77-base", "piece-77-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"foundation",
+		"piece-78-base",
+		[ 18, -24, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-78-deck",
+		0,
+		[ 18, -24, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-78",
+		"FOUNDATION",
+		0,
+		[ 18, -24 ],
+		"EAST",
+		[ "piece-78-base", "piece-78-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"foundation",
+		"piece-79-base",
+		[ 6, -18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-79-deck",
+		0,
+		[ 6, -18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-79",
+		"FOUNDATION",
+		0,
+		[ 6, -18 ],
+		"EAST",
+		[ "piece-79-base", "piece-79-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"foundation",
+		"piece-80-base",
+		[ 12, -18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-80-deck",
+		0,
+		[ 12, -18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-80",
+		"FOUNDATION",
+		0,
+		[ 12, -18 ],
+		"EAST",
+		[ "piece-80-base", "piece-80-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"foundation",
+		"piece-81-base",
+		[ 18, -18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-81-deck",
+		0,
+		[ 18, -18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-81",
+		"FOUNDATION",
+		0,
+		[ 18, -18 ],
+		"EAST",
+		[ "piece-81-base", "piece-81-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"wall",
+		"piece-82-wall",
+		0,
+		[
+			[ 6, -24 ],
+			[ 12, -24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-82-opening", "piece-82-wall", 1, 4, 260, 2200, 0, "PANORAMA", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-82",
+		"PANORAMA_WALL",
+		0,
+		[ 6, -24 ],
+		"SOUTH",
+		[ "piece-82-wall", "piece-82-opening" ],
+		"",
+		"modern.ivory.panorama_wall"
+	],
+	[
+		"wall",
+		"piece-83-wall",
+		0,
+		[
+			[ 12, -24 ],
+			[ 18, -24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-83-opening", "piece-83-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", 1, true, false ],
+	[
+		"piece",
+		"piece-83",
+		"DOOR_WALL",
+		0,
+		[ 12, -24 ],
+		"SOUTH",
+		[ "piece-83-wall", "piece-83-opening" ],
+		"",
+		"modern.graphite.door_wall"
+	],
+	[
+		"wall",
+		"piece-84-wall",
+		0,
+		[
+			[ 18, -24 ],
+			[ 24, -24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-84-opening", "piece-84-wall", 1, 4, 260, 2200, 0, "PANORAMA", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-84",
+		"PANORAMA_WALL",
+		0,
+		[ 18, -24 ],
+		"SOUTH",
+		[ "piece-84-wall", "piece-84-opening" ],
+		"",
+		"modern.graphite.panorama_wall"
+	],
+	[
+		"wall",
+		"piece-85-wall",
+		0,
+		[
+			[ 6, -12 ],
+			[ 12, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-85",
+		"WALL",
+		0,
+		[ 6, -12 ],
+		"NORTH",
+		[ "piece-85-wall" ],
+		"",
+		"modern.ivory.wall"
+	],
+	[
+		"wall",
+		"piece-86-wall",
+		0,
+		[
+			[ 12, -12 ],
+			[ 18, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-86",
+		"WALL",
+		0,
+		[ 12, -12 ],
+		"NORTH",
+		[ "piece-86-wall" ],
+		"",
+		"modern.ivory.wall"
+	],
+	[
+		"wall",
+		"piece-87-wall",
+		0,
+		[
+			[ 18, -12 ],
+			[ 24, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-87",
+		"WALL",
+		0,
+		[ 18, -12 ],
+		"NORTH",
+		[ "piece-87-wall" ],
+		"",
+		"modern.ivory.wall"
+	],
+	[
+		"wall",
+		"piece-88-wall",
+		0,
+		[
+			[ 6, -24 ],
+			[ 6, -18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-88",
+		"WALL",
+		0,
+		[ 6, -24 ],
+		"EAST",
+		[ "piece-88-wall" ],
+		"",
+		"modern.graphite.wall"
+	],
+	[
+		"wall",
+		"piece-89-wall",
+		0,
+		[
+			[ 24, -24 ],
+			[ 24, -18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-89",
+		"WALL",
+		0,
+		[ 24, -24 ],
+		"WEST",
+		[ "piece-89-wall" ],
+		"",
+		"modern.graphite.wall"
+	],
+	[
+		"wall",
+		"piece-90-wall",
+		0,
+		[
+			[ 6, -18 ],
+			[ 6, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-90",
+		"WALL",
+		0,
+		[ 6, -18 ],
+		"EAST",
+		[ "piece-90-wall" ],
+		"",
+		"modern.ivory.wall"
+	],
+	[
+		"wall",
+		"piece-91-wall",
+		0,
+		[
+			[ 24, -18 ],
+			[ 24, -12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-91",
+		"WALL",
+		0,
+		[ 24, -18 ],
+		"WEST",
+		[ "piece-91-wall" ],
+		"",
+		"modern.ivory.wall"
+	],
+	[
+		"roof",
+		"piece-92-roof",
+		0,
+		[ 6, -24, 6, 6 ],
+		"FLAT",
+		"EAST",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-92",
+		"FLAT",
+		0,
+		[ 6, -24 ],
+		"EAST",
+		[ "piece-92-roof" ],
+		"",
+		"modern.ivory.flat"
+	],
+	[
+		"roof",
+		"piece-93-roof",
+		0,
+		[ 12, -24, 6, 6 ],
+		"FLAT",
+		"EAST",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-93",
+		"FLAT",
+		0,
+		[ 12, -24 ],
+		"EAST",
+		[ "piece-93-roof" ],
+		"",
+		"modern.ivory.flat"
+	],
+	[
+		"roof",
+		"piece-94-roof",
+		0,
+		[ 18, -24, 6, 6 ],
+		"FLAT",
+		"EAST",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-94",
+		"FLAT",
+		0,
+		[ 18, -24 ],
+		"EAST",
+		[ "piece-94-roof" ],
+		"",
+		"modern.ivory.flat"
+	],
+	[
+		"roof",
+		"piece-95-roof",
+		0,
+		[ 6, -18, 6, 6 ],
+		"FLAT",
+		"EAST",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-95",
+		"FLAT",
+		0,
+		[ 6, -18 ],
+		"EAST",
+		[ "piece-95-roof" ],
+		"",
+		"modern.ivory.flat"
+	],
+	[
+		"roof",
+		"piece-96-roof",
+		0,
+		[ 12, -18, 6, 6 ],
+		"FLAT",
+		"EAST",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-96",
+		"FLAT",
+		0,
+		[ 12, -18 ],
+		"EAST",
+		[ "piece-96-roof" ],
+		"",
+		"modern.ivory.flat"
+	],
+	[
+		"roof",
+		"piece-97-roof",
+		0,
+		[ 18, -18, 6, 6 ],
+		"FLAT",
+		"EAST",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-97",
+		"FLAT",
+		0,
+		[ 18, -18 ],
+		"EAST",
+		[ "piece-97-roof" ],
+		"",
+		"modern.ivory.flat"
+	],
+	[
+		"piece",
+		"piece-98",
+		"PANORAMA",
+		0,
+		[ 6, -24 ],
+		"EAST",
+		[],
+		"piece-82-opening",
+		"modern.graphite.panorama"
+	],
+	[
+		"piece",
+		"piece-99",
+		"DOOR",
+		0,
+		[ 12, -24 ],
+		"EAST",
+		[],
+		"piece-83-opening",
+		"modern.graphite.door"
+	],
+	[
+		"piece",
+		"piece-100",
+		"PANORAMA",
+		0,
+		[ 18, -24 ],
+		"EAST",
+		[],
+		"piece-84-opening",
+		"modern.graphite.panorama"
+	],
+	[
+		"foundation",
+		"piece-101-base",
+		[ 12, -27, 6, 3 ]
+	],
+	[
+		"deck",
+		"piece-101-deck",
+		0,
+		[ 12, -27, 6, 3 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-101",
+		"HALF_FOUNDATION",
+		0,
+		[ 12, -27 ],
+		"SOUTH",
+		[ "piece-101-base", "piece-101-deck" ],
+		"",
+		"modern.ivory.half_foundation"
+	],
+	[
+		"rail",
+		"piece-102-rail",
+		0,
+		[
+			[ 12, -27 ],
+			[ 12, -24 ]
+		],
+		"piece-101-deck"
+	],
+	[
+		"piece",
+		"piece-102",
+		"SHORT_RAIL",
+		0,
+		[ 12, -27 ],
+		"EAST",
+		[ "piece-102-rail" ],
+		"",
+		"modern.graphite.short_rail"
+	],
+	[
+		"rail",
+		"piece-103-rail",
+		0,
+		[
+			[ 18, -27 ],
+			[ 18, -24 ]
+		],
+		"piece-101-deck"
+	],
+	[
+		"piece",
+		"piece-103",
+		"SHORT_RAIL",
+		0,
+		[ 18, -27 ],
+		"WEST",
+		[ "piece-103-rail" ],
+		"",
+		"modern.graphite.short_rail"
+	],
+	[
+		"foundation",
+		"piece-104-base",
+		[ -36, 9, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-104-deck",
+		0,
+		[ -36, 9, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-104",
+		"FOUNDATION",
+		0,
+		[ -36, 9 ],
+		"SOUTH",
+		[ "piece-104-base", "piece-104-deck" ],
+		"",
+		"industrial.zinc.foundation"
+	],
+	[
+		"foundation",
+		"piece-105-base",
+		[ -30, 9, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-105-deck",
+		0,
+		[ -30, 9, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-105",
+		"FOUNDATION",
+		0,
+		[ -30, 9 ],
+		"SOUTH",
+		[ "piece-105-base", "piece-105-deck" ],
+		"",
+		"industrial.zinc.foundation"
+	],
+	[
+		"foundation",
+		"piece-106-base",
+		[ -36, 15, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-106-deck",
+		0,
+		[ -36, 15, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-106",
+		"FOUNDATION",
+		0,
+		[ -36, 15 ],
+		"SOUTH",
+		[ "piece-106-base", "piece-106-deck" ],
+		"",
+		"industrial.zinc.foundation"
+	],
+	[
+		"foundation",
+		"piece-107-base",
+		[ -30, 15, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-107-deck",
+		0,
+		[ -30, 15, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-107",
+		"FOUNDATION",
+		0,
+		[ -30, 15 ],
+		"SOUTH",
+		[ "piece-107-base", "piece-107-deck" ],
+		"",
+		"industrial.zinc.foundation"
+	],
+	[
+		"wall",
+		"piece-108-wall",
+		0,
+		[
+			[ -36, 9 ],
+			[ -24, 9 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-108-opening", "piece-108-wall", 3, 6, 0, 2500, 0, "GARAGE", "LIFT", 1, true, false ],
+	[
+		"piece",
+		"piece-108",
+		"GARAGE_WALL",
+		0,
+		[ -36, 9 ],
+		"SOUTH",
+		[ "piece-108-wall", "piece-108-opening" ],
+		"",
+		"industrial.teal.garage_wall"
+	],
+	[
+		"wall",
+		"piece-109-wall",
+		0,
+		[
+			[ -36, 21 ],
+			[ -30, 21 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-109",
+		"WALL",
+		0,
+		[ -36, 21 ],
+		"NORTH",
+		[ "piece-109-wall" ],
+		"",
+		"industrial.teal.wall"
+	],
+	[
+		"wall",
+		"piece-110-wall",
+		0,
+		[
+			[ -36, 9 ],
+			[ -36, 15 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-110-opening", "piece-110-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", 1, true, false ],
+	[
+		"piece",
+		"piece-110",
+		"DOOR_WALL",
+		0,
+		[ -36, 9 ],
+		"EAST",
+		[ "piece-110-wall", "piece-110-opening" ],
+		"",
+		"industrial.teal.door_wall"
+	],
+	[
+		"wall",
+		"piece-111-wall",
+		0,
+		[
+			[ -24, 9 ],
+			[ -24, 15 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-111-opening", "piece-111-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", -1, true, false ],
+	[
+		"piece",
+		"piece-111",
+		"WINDOW_WALL",
+		0,
+		[ -24, 9 ],
+		"WEST",
+		[ "piece-111-wall", "piece-111-opening" ],
+		"",
+		"industrial.teal.window_wall"
+	],
+	[
+		"wall",
+		"piece-112-wall",
+		0,
+		[
+			[ -30, 21 ],
+			[ -24, 21 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-112",
+		"WALL",
+		0,
+		[ -30, 21 ],
+		"NORTH",
+		[ "piece-112-wall" ],
+		"",
+		"industrial.teal.wall"
+	],
+	[
+		"wall",
+		"piece-113-wall",
+		0,
+		[
+			[ -36, 15 ],
+			[ -36, 21 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-113",
+		"WALL",
+		0,
+		[ -36, 15 ],
+		"EAST",
+		[ "piece-113-wall" ],
+		"",
+		"industrial.teal.wall"
+	],
+	[
+		"wall",
+		"piece-114-wall",
+		0,
+		[
+			[ -24, 15 ],
+			[ -24, 21 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-114-opening", "piece-114-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", -1, true, false ],
+	[
+		"piece",
+		"piece-114",
+		"WINDOW_WALL",
+		0,
+		[ -24, 15 ],
+		"WEST",
+		[ "piece-114-wall", "piece-114-opening" ],
+		"",
+		"industrial.teal.window_wall"
+	],
+	[
+		"piece",
+		"piece-115",
+		"GATE",
+		0,
+		[ -36, 9 ],
+		"SOUTH",
+		[],
+		"piece-108-opening",
+		"industrial.zinc.gate"
+	],
+	[
+		"piece",
+		"piece-116",
+		"DOOR",
+		0,
+		[ -36, 9 ],
+		"SOUTH",
+		[],
+		"piece-110-opening",
+		"industrial.teal.door"
+	],
+	[ "insert", "piece-117-frame", "piece-111-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-117",
+		"WINDOW",
+		0,
+		[ -24, 9 ],
+		"SOUTH",
+		[ "piece-117-frame" ],
+		"piece-111-opening",
+		"industrial.zinc.window"
+	],
+	[
+		"roof",
+		"piece-118-roof",
+		0,
+		[ -36, 9, 6, 6 ],
+		"SHED",
+		"SOUTH",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-118",
+		"SHED",
+		0,
+		[ -36, 9 ],
+		"SOUTH",
+		[ "piece-118-roof" ],
+		"",
+		"industrial.zinc.shed"
+	],
+	[
+		"roof",
+		"piece-119-roof",
+		0,
+		[ -36, 15, 6, 6 ],
+		"SHED",
+		"NORTH",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-119",
+		"SHED",
+		0,
+		[ -36, 15 ],
+		"NORTH",
+		[ "piece-119-roof" ],
+		"",
+		"industrial.zinc.shed"
+	],
+	[ "insert", "piece-120-frame", "piece-114-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-120",
+		"WINDOW",
+		0,
+		[ -24, 15 ],
+		"NORTH",
+		[ "piece-120-frame" ],
+		"piece-114-opening",
+		"industrial.zinc.window"
+	],
+	[
+		"roof",
+		"piece-121-roof",
+		0,
+		[ -30, 9, 6, 6 ],
+		"SHED",
+		"SOUTH",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-121",
+		"SHED",
+		0,
+		[ -30, 9 ],
+		"SOUTH",
+		[ "piece-121-roof" ],
+		"",
+		"industrial.zinc.shed"
+	],
+	[
+		"roof",
+		"piece-122-roof",
+		0,
+		[ -30, 15, 6, 6 ],
+		"SHED",
+		"NORTH",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-122",
+		"SHED",
+		0,
+		[ -30, 15 ],
+		"NORTH",
+		[ "piece-122-roof" ],
+		"",
+		"industrial.zinc.shed"
+	],
+	[
+		"gable-panel",
+		"piece-123-panel",
+		"piece-110-wall",
+		"piece-118-roof",
+		[
+			[ -36, 9 ],
+			[ -36, 15 ]
+		]
+	],
+	[
+		"piece",
+		"piece-123",
+		"GABLE_PANEL",
+		0,
+		[ -36, 9 ],
+		"NORTH",
+		[ "piece-123-panel" ],
+		"",
+		"industrial.teal.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-124-panel",
+		"piece-111-wall",
+		"piece-121-roof",
+		[
+			[ -24, 9 ],
+			[ -24, 15 ]
+		]
+	],
+	[
+		"piece",
+		"piece-124",
+		"GABLE_PANEL",
+		0,
+		[ -24, 9 ],
+		"NORTH",
+		[ "piece-124-panel" ],
+		"",
+		"industrial.teal.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-125-panel",
+		"piece-113-wall",
+		"piece-119-roof",
+		[
+			[ -36, 15 ],
+			[ -36, 21 ]
+		]
+	],
+	[
+		"piece",
+		"piece-125",
+		"GABLE_PANEL",
+		0,
+		[ -36, 15 ],
+		"NORTH",
+		[ "piece-125-panel" ],
+		"",
+		"industrial.teal.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-126-panel",
+		"piece-114-wall",
+		"piece-122-roof",
+		[
+			[ -24, 15 ],
+			[ -24, 21 ]
+		]
+	],
+	[
+		"piece",
+		"piece-126",
+		"GABLE_PANEL",
+		0,
+		[ -24, 15 ],
+		"NORTH",
+		[ "piece-126-panel" ],
+		"",
+		"industrial.teal.gable_panel"
+	],
+	[
+		"column",
+		"piece-127-column",
+		0,
+		[ -30, 15 ],
+		"piece-104-deck",
+		0
+	],
+	[
+		"piece",
+		"piece-127",
+		"COLUMN",
+		0,
+		[ -30, 15 ],
+		"NORTH",
+		[ "piece-127-column" ],
+		"",
+		"industrial.zinc.column"
+	],
+	[
+		"foundation",
+		"piece-128-base",
+		[ 6, 9, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-128-deck",
+		0,
+		[ 6, 9, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-128",
+		"FOUNDATION",
+		0,
+		[ 6, 9 ],
+		"NORTH",
+		[ "piece-128-base", "piece-128-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"foundation",
+		"piece-129-base",
+		[ 12, 9, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-129-deck",
+		0,
+		[ 12, 9, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-129",
+		"FOUNDATION",
+		0,
+		[ 12, 9 ],
+		"NORTH",
+		[ "piece-129-base", "piece-129-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"foundation",
+		"piece-130-base",
+		[ 18, 9, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-130-deck",
+		0,
+		[ 18, 9, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-130",
+		"FOUNDATION",
+		0,
+		[ 18, 9 ],
+		"NORTH",
+		[ "piece-130-base", "piece-130-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"foundation",
+		"piece-131-base",
+		[ 6, 15, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-131-deck",
+		0,
+		[ 6, 15, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-131",
+		"FOUNDATION",
+		0,
+		[ 6, 15 ],
+		"NORTH",
+		[ "piece-131-base", "piece-131-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"foundation",
+		"piece-132-base",
+		[ 12, 15, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-132-deck",
+		0,
+		[ 12, 15, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-132",
+		"FOUNDATION",
+		0,
+		[ 12, 15 ],
+		"NORTH",
+		[ "piece-132-base", "piece-132-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"foundation",
+		"piece-133-base",
+		[ 18, 15, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-133-deck",
+		0,
+		[ 18, 15, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-133",
+		"FOUNDATION",
+		0,
+		[ 18, 15 ],
+		"NORTH",
+		[ "piece-133-base", "piece-133-deck" ],
+		"",
+		"modern.ivory.foundation"
+	],
+	[
+		"wall",
+		"piece-134-wall",
+		0,
+		[
+			[ 6, 9 ],
+			[ 12, 9 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-134-opening", "piece-134-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-134",
+		"WINDOW_WALL",
+		0,
+		[ 6, 9 ],
+		"SOUTH",
+		[ "piece-134-wall", "piece-134-opening" ],
+		"",
+		"classic.limestone.window_wall"
+	],
+	[
+		"wall",
+		"piece-135-wall",
+		0,
+		[
+			[ 12, 9 ],
+			[ 18, 9 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-135-opening", "piece-135-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", 1, true, true ],
+	[
+		"piece",
+		"piece-135",
+		"DOOR_WALL",
+		0,
+		[ 12, 9 ],
+		"SOUTH",
+		[ "piece-135-wall", "piece-135-opening" ],
+		"",
+		"countryside.honey.door_wall"
+	],
+	[
+		"wall",
+		"piece-136-wall",
+		0,
+		[
+			[ 18, 9 ],
+			[ 24, 9 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-136-opening", "piece-136-wall", 1, 4, 260, 2200, 0, "PANORAMA", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-136",
+		"PANORAMA_WALL",
+		0,
+		[ 18, 9 ],
+		"SOUTH",
+		[ "piece-136-wall", "piece-136-opening" ],
+		"",
+		"modern.graphite.panorama_wall"
+	],
+	[
+		"wall",
+		"piece-137-wall",
+		0,
+		[
+			[ 6, 21 ],
+			[ 12, 21 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-137",
+		"WALL",
+		0,
+		[ 6, 21 ],
+		"NORTH",
+		[ "piece-137-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-138-wall",
+		0,
+		[
+			[ 12, 21 ],
+			[ 18, 21 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-138",
+		"WALL",
+		0,
+		[ 12, 21 ],
+		"NORTH",
+		[ "piece-138-wall" ],
+		"",
+		"industrial.teal.wall"
+	],
+	[
+		"wall",
+		"piece-139-wall",
+		0,
+		[
+			[ 18, 21 ],
+			[ 24, 21 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-139",
+		"WALL",
+		0,
+		[ 18, 21 ],
+		"NORTH",
+		[ "piece-139-wall" ],
+		"",
+		"industrial.teal.wall"
+	],
+	[
+		"wall",
+		"piece-140-wall",
+		0,
+		[
+			[ 6, 9 ],
+			[ 6, 15 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-140",
+		"WALL",
+		0,
+		[ 6, 9 ],
+		"EAST",
+		[ "piece-140-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-141-wall",
+		0,
+		[
+			[ 24, 9 ],
+			[ 24, 15 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-141",
+		"WALL",
+		0,
+		[ 24, 9 ],
+		"WEST",
+		[ "piece-141-wall" ],
+		"",
+		"classic.terracotta.wall"
+	],
+	[
+		"wall",
+		"piece-142-wall",
+		0,
+		[
+			[ 6, 15 ],
+			[ 6, 21 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-142",
+		"WALL",
+		0,
+		[ 6, 15 ],
+		"EAST",
+		[ "piece-142-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-143-wall",
+		0,
+		[
+			[ 24, 15 ],
+			[ 24, 21 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-143",
+		"WALL",
+		0,
+		[ 24, 15 ],
+		"WEST",
+		[ "piece-143-wall" ],
+		"",
+		"industrial.teal.wall"
+	],
+	[
+		"roof",
+		"piece-144-roof",
+		0,
+		[ 6, 9, 6, 6 ],
+		"FLAT",
+		"NORTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-144",
+		"FLAT",
+		0,
+		[ 6, 9 ],
+		"NORTH",
+		[ "piece-144-roof" ],
+		"",
+		"modern.ivory.flat"
+	],
+	[
+		"roof",
+		"piece-145-roof",
+		0,
+		[ 12, 9, 6, 6 ],
+		"FLAT",
+		"NORTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-145",
+		"FLAT",
+		0,
+		[ 12, 9 ],
+		"NORTH",
+		[ "piece-145-roof" ],
+		"",
+		"modern.ivory.flat"
+	],
+	[
+		"roof",
+		"piece-146-roof",
+		0,
+		[ 18, 9, 6, 6 ],
+		"FLAT",
+		"NORTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-146",
+		"FLAT",
+		0,
+		[ 18, 9 ],
+		"NORTH",
+		[ "piece-146-roof" ],
+		"",
+		"modern.ivory.flat"
+	],
+	[
+		"roof",
+		"piece-147-roof",
+		0,
+		[ 6, 15, 6, 6 ],
+		"FLAT",
+		"NORTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-147",
+		"FLAT",
+		0,
+		[ 6, 15 ],
+		"NORTH",
+		[ "piece-147-roof" ],
+		"",
+		"industrial.zinc.flat"
+	],
+	[
+		"roof",
+		"piece-148-roof",
+		0,
+		[ 12, 15, 6, 6 ],
+		"FLAT",
+		"NORTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-148",
+		"FLAT",
+		0,
+		[ 12, 15 ],
+		"NORTH",
+		[ "piece-148-roof" ],
+		"",
+		"industrial.zinc.flat"
+	],
+	[
+		"roof",
+		"piece-149-roof",
+		0,
+		[ 18, 15, 6, 6 ],
+		"FLAT",
+		"NORTH",
+		0,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-149",
+		"FLAT",
+		0,
+		[ 18, 15 ],
+		"NORTH",
+		[ "piece-149-roof" ],
+		"",
+		"industrial.zinc.flat"
+	],
+	[ "insert", "piece-150-frame", "piece-134-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-150",
+		"WINDOW",
+		0,
+		[ 6, 9 ],
+		"NORTH",
+		[ "piece-150-frame" ],
+		"piece-134-opening",
+		"modern.graphite.window"
+	],
+	[
+		"piece",
+		"piece-151",
+		"DOOR",
+		0,
+		[ 12, 9 ],
+		"NORTH",
+		[],
+		"piece-135-opening",
+		"industrial.teal.door"
+	],
+	[
+		"piece",
+		"piece-152",
+		"PANORAMA",
+		0,
+		[ 18, 9 ],
+		"NORTH",
+		[],
+		"piece-136-opening",
+		"industrial.zinc.panorama"
+	]
+],
+"paint": [],
+"graphics": [
+	[ true, -24, -1, 3, 29, 6375, 760, 265, "ede9dd" ]
+]
+}

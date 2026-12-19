@@ -415,6 +415,10 @@ KayKit является одним из основных ориентиров с
 - Загрузка тестовых сцен.
 - Просмотр библиотеки ассетов.
 
+Интерактивные тестовые сцены по умолчанию открывай на весь экран в текущем разрешении монитора. **F11** должен переключать между полноэкранным и оконным режимами через общий desktop-обработчик. Явный размер окна передавай через `--size`. Для воспроизводимых замеров и автоматических кадров используй заданное разрешение.
+
+Во всех тестовых сценах масштабируй подсказки управления, статусный текст, фон и отступы вместе при изменении размера окна и при переключении F11. Базовое разрешение HUD — **1280 × 720**. При **2560 × 1440** текст и панели должны отображаться вдвое крупнее в пикселях. Проверяй оба разрешения в запущенной сцене. Длинные подсказки должны переноситься и полностью помещаться на экране.
+
 Инструменты разработчика не должны быть доступны обычным игрокам в релизном режиме без соответствующего разрешения.
 
 ## 17. Визуальные тесты
@@ -550,3 +554,39 @@ KayKit является одним из основных ориентиров с
 Лучше создать небольшой, красивый, технически устойчивый участок игрового мира, чем огромную, пустую и визуально несогласованную карту.
 
 Каждая новая подсистема должна приближать проект к законченной игре, а не только к очередному техническому прототипу.
+
+<!-- VILLAGE_TEAM_BEGIN -->
+## VILLAGE: economical agent workflow
+
+The primary Codex session is the Tech Lead. The user owns game design and acceptance. Prefer concise Russian reports. Preserve existing behavior and uncommitted user changes. Follow existing project-specific instructions; resolve any conflict explicitly before editing.
+
+### Routing
+- Quick: trivial localized change, no subagents. Prefer a separately started Luna/Terra session if the user requests economy.
+- Standard: one implementation agent; add QA only when useful. The lead supplies concrete interfaces and acceptance criteria.
+- Engineering: focused exploration if needed, lead designs the smallest playable milestone, then assigns at most 2 independent writers and optionally a reader. Integrate and verify before the next milestone.
+- Research: lead/physics handles a bounded technical blocker. Never use Astra or automatically upgrade effort/model without explicit user approval; report the evidence and proposed escalation.
+
+Use named custom roles, not generic workers for implementation. Their configured models and efforts are intentional. Only the primary agent delegates; subagents must not spawn descendants. Max 3 open subagent threads, max 2 concurrent writers; fewer by default. Close completed threads when no longer needed. Reuse an agent for one targeted follow-up when useful. Do not equate parallel execution with savings.
+
+### Task protocol
+1. Check git status and relevant existing instructions. Preserve previous incomplete work; don't revert or overwrite user changes. Reuse existing maps/docs rather than re-auditing the repository.
+2. Identify the first blocking dependency and define a playable milestone. For large requests split into small slices, but finish the agreed slice before reporting success. Mandatory vs optional work must be explicit.
+3. Assign each agent: task ID, goal, relevant paths, writable paths, non-goals, API/coordinate/ownership contracts, prerequisites, acceptance checks. Do not pass full history or huge logs. No writer starts until its prerequisites and interfaces are agreed.
+4. Assign disjoint write paths. If agents need the same file, serialize edits or explicitly arrange isolated worktrees and integrate their patches. Shared worktree is the default; no automatic worktree isolation is assumed. The lead alone owns cross-cutting changes and shared integration files. Avoid global formatting. No destructive git commands, commits, pushes or new dependencies without user request/approval as appropriate.
+5. Cheap agents implement bounded work. Physics solver, unstable dynamics and cross-system architecture go to the physics specialist or lead. After two failed attempts at the same blocker, stop repeating and report the evidence; the lead narrows or escalates. This is a workflow instruction, not a hard token cap.
+6. Run targeted verification. Only one agent may run a heavy Gradle build, Blender job or game instance at a time; the lead schedules this explicitly. Do not capture videos or run the entire suite repeatedly unless specifically required. Never claim a runtime test passed if it was not run. Distinguish scripted checks from hands-on playtesting.
+7. On engineering changes use the independent reviewer if the diff crosses subsystems or risks regressions; otherwise the lead reviews. The lead coordinates integration and resolves conflicts, not wholesale rewrites. QA checks actual acceptance criteria independently where useful. Fix blockers within scope, then verify the integrated result.
+8. Final report: DONE/PARTIAL/BLOCKED, playable result, changed paths, checks actually run and outcomes, remaining issues, command to reproduce, and any decisions or deviations. Compilation alone is not feature completion. If a necessary test cannot run, report NOT RUN and why. Never claim unimplemented behavior is complete.
+
+### Role routing
+- village_explorer: targeted read-only repository mapping and blocker discovery.
+- village_gameplay: Java gameplay features, state machines, context actions, object interactions.
+- village_physics: Bullet, colliders, dynamic contacts, vehicle physics, stability.
+- village_art: Blender/glTF, visual geometry, rigs, animation and IK implementation within agreed contracts.
+- village_ui: HUD, editor, configuration and debug tools.
+- village_qa: independent acceptance checks, focused tests and reproduction.
+- village_reviewer: independent diff review, proposed integration fixes; lead controls actual merge and shared changes.
+
+### Project defaults
+Java/libGDX/LWJGL3, Bullet, Gradle and existing asset pipeline. Verify actual paths and versions in the repository. Preserve hybrid character controller, True First Person, Physical Hands and vehicle controls unless the assigned feature requires a bounded modification. Use existing test scenes/assets rather than creating new labs without a clear need. Protect performance on Intel UHD / 16 GB RAM. Prefer stable physical behavior and the actual playable experience over large reports and exhaustive low-value tests.
+<!-- VILLAGE_TEAM_END -->

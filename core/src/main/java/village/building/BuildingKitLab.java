@@ -7,10 +7,12 @@ import com.badlogic.gdx.graphics.GL20;
 import com.badlogic.gdx.graphics.PerspectiveCamera;
 import com.badlogic.gdx.graphics.g2d.BitmapFont;
 import com.badlogic.gdx.graphics.g2d.SpriteBatch;
+import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
 import com.badlogic.gdx.math.Vector3;
 import net.mgsx.gltf.loaders.glb.GLBLoader;
 import net.mgsx.gltf.scene3d.scene.Scene;
 import net.mgsx.gltf.scene3d.scene.SceneAsset;
+import village.dev.LabHud;
 import village.assets.ModelLibrary;
 import village.dev.FlyCamera;
 import village.dev.FrameCapture;
@@ -71,6 +73,8 @@ public final class BuildingKitLab extends ApplicationAdapter {
     private Daylight stagingLight;
     private BitmapFont font;
     private SpriteBatch hud;
+    private ShapeRenderer hudBackdrop;
+    private LabHud hudLayout;
     private BuildingValidator.Report report;
     private View view;
     private int shotIndex;
@@ -109,7 +113,8 @@ public final class BuildingKitLab extends ApplicationAdapter {
         metrics = new FrameMetrics(SAMPLES);
         if (capture == null) {
             hud = new SpriteBatch();
-            font = new BitmapFont();
+            hudBackdrop = new ShapeRenderer();
+            font = LabHud.font();
         }
         if (art==null) defineViews(); else defineArtViews();
         if (requested != null && !requested.equals("module-gallery")) {
@@ -520,8 +525,15 @@ public final class BuildingKitLab extends ApplicationAdapter {
 
     private void drawHud() {
         Gdx.gl.glDisable(GL20.GL_DEPTH_TEST);
+        hudBackdrop.setProjectionMatrix(hud.getProjectionMatrix());
+        hudBackdrop.begin(ShapeRenderer.ShapeType.Filled);
+        hudBackdrop.setColor(.075f,.15f,.18f,1);
+        float width = Math.min(hudLayout.width() - 16, 1050);
+        hudBackdrop.rect(8, hudLayout.height() - 82, width, 76);
+        hudBackdrop.rect(8, 4, width, 27);
+        hudBackdrop.end();
         hud.begin();
-        float top = Gdx.graphics.getHeight() - 13;
+        float top = hudLayout.height() - 13;
         font.draw(hud, "BUILDING KIT LAB  /  " + (style==null ? plan.name : style.label()+"  /  "+view.name), 14, top);
         font.draw(hud, art==null ? "1 Kit  2 A  3 B  4 C  5 Interior  6 Upstairs  |  WASD  Q/E  RMB  TAB walk"
             : "1 Soft  2 Chunky  3 Cartoon  4 Cottage  5 Ribbon  |  Left/Right views  |  C look  TAB walk  L room light", 14, top-23);
@@ -579,13 +591,17 @@ public final class BuildingKitLab extends ApplicationAdapter {
         camera.viewportWidth = width;
         camera.viewportHeight = height;
         camera.update();
-        if (hud != null) hud.getProjectionMatrix().setToOrtho2D(0, 0, width, height);
+        if (hud != null) {
+            hudLayout = LabHud.fit(width, height);
+            hud.setProjectionMatrix(hudLayout.project(hud.getProjectionMatrix()));
+        }
     }
 
     @Override public void dispose() {
         metrics.close();
         if (hud != null) {
             hud.dispose();
+            hudBackdrop.dispose();
             font.dispose();
         }
         building.close();

@@ -320,6 +320,9 @@ final class ForestPlan {
         return masks.slopeNormal(x, z) >= 0.71f && masks.waterEdge(x, z) >= 0 && canStand(x, z, 0.36f);
     }
 
+    int auditBuckets() { return index.auditBuckets(); }
+    float auditCellSize() { return index.auditCellSize(); }
+
     Canopy studyCanopy(float minimumDensity) {
         return canopy(study.x() - 55, study.x() + 31, study.z() - 47, study.z() + 38, minimumDensity);
     }

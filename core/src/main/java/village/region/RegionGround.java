@@ -197,6 +197,8 @@ final class RegionGround {
         rocks.add(new RockLayer(surface, vegetationCoverage));
     }
 
+    List<CliffCollision> auditRockLayers() { return rocks.stream().map(RockLayer::geometry).toList(); }
+
     float plantHeight(float x, float z) {
         return supportHeight(x, z);
     }

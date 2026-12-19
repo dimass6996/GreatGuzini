@@ -1,0 +1,7 @@
+{
+  "handleInDoor": [0.205, 0.365, -0.724],
+  "panelCenterInDoor": [0.012, 0.02, -0.45],
+  "panelSize": [0.077, 0.68, 0.84],
+  "openApproachInCar": [1.54, 0.04, -0.43],
+  "closeApproachInCar": [2.14, 0.04, 1.22]
+}

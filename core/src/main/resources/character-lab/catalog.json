@@ -1,0 +1,473 @@
+[
+  {
+    "id": "mustache-01",
+    "title": "Handlebar",
+    "slot": "facial",
+    "files": [
+      "mustache-01.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "mustache-02",
+    "title": "Dapper",
+    "slot": "facial",
+    "files": [
+      "mustache-02.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "mustache-03",
+    "title": "Curled",
+    "slot": "facial",
+    "files": [
+      "mustache-03.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "mustache-04",
+    "title": "Chevron",
+    "slot": "facial",
+    "files": [
+      "mustache-04.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "mustache-05",
+    "title": "Horseshoe",
+    "slot": "facial",
+    "files": [
+      "mustache-05.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "mustache-06",
+    "title": "Painter",
+    "slot": "facial",
+    "files": [
+      "mustache-06.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "mustache-07",
+    "title": "Wing",
+    "slot": "facial",
+    "files": [
+      "mustache-07.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "mustache-08",
+    "title": "Country",
+    "slot": "facial",
+    "files": [
+      "mustache-08.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "mustache-09",
+    "title": "Hanging",
+    "slot": "facial",
+    "files": [
+      "mustache-09.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "mustache-10",
+    "title": "Full",
+    "slot": "facial",
+    "files": [
+      "mustache-10.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1548
+  },
+  {
+    "id": "mustache-11",
+    "title": "Pencil",
+    "slot": "facial",
+    "files": [
+      "mustache-11.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "mustache-12",
+    "title": "Broad",
+    "slot": "facial",
+    "files": [
+      "mustache-12.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 1550
+  },
+  {
+    "id": "hat-01",
+    "title": "Driver cap",
+    "slot": "hat",
+    "files": [
+      "hat-01.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3300
+  },
+  {
+    "id": "hat-02",
+    "title": "Sand baseball cap",
+    "slot": "hat",
+    "files": [
+      "hat-02.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3300
+  },
+  {
+    "id": "hat-03",
+    "title": "Ribbed knit cap",
+    "slot": "hat",
+    "files": [
+      "hat-03.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3300
+  },
+  {
+    "id": "hat-04",
+    "title": "Olive bucket hat",
+    "slot": "hat",
+    "files": [
+      "hat-04.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3298
+  },
+  {
+    "id": "hat-05",
+    "title": "Brown flat cap",
+    "slot": "hat",
+    "files": [
+      "hat-05.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3300
+  },
+  {
+    "id": "hat-06",
+    "title": "Driver cap · B",
+    "slot": "hat",
+    "files": [
+      "hat-06.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3300
+  },
+  {
+    "id": "hat-07",
+    "title": "Sand baseball cap · B",
+    "slot": "hat",
+    "files": [
+      "hat-07.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3300
+  },
+  {
+    "id": "hat-08",
+    "title": "Ribbed knit cap · B",
+    "slot": "hat",
+    "files": [
+      "hat-08.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3300
+  },
+  {
+    "id": "hat-09",
+    "title": "Olive bucket hat · B",
+    "slot": "hat",
+    "files": [
+      "hat-09.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3300
+  },
+  {
+    "id": "hat-10",
+    "title": "Brown flat cap · B",
+    "slot": "hat",
+    "files": [
+      "hat-10.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3300
+  },
+  {
+    "id": "sneaker",
+    "title": "Canvas sneakers",
+    "slot": "shoes",
+    "files": [
+      "sneaker-left.glb",
+      "sneaker-right.glb"
+    ],
+    "bones": [
+      "foot.L",
+      "foot.R"
+    ],
+    "tint": true,
+    "hides": [
+      "BareFeet"
+    ],
+    "triangles": 7224,
+    "liner": "shoe-liners.glb",
+    "linerTriangles": 720
+  },
+  {
+    "id": "patent",
+    "title": "Black patent shoes",
+    "slot": "shoes",
+    "files": [
+      "patent-left.glb",
+      "patent-right.glb"
+    ],
+    "bones": [
+      "foot.L",
+      "foot.R"
+    ],
+    "tint": true,
+    "hides": [
+      "BareFeet"
+    ],
+    "triangles": 6536,
+    "liner": "shoe-liners.glb",
+    "linerTriangles": 720
+  },
+  {
+    "id": "slide",
+    "title": "Yellow slides",
+    "slot": "shoes",
+    "files": [
+      "slide-left.glb",
+      "slide-right.glb"
+    ],
+    "bones": [
+      "foot.L",
+      "foot.R"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 2012
+  },
+  {
+    "id": "sideburns",
+    "title": "Sideburns and nape",
+    "slot": "hair",
+    "files": [
+      "sideburns.glb"
+    ],
+    "bones": [
+      "head"
+    ],
+    "tint": true,
+    "hides": [],
+    "triangles": 3899
+  },
+  {
+    "id": "jacket",
+    "title": "Three-stripe track jacket",
+    "slot": "upper",
+    "files": [
+      "jacket.glb"
+    ],
+    "bones": [],
+    "tint": true,
+    "hides": [
+      "Torso",
+      "ShortSleeves",
+      "LongSleeves"
+    ],
+    "triangles": 9556
+  },
+  {
+    "id": "trousers",
+    "title": "Three-stripe track pants",
+    "slot": "lower",
+    "files": [
+      "trousers.glb"
+    ],
+    "bones": [],
+    "tint": true,
+    "hides": [
+      "Waist",
+      "Thighs",
+      "Shins"
+    ],
+    "triangles": 5448
+  },
+  {
+    "id": "shirt",
+    "title": "Collared summer shirt",
+    "slot": "upper",
+    "files": [
+      "shirt.glb"
+    ],
+    "bones": [],
+    "tint": true,
+    "hides": [
+      "Torso",
+      "ShortSleeves"
+    ],
+    "triangles": 7074
+  },
+  {
+    "id": "slacks",
+    "title": "Tailored trousers",
+    "slot": "lower",
+    "files": [
+      "slacks.glb"
+    ],
+    "bones": [],
+    "tint": true,
+    "hides": [
+      "Waist",
+      "Thighs",
+      "Shins"
+    ],
+    "triangles": 5372
+  },
+  {
+    "id": "garden-top",
+    "title": "Pocket T-shirt",
+    "slot": "upper",
+    "files": [
+      "garden-top.glb"
+    ],
+    "bones": [],
+    "tint": true,
+    "hides": [
+      "Torso",
+      "ShortSleeves"
+    ],
+    "triangles": 5818
+  },
+  {
+    "id": "garden-shorts",
+    "title": "Canvas shorts",
+    "slot": "lower",
+    "files": [
+      "garden-shorts.glb"
+    ],
+    "bones": [],
+    "tint": true,
+    "hides": [
+      "Waist",
+      "Thighs"
+    ],
+    "triangles": 4948
+  }
+]

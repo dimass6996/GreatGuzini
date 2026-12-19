@@ -1,0 +1,1275 @@
+{
+  "graphite-wall": {
+    "triangles": 208,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.149,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Graphite",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-narrow_wall": {
+    "triangles": 132,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.149,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Graphite",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-half_wall": {
+    "triangles": 208,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.149,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        1.5
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Graphite",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-small_wall": {
+    "triangles": 132,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.149,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        1.5
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Graphite",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-window_wall": {
+    "triangles": 704,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.208,
+        0.0
+      ],
+      [
+        1.5,
+        0.181,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Graphite",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-panorama_wall": {
+    "triangles": 704,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.208,
+        0.0
+      ],
+      [
+        1.5,
+        0.181,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Graphite",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-door_wall": {
+    "triangles": 484,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.185,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Graphite",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-narrow_door_wall": {
+    "triangles": 446,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.185,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Graphite",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-garage_wall": {
+    "triangles": 484,
+    "boundsBlender": [
+      [
+        -3.0,
+        -0.185,
+        0.0
+      ],
+      [
+        3.0,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Graphite",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "warm-timber-wall": {
+    "triangles": 968,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.158,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Timber",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "warm-timber-narrow_wall": {
+    "triangles": 512,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.158,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Timber",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "warm-timber-half_wall": {
+    "triangles": 968,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.158,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        1.5
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Timber",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "warm-timber-small_wall": {
+    "triangles": 512,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.158,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        1.5
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Timber",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "warm-timber-window_wall": {
+    "triangles": 1616,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.208,
+        0.0
+      ],
+      [
+        1.5,
+        0.181,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Timber",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "warm-timber-panorama_wall": {
+    "triangles": 1920,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.208,
+        0.0
+      ],
+      [
+        1.5,
+        0.181,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Timber",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "warm-timber-door_wall": {
+    "triangles": 1168,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.185,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Timber",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "warm-timber-narrow_door_wall": {
+    "triangles": 712,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.185,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Timber",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "warm-timber-garage_wall": {
+    "triangles": 2080,
+    "boundsBlender": [
+      [
+        -3.0,
+        -0.185,
+        0.0
+      ],
+      [
+        3.0,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Timber",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-stone-wall": {
+    "triangles": 892,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.158,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Stone",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-stone-narrow_wall": {
+    "triangles": 512,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.158,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Stone",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-stone-half_wall": {
+    "triangles": 550,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.158,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        1.5
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Stone",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-stone-small_wall": {
+    "triangles": 322,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.158,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        1.5
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Stone",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-stone-window_wall": {
+    "triangles": 1426,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.208,
+        0.0
+      ],
+      [
+        1.5,
+        0.181,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Stone",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-stone-panorama_wall": {
+    "triangles": 1236,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.208,
+        0.0
+      ],
+      [
+        1.5,
+        0.181,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Stone",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-stone-door_wall": {
+    "triangles": 1206,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.185,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Stone",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-stone-narrow_door_wall": {
+    "triangles": 826,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.185,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Stone",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-stone-garage_wall": {
+    "triangles": 1320,
+    "boundsBlender": [
+      [
+        -3.0,
+        -0.185,
+        0.0
+      ],
+      [
+        3.0,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Stone",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-wall": {
+    "triangles": 208,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.149,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Ivory",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-narrow_wall": {
+    "triangles": 132,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.149,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Ivory",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-half_wall": {
+    "triangles": 208,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.149,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        1.5
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Ivory",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-small_wall": {
+    "triangles": 132,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.149,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        1.5
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Ivory",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-window_wall": {
+    "triangles": 704,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.208,
+        0.0
+      ],
+      [
+        1.5,
+        0.181,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Ivory",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-panorama_wall": {
+    "triangles": 704,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.208,
+        0.0
+      ],
+      [
+        1.5,
+        0.181,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Ivory",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-door_wall": {
+    "triangles": 484,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.185,
+        0.0
+      ],
+      [
+        1.5,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Ivory",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-narrow_door_wall": {
+    "triangles": 446,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.185,
+        0.0
+      ],
+      [
+        0.75,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Ivory",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-garage_wall": {
+    "triangles": 484,
+    "boundsBlender": [
+      [
+        -3.0,
+        -0.185,
+        0.0
+      ],
+      [
+        3.0,
+        0.165,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Seal",
+      "Lining",
+      "Ivory",
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-panorama": {
+    "triangles": 270,
+    "boundsBlender": [
+      [
+        -0.996,
+        -0.096,
+        0.004
+      ],
+      [
+        0.996,
+        0.057,
+        2.196
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Glass"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-door": {
+    "triangles": 204,
+    "boundsBlender": [
+      [
+        0.004,
+        -0.081,
+        0.009
+      ],
+      [
+        0.967,
+        0.081,
+        2.088
+      ]
+    ],
+    "materials": [
+      "Graphite",
+      "Timber",
+      "Frame",
+      "Hardware"
+    ],
+    "source": "Kenney Building Kit / Models/GLB format/door-rotate-square-a.glb / handle (CC0), original leaf"
+  },
+  "graphite-column": {
+    "triangles": 188,
+    "boundsBlender": [
+      [
+        -0.119,
+        -0.119,
+        0.0
+      ],
+      [
+        0.119,
+        0.119,
+        1.0
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Graphite"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "flat-roof-field": {
+    "triangles": 24,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.18
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "Lining",
+      "Cap"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-fascia": {
+    "triangles": 48,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.028,
+        -0.234
+      ],
+      [
+        0.5,
+        0.13,
+        0.181
+      ]
+    ],
+    "materials": [
+      "Fascia"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-window": {
+    "triangles": 224,
+    "boundsBlender": [
+      [
+        -0.496,
+        -0.096,
+        0.004
+      ],
+      [
+        0.496,
+        0.057,
+        1.786
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Glass"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-glass-window": {
+    "triangles": 224,
+    "boundsBlender": [
+      [
+        -0.496,
+        -0.096,
+        0.004
+      ],
+      [
+        0.496,
+        0.057,
+        1.786
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Glass"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-glass-panorama": {
+    "triangles": 270,
+    "boundsBlender": [
+      [
+        -0.996,
+        -0.096,
+        0.004
+      ],
+      [
+        0.996,
+        0.057,
+        2.196
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Glass"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-glass-door": {
+    "triangles": 296,
+    "boundsBlender": [
+      [
+        0.004,
+        -0.081,
+        0.009
+      ],
+      [
+        0.967,
+        0.081,
+        2.088
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Glass",
+      "Hardware"
+    ],
+    "source": "Kenney Building Kit / Models/GLB format/door-rotate-square-a.glb / handle (CC0), original leaf"
+  },
+  "graphite-gate": {
+    "triangles": 308,
+    "boundsBlender": [
+      [
+        -1.477,
+        -0.052,
+        0.004
+      ],
+      [
+        1.477,
+        0.025,
+        2.489
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Graphite"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-deck": {
+    "triangles": 36,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.25
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "Base",
+      "Graphite"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "timber-deck": {
+    "triangles": 108,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.25
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "Lining",
+      "Timber"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "stone-deck": {
+    "triangles": 36,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.25
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "Base",
+      "Paver"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-deck": {
+    "triangles": 36,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.25
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "Base",
+      "Ivory"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "stone-footing": {
+    "triangles": 12,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -1.0
+      ],
+      [
+        0.5,
+        0.5,
+        -0.002
+      ]
+    ],
+    "materials": [
+      "Base"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-corner": {
+    "triangles": 24,
+    "boundsBlender": [
+      [
+        -0.053,
+        -0.16,
+        0.0
+      ],
+      [
+        0.162,
+        0.053,
+        1.0
+      ]
+    ],
+    "materials": [
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-fascia": {
+    "triangles": 48,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.028,
+        -0.234
+      ],
+      [
+        0.5,
+        0.13,
+        0.181
+      ]
+    ],
+    "materials": [
+      "Ivory",
+      "Fascia"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "graphite-rail": {
+    "triangles": 396,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.039,
+        0.015
+      ],
+      [
+        0.5,
+        0.039,
+        1.02
+      ]
+    ],
+    "materials": [
+      "Frame"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-glass-rail": {
+    "triangles": 178,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.039,
+        0.015
+      ],
+      [
+        0.5,
+        0.039,
+        1.02
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Glass"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "timber-tread": {
+    "triangles": 36,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -1.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Timber",
+      "Fascia"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "access-tread": {
+    "triangles": 36,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -1.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Paver",
+      "Fascia"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "warm-timber-column": {
+    "triangles": 188,
+    "boundsBlender": [
+      [
+        -0.119,
+        -0.119,
+        0.0
+      ],
+      [
+        0.119,
+        0.119,
+        1.0
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Timber"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "architectural-stone-column": {
+    "triangles": 716,
+    "boundsBlender": [
+      [
+        -0.119,
+        -0.119,
+        0.0
+      ],
+      [
+        0.119,
+        0.119,
+        1.0
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Stone"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  },
+  "ivory-concrete-column": {
+    "triangles": 188,
+    "boundsBlender": [
+      [
+        -0.119,
+        -0.119,
+        0.0
+      ],
+      [
+        0.119,
+        0.119,
+        1.0
+      ]
+    ],
+    "materials": [
+      "Frame",
+      "Ivory"
+    ],
+    "source": "VILLAGE / High-Tech authored mesh"
+  }
+}

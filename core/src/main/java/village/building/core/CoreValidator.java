@@ -21,20 +21,29 @@ public final class CoreValidator {
     }
     private final BuildingStandard s;
     private final CoreGeometry geometry;
+    private final boolean freeBuilding;
+    private final int coordinateLimit;
 
     public CoreValidator(BuildingStandard standard,Ground ground) {
-        this.s=standard;geometry=new CoreGeometry(standard,ground);
+        this(standard,ground,false);
+    }
+    CoreValidator(BuildingStandard standard,Ground ground,boolean freeBuilding) {
+        this.s=standard;this.freeBuilding=freeBuilding;geometry=new CoreGeometry(standard,ground);
+        coordinateLimit=freeBuilding?standard.tick(1000):standard.limitTicks();
     }
 
     public Result inspect(Blueprint p,boolean ready) {
         List<Issue> result=new ArrayList<>();
         basic(p,result);
         if(!result.isEmpty()) return new Result(List.copyOf(result),null);
-        World world=geometry.derive(p);
+        World world=geometry.derive(p,freeBuilding);
+        if(freeBuilding) return new Result(List.of(),world);
         support(p,world,result);
         openings(p,world,result);
         stairways(p,world,result);
         roofing(p,result);
+        panels(p,result);
+        PlaySupport.verify(s,p,result);
         if(ready) reachability(p,world,result);
         return new Result(List.copyOf(result),world);
     }
@@ -50,7 +59,7 @@ public final class CoreValidator {
         Map<Integer,Level> levels=new HashMap<>();
         Map<Grid,String> foot=new HashMap<>();
         Map<Integer,Map<Grid,String>> decks=new HashMap<>();
-        Map<Integer,Map<Edge,String>> borders=new HashMap<>();
+        Map<Integer,Map<Edge,List<Wall>>> borders=new HashMap<>();
         for(var e:plan.elements().entrySet()) {
             String id=e.getKey();
             Element element=e.getValue();
@@ -66,12 +75,16 @@ public final class CoreValidator {
                         issue(out,"LEVEL",id,"","Repeated or invalid level");
                 }
                 case Wall w -> {
-                    if(!level(w.level()) || !edge(w.edge())) { issue(out,"EDGE",id,"","Wall needs a nonempty grid edge");break; }
+                    if(!level(w.level()) || !edge(w.edge()) || w.heightMm()<0 || w.baseMm()<0 || w.top(s)>s.clear()+EPS || w.height(s)<=EPS) { issue(out,"EDGE",id,"","Wall needs a nonempty grid edge");break; }
+                    if(freeBuilding) break;
                     var used=borders.computeIfAbsent(w.level(),ignored->new HashMap<>());
                     for(int i=0;i<w.edge().length();i++) {
                         Edge tick=new Edge(w.edge().at(i),w.edge().at(i+1));
-                        String other=used.putIfAbsent(tick,id);
-                        if(other!=null) { issue(out,"EDGE_OCCUPIED",id,other,"Wall overlaps an occupied edge");break; }
+                        var spans=used.computeIfAbsent(tick,ignored->new ArrayList<>());
+                        Wall other=spans.stream().filter(q->Math.min(q.top(s),w.top(s))>Math.max(q.base(),w.base())+EPS)
+                            .findFirst().orElse(null);
+                        if(other!=null) { issue(out,"EDGE_OCCUPIED",id,other.id(),"Wall overlaps an occupied edge");break; }
+                        spans.add(w);
                     }
                 }
                 case Opening o -> {
@@ -79,10 +92,11 @@ public final class CoreValidator {
                     boolean doorway=o.passage();
                     int minW=o.kind()==Hole.GARAGE?s.garageWidthTicks():doorway?s.doorWidthTicks():1;
                     int minY=o.kind()==Hole.GARAGE?s.garageHeightMm():doorway?s.doorHeightMm():200;
-                    if(w==null || o.along()<1 || o.width()<minW || (long)o.along()+o.width()>=w.edge().length()
-                        || o.sillMm()<0 || (long)o.sillMm()+o.heightMm()>Math.round(s.clear()*1000)-120 || o.heightMm()<minY
+                    if(w==null || o.along()<0 || (o.along()<1 && w.edge().length()!=3) || o.width()<minW || (long)o.along()+o.width()>w.edge().length()-(w.edge().length()==3?0:1)
+                        || o.sillMm()<0 || (long)o.sillMm()+o.heightMm()>Math.round(w.height(s)*1000)-120 || o.heightMm()<minY
                         || Math.abs((long)o.mountMm())>=s.halfWall(w.exterior())*1000
                         || Math.abs(o.inward())!=1 || o.kind()==null || o.motion()==null || doorway && o.sillMm()!=0
+                        || doorway && w.baseMm()>0
                         || o.kind()==Hole.DOOR && o.motion()!=Motion.HINGE_LEFT && o.motion()!=Motion.HINGE_RIGHT
                         || o.kind()==Hole.GARAGE && o.motion()!=Motion.LIFT || !doorway && o.motion()!=Motion.NONE)
                         issue(out,"APERTURE_SIZE",id,o.wall(),"Opening or mount does not fit its wall");
@@ -93,8 +107,16 @@ public final class CoreValidator {
                         issue(out,"ASSET_FIT",id,i.opening(),"Insert width, height, depth or motion is incompatible");
                 }
                 case Deck d -> {
-                    if(!level(d.level()) || d.use()==null || !area(d.area())) {
+                    if(!level(d.level()) || d.use()==null || !area(d.area()) || d.offsetMm()>0 || d.offsetMm()<=-s.storey()*1000) {
                         issue(out,"DECK",id,"","Invalid floor coverage");break;
+                    }
+                    if(freeBuilding) break;
+                    if(d.offsetMm()!=0) {
+                        for(Deck other:plan.all(Deck.class)) if(!other.id().equals(id) && other.level()==d.level()
+                            && other.offsetMm()==d.offsetMm() && d.area().cells().stream().anyMatch(other.area()::contains)) {
+                            issue(out,"CELL_OCCUPIED",id,other.id(),"Two slabs occupy the same cell");break;
+                        }
+                        break;
                     }
                     var used=decks.computeIfAbsent(d.level(),ignored->new HashMap<>());
                     for(Grid cell:d.area().cells()) {
@@ -110,6 +132,7 @@ public final class CoreValidator {
                 }
                 case Foundation f -> {
                     if(!area(f.area())) { issue(out,"FOUNDATION",id,"","Invalid foundation cells");break; }
+                    if(freeBuilding) break;
                     for(Grid cell:f.area().cells()) {
                         String other=foot.putIfAbsent(cell,id);
                         if(other!=null) { issue(out,"FOUNDATION_OVERLAP",id,other,"Two foundations occupy one cell");break; }
@@ -123,15 +146,23 @@ public final class CoreValidator {
                     }
                 }
                 case Stair st -> {
-                    double rise=s.storey()/st.risers();
-                    if(!level(st.from()) || !level(st.from()+1) || !node(st.start()) || st.dir()==null || st.layout()==null
-                        || st.widthTicks()<3 || st.widthTicks()>8 || st.risers()<12 || st.risers()>24
-                        || st.treadMm()<220 || st.treadMm()>400 || rise>mm(s.stepMm())
+                    boolean mini=st.bay()==StairBay.MINI;
+                    double rise=mm(ModuleStairs.riseMm(s,st.bay()))/st.risers();
+                    int height=st.from()*s.storeyMm()+st.offsetMm();
+                    if(!level(st.from()) || height<0 || height+ModuleStairs.riseMm(s,st.bay())>s.maxLevel()*s.storeyMm()
+                        || st.offsetMm()>0 || st.offsetMm()<=-s.storeyMm() || !mini && st.offsetMm()!=0
+                        || !node(st.start()) || st.dir()==null || st.layout()==null
+                        || st.widthTicks()<3 || st.widthTicks()>8 || st.risers()<(mini?8:12) || st.risers()>24
+                        || st.treadMm()<210 || st.treadMm()>400 || rise>mm(s.stepMm()) || st.bay()==null
+                        || st.bay()!=StairBay.TECHNICAL && (!PlayCatalog.onGrid(s,st.start())
+                            || !area(ModuleStairs.footprint(s,st.start(),st.dir(),st.bay()))
+                            || !st.equals(ModuleStairs.definition(s,st.id(),st.from(),st.start(),st.dir(),st.bay(),st.offsetMm())))
                         || st.layout()==Flight.TURN_RIGHT && (st.firstRisers()<4 || st.firstRisers()>st.risers()-4))
                         issue(out,"STAIR_SIZE",id,"","Stair width, rise or flight length is outside the standard");
                 }
                 case Column c -> {
-                    if(!node(c.at()) || !level(c.level()) || plan.get(c.support(),Deck.class)==null)
+                    if(!node(c.at()) || !level(c.level()) || c.heightMm()<0 || c.height(s)>s.clear()+EPS
+                        || plan.get(c.support(),Deck.class)==null)
                         issue(out,"COLUMN_HOST",id,c.support(),"Column needs a supporting deck");
                 }
                 case Rail r -> {
@@ -140,16 +171,30 @@ public final class CoreValidator {
                 }
                 case Roof r -> {
                     if(!level(r.level()) || !area(r.area()) || r.form()==null || r.uphill()==null
-                        || r.riseMm()<0 || r.riseMm()>4500 || r.overhangMm()<0 || r.overhangMm()>500
+                        || r.riseMm()<0 || r.riseMm()>4500 || r.liftMm()<0 || r.liftMm()>4500
+                        || r.liftMm()!=0 && r.form()!=RoofForm.GABLE || r.overhangMm()<0 || r.overhangMm()>500
                         || r.thicknessMm()<100 || r.thicknessMm()>450
                         || r.form()==RoofForm.FLAT && r.riseMm()!=0
                         || r.form()!=RoofForm.FLAT && r.riseMm()<180)
                         issue(out,"ROOF_SIZE",id,"","Invalid roof section profile");
                 }
+                case GablePanel panel -> {
+                    Roof roof=plan.get(panel.roof(),Roof.class);
+                    Wall wall=plan.get(panel.wall(),Wall.class);
+                    Edge seat=RoofProfiles.panelEdge(s,wall,roof);
+                    if(seat==null || !seat.equals(panel.edge()) || RoofProfiles.panelHeight(roof,seat)<1)
+                        issue(out,"GABLE_SEAT",id,panel.wall(),"Panel needs a matching roof end above a full wall");
+                }
                 case Access a -> {
                     if(!node(a.start()) || a.up()==null || a.widthTicks()<2 || a.widthTicks()>12 || a.lengthTicks()<2
-                        || a.lengthTicks()>16 || plan.get(a.deck(),Deck.class)==null)
+                        || a.lengthTicks()>16 || plan.get(a.deck(),Deck.class)==null && plan.get(a.deck(),Wall.class)==null)
                         issue(out,"ACCESS_HOST",id,a.deck(),"Outdoor access requires a deck and sufficient width");
+                }
+                case Piece q -> {
+                    if(!level(q.level()) || !node(q.anchor()) || q.direction()==null || q.definition()==null || q.mount()==null
+                        || q.owned().stream().anyMatch(k->plan.elements().get(k) instanceof Piece)
+                        || q.owned().isEmpty() && q.mount().isEmpty())
+                        issue(out,"PIECE_DATA",id,"","Invalid installed module metadata");
                 }
                 case Addition a -> {
                     if(a.structure().isEmpty() || a.type()==null || a.structure().stream().anyMatch(x->plan.elements().get(x) instanceof Addition))
@@ -186,11 +231,11 @@ public final class CoreValidator {
     }
 
     private boolean level(int floor) { return floor>=0 && floor<=s.maxLevel(); }
-    private boolean node(Grid p) { return p!=null && Math.abs((long)p.x())<=s.limitTicks() && Math.abs((long)p.z())<=s.limitTicks(); }
+    private boolean node(Grid p) { return p!=null && Math.abs((long)p.x())<=coordinateLimit && Math.abs((long)p.z())<=coordinateLimit; }
     private boolean edge(Edge e) { return e!=null && node(e.a()) && node(e.b()) && e.orthogonal(); }
     private boolean area(Area a) {
         return a!=null && a.w()>0 && a.d()>0 && (long)a.w()*a.d()<=4800 && node(new Grid(a.x(),a.z()))
-            && Math.abs((long)a.x()+a.w())<=s.limitTicks() && Math.abs((long)a.z()+a.d())<=s.limitTicks();
+            && Math.abs((long)a.x()+a.w())<=coordinateLimit && Math.abs((long)a.z()+a.d())<=coordinateLimit;
     }
 
     private void support(Blueprint p,World world,List<Issue> out) {
@@ -216,6 +261,14 @@ public final class CoreValidator {
         for(Wall wall:p.all(Wall.class)) {
             var cells=nominal.getOrDefault(wall.level(),Map.of());
             for(int i=0;i<wall.edge().length();i++) {
+                if(wall.baseMm()>0) {
+                    Grid a=wall.edge().at(i),b=wall.edge().at(i+1);
+                    boolean bearing=p.all(Wall.class).stream().anyMatch(w->w.level()==wall.level() && w!=wall
+                        && w.edge().alongX()==wall.edge().alongX() && w.edge().has(a) && w.edge().has(b)
+                        && Math.abs(w.top(s)-wall.base())<=EPS);
+                    if(!bearing) {issue(out,"WALL_STACK",wall.id(),"","Upper wall needs a wall under its full edge");break;}
+                    continue;
+                }
                 Grid t=wall.edge().at(i), other=wall.edge().alongX()?t.add(0,-1):t.add(-1,0);
                 boolean a=cells.containsKey(t), b=cells.containsKey(other);
                 if(wall.exterior()? !a && !b : !a || !b) {
@@ -237,6 +290,7 @@ public final class CoreValidator {
         }
         for(Access a:p.all(Access.class)) {
             Deck host=p.get(a.deck(),Deck.class);
+            if(host==null) continue;
             var to=a.start().add(a.up().x*a.lengthTicks(),a.up().z*a.lengthTicks());
             Dir right=a.up().right();
             var other=to.add(right.x*a.widthTicks(),right.z*a.widthTicks());
@@ -255,6 +309,8 @@ public final class CoreValidator {
             for(Wall joining:p.all(Wall.class)) {
                 Wall host=portal.wall();
                 if(joining.level()!=host.level() || joining.edge().alongX()==host.edge().alongX()) continue;
+                double y=s.y(p.elevationMm(),joining.level());
+                if(y+joining.top(s)<=portal.bottom() || y+joining.base()>=portal.top()) continue;
                 Grid cross=host.edge().alongX()?new Grid(joining.edge().a().x(),host.edge().a().z())
                     :new Grid(host.edge().a().x(),joining.edge().a().z());
                 if(!host.edge().has(cross) || !joining.edge().has(cross)) continue;
@@ -294,7 +350,7 @@ public final class CoreValidator {
                     }
                 }
             }
-            sweep(portal,world,out);
+            if(opening.leaf()) sweep(portal,world,out);
         }
     }
 
@@ -331,21 +387,32 @@ public final class CoreValidator {
 
     private void stairways(Blueprint p,World world,List<Issue> out) {
         var physics=new CorePhysics(s,world);
-        Set<Integer> levels=p.all(Level.class).stream().map(Level::number).collect(java.util.stream.Collectors.toSet());
+        Map<Integer,Map<Grid,String>> occupied=new HashMap<>();
         for(var layout:world.stairs().values()) {
             Stair stair=layout.stair(); String id=stair.id();
-            if(!levels.contains(stair.from()+1) || !pad(world,stair.from(),layout.lowerPad()) || !pad(world,stair.from()+1,layout.upperPad())) {
-                issue(out,"STAIR_LANDING",id,"","Stair requires continuous lower and upper landings");continue;
+            if(stair.bay()!=StairBay.TECHNICAL) {
+                Area bay=ModuleStairs.footprint(s,stair.start(),stair.dir(),stair.bay());
+                var area=occupied.computeIfAbsent(stair.from()*s.storeyMm()+stair.offsetMm(),unused->new HashMap<>());
+                for(Grid cell:bay.cells()) {
+                    String other=area.putIfAbsent(cell,id);
+                    if(other!=null) {issue(out,"STAIR_BAY",id,other,"Stair module footprint is occupied");break;}
+                }
             }
             var lower=world.floors().getOrDefault(stair.from(),Map.of());
-            boolean allSupported=true;
-            for(Grid cell:layout.cutout()) if(!lower.containsKey(cell)) { allSupported=false;break; }
-            if(!allSupported) { issue(out,"STAIR_SUPPORT",id,"","Flight needs a supporting lower slab");continue; }
+            boolean supported=stair.offsetMm()==0 && layout.supportCells().stream().anyMatch(lower::containsKey);
+            if(!supported && stair.bay()==StairBay.MINI) {
+                supported=world.bodies().stream().anyMatch(b->b.function()==Function.SLAB && Math.abs(b.box().y1()-layout.bottom().y())<EPS
+                    && (b.box().overlaps(layout.lowerPad()) || layout.supportCells().stream()
+                        .anyMatch(c->b.box().covers(s.m(c.x())+s.m(1)*.5,s.m(c.z())+s.m(1)*.5))));
+            }
+            if(!supported) { issue(out,"STAIR_SUPPORT",id,"","Place the stair on a floor");continue; }
             for(Claim volume:layout.clear()) {
                 for(Body b:world.bodies()) {
                     if(b.id().equals(id)) continue;
                     if(b.box().overlaps(volume.box()) && b.box().y1()>volume.box().y0()+.014) {
-                        issue(out,"STAIR_HEADROOM",id,b.id(),"Construction crosses the stairway clearance");
+                        issue(out,"STAIR_HEADROOM",id,b.id(),b.function()==Function.SLAB
+                            ? "Stair clearance blocked by a slab; leave a separate opening"
+                            : "Construction crosses the stairway clearance");
                         break;
                     }
                 }
@@ -356,12 +423,17 @@ public final class CoreValidator {
         }
     }
 
-    private boolean pad(World w,int level,Box b) {
-        var floors=w.floors().getOrDefault(level,Map.of());
-        for(double x=b.x0()+.04;x<b.x1()-.022;x+=.21)
-            for(double z=b.z0()+.04;z<b.z1()-.022;z+=.21)
-                if(!floors.containsKey(new Grid(s.cell(x),s.cell(z)))) return false;
-        return true;
+    private void panels(Blueprint p,List<Issue> out) {
+        var list=p.all(GablePanel.class);
+        for(int i=0;i<list.size();i++) for(int j=i+1;j<list.size();j++) {
+            GablePanel a=list.get(i),b=list.get(j);
+            Wall wall=p.get(a.wall(),Wall.class),other=p.get(b.wall(),Wall.class);
+            if(wall.level()!=other.level() || a.edge().alongX()!=b.edge().alongX()) continue;
+            var edge=a.edge();var next=b.edge();
+            if((edge.alongX()?edge.a().z()==next.a().z():edge.a().x()==next.a().x())
+                && Math.min(RoofProfiles.end(edge),RoofProfiles.end(next))>Math.max(RoofProfiles.start(edge),RoofProfiles.start(next)))
+                issue(out,"GABLE_OCCUPIED",b.id(),a.id(),"Roof-end panel already occupies this edge");
+        }
     }
 
     private void roofing(Blueprint plan,List<Issue> out) {
@@ -371,13 +443,23 @@ public final class CoreValidator {
         for(Deck deck:plan.all(Deck.class)) footprint.computeIfAbsent(deck.level(),ignored->new HashSet<>()).addAll(deck.area().cells());
         for(Roof roof:list) {
             var patch=roof.area();
+            if(roof.liftMm()>0 && !RoofProfiles.shoulders(roof,list)) {
+                issue(out,"RIDGE_BEARING",roof.id(),"","Raised ridge needs matching high edges of supported slopes on both sides");
+                continue;
+            }
+            boolean modular=PlaySupport.isModularRoof(plan,roof.id());
+            Set<Grid> floor=footprint.getOrDefault(roof.level(),Set.of());
+            // A modular roof can span an explicitly open double-height bay. PlaySupport
+            // still requires bearing at the roof level from walls, columns or a supported neighbour.
+            Set<Grid> lower=modular && roof.level()>0?footprint.getOrDefault(roof.level()-1,Set.of()):Set.of();
             if(Math.min(patch.w(),patch.d())>s.maxRoofSpanTicks()
-                || patch.cells().stream().anyMatch(c->!footprint.getOrDefault(roof.level(),Set.of()).contains(c))) {
+                || roof.liftMm()==0 && patch.cells().stream().anyMatch(c->!floor.contains(c) && !lower.contains(c))) {
                 issue(out,"ROOF_SUPPORT",roof.id(),"","Roof needs a supported floor contour below");continue;
             }
             if(patch.cells().stream().anyMatch(c->decks.getOrDefault(roof.level()+1,Map.of()).containsKey(c))) {
                 issue(out,"ROOF_UPPER_FLOOR",roof.id(),"","Roof intersects the floor above");continue;
             }
+            if(roof.liftMm()>0 || modular) continue;
             boolean xSlope=roof.uphill().x!=0;
             for(boolean far:new boolean[]{false,true}) {
                 int coordinate=xSlope?(far?patch.east():patch.x()):(far?patch.south():patch.z());
@@ -385,7 +467,7 @@ public final class CoreValidator {
                 int bearing=0;
                 for(int i=lo;i<hi;i++) {
                     Grid g=xSlope?new Grid(coordinate,i):new Grid(i,coordinate);
-                    boolean wall=plan.all(Wall.class).stream().anyMatch(w->w.level()==roof.level() && w.edge().alongX()!=xSlope
+                    boolean wall=plan.all(Wall.class).stream().anyMatch(w->w.level()==roof.level() && w.top(s)>=s.clear()-EPS && w.edge().alongX()!=xSlope
                         && w.edge().has(g) && w.edge().has(xSlope?g.add(0,1):g.add(1,0)));
                     boolean join=list.stream().anyMatch(r->r!=roof && r.level()==roof.level()
                         && (xSlope?(far?r.area().x():r.area().east()):(far?r.area().z():r.area().south()))==coordinate
@@ -405,22 +487,10 @@ public final class CoreValidator {
             int left=Math.max(x.x(),y.x()), right=Math.min(x.east(),y.east());
             int back=Math.max(x.z(),y.z()), front=Math.min(x.south(),y.south());
             if(right>left && front>back) issue(out,"ROOF_OVERLAP",a.id(),b.id(),"Two roof sections occupy the same plan area");
-            if((right==left && front>back || front==back && right>left)
-                && (!roofLine(a,b,left,back) || !roofLine(a,b,right,front)
-                    || !roofLine(a,b,(left+right)*.5,(front+back)*.5)))
+            Edge seam=RoofProfiles.sharedEdge(x,y);
+            if(seam!=null && !RoofProfiles.match(a,b,seam))
                 issue(out,"ROOF_SEAM",a.id(),b.id(),"Roof edges meet at different elevations");
         }
-    }
-
-    private static boolean roofLine(Roof a,Roof b,double x,double z) {
-        return Math.abs(roofRise(a,x,z)-roofRise(b,x,z))<1 && a.thicknessMm()==b.thicknessMm();
-    }
-
-    private static double roofRise(Roof r,double x,double z) {
-        var a=r.area();
-        double t=r.uphill().x!=0?(x-a.x())/a.w():(z-a.z())/a.d();
-        if(r.uphill().x<0 || r.uphill().z<0) t=1-t;
-        return r.riseMm()*switch(r.form()){case FLAT->0;case SHED->t;case GABLE->1-Math.abs(2*t-1);};
     }
 
     private record Cell(int floor,Grid at) {}
@@ -447,6 +517,7 @@ public final class CoreValidator {
         }
         Map<Cell,Cell> flights=new HashMap<>();
         for(var r:w.stairs().values()) {
+            if(r.stair().bay()==StairBay.MINI) continue;
             var a=new Cell(r.stair().from(),new Grid(s.cell(r.bottom().x()),s.cell(r.bottom().z())));
             var b=new Cell(r.stair().from()+1,new Grid(s.cell(r.top().x()),s.cell(r.top().z())));
             flights.put(a,b);flights.put(b,a);

@@ -1,0 +1,50 @@
+{
+  "mustache-01": {
+    "style": "Handlebar",
+    "triangles": 1988
+  },
+  "mustache-02": {
+    "style": "Dapper",
+    "triangles": 1652
+  },
+  "mustache-03": {
+    "style": "Curled",
+    "triangles": 2324
+  },
+  "mustache-04": {
+    "style": "Chevron",
+    "triangles": 1316
+  },
+  "mustache-05": {
+    "style": "Horseshoe",
+    "triangles": 1988
+  },
+  "mustache-06": {
+    "style": "Painter",
+    "triangles": 1652
+  },
+  "mustache-07": {
+    "style": "Wing",
+    "triangles": 1652
+  },
+  "mustache-08": {
+    "style": "Country",
+    "triangles": 1652
+  },
+  "mustache-09": {
+    "style": "Hanging",
+    "triangles": 1652
+  },
+  "mustache-10": {
+    "style": "Full",
+    "triangles": 1652
+  },
+  "mustache-11": {
+    "style": "Pencil",
+    "triangles": 1316
+  },
+  "mustache-12": {
+    "style": "Broad",
+    "triangles": 1652
+  }
+}

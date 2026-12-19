@@ -1,0 +1,2 @@
+Verified after restarting libGDX: a744335a732d669a9385f725a2c4dd429cc402a461b62cf77678dce44f450029
+151 restored instances

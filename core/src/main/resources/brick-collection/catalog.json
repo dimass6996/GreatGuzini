@@ -1,0 +1,113 @@
+{
+  "id": "brick-collection",
+  "name": "Brick Collection",
+  "geometry": "BRICK",
+  "default": "hearth",
+  "types": [
+    "WALL",
+    "NARROW_WALL",
+    "HALF_WALL",
+    "SMALL_WALL",
+    "DOOR_WALL",
+    "NARROW_DOOR_WALL",
+    "WINDOW_WALL",
+    "DOOR",
+    "WINDOW",
+    "FOUNDATION",
+    "HALF_FOUNDATION",
+    "SMALL_FOUNDATION",
+    "FLOOR",
+    "HALF_FLOOR",
+    "SMALL_FLOOR",
+    "SHED",
+    "HALF_SHED",
+    "RIDGE",
+    "GABLE_PANEL",
+    "PANORAMA_WALL",
+    "PANORAMA"
+  ],
+  "styles": [
+    {
+      "id": "hearth",
+      "name": "Hearth Terracotta",
+      "material": "brick-collection.terracotta",
+      "interior": "ead5b9",
+      "roof": "4a6259",
+      "fittings": {
+        "WALL": [
+          "hearth-wall"
+        ],
+        "NARROW_WALL": [
+          "hearth-narrow_wall"
+        ],
+        "HALF_WALL": [
+          "hearth-half_wall"
+        ],
+        "SMALL_WALL": [
+          "hearth-small_wall"
+        ],
+        "DOOR_WALL": [
+          "hearth-door_wall"
+        ],
+        "NARROW_DOOR_WALL": [
+          "hearth-narrow_door_wall"
+        ],
+        "WINDOW_WALL": [
+          "hearth-window_wall"
+        ],
+        "DOOR": [
+          "hearth-door"
+        ],
+        "WINDOW": [
+          "hearth-window"
+        ],
+        "FOUNDATION": [
+          "hearth-plinth",
+          "hearth-footing"
+        ],
+        "HALF_FOUNDATION": [
+          "hearth-plinth",
+          "hearth-footing"
+        ],
+        "SMALL_FOUNDATION": [
+          "hearth-plinth",
+          "hearth-footing"
+        ],
+        "FLOOR": [
+          "hearth-deck"
+        ],
+        "HALF_FLOOR": [
+          "hearth-deck"
+        ],
+        "SMALL_FLOOR": [
+          "hearth-deck"
+        ],
+        "SHED": [
+          "hearth-roof",
+          "hearth-ridge",
+          "hearth-fascia"
+        ],
+        "HALF_SHED": [
+          "hearth-roof",
+          "hearth-ridge",
+          "hearth-fascia"
+        ],
+        "RIDGE": [
+          "hearth-roof",
+          "hearth-ridge",
+          "hearth-fascia"
+        ],
+        "GABLE_PANEL": [
+          "hearth-gable-rake",
+          "hearth-gable-fill"
+        ],
+        "PANORAMA_WALL": [
+          "hearth-panorama_wall"
+        ],
+        "PANORAMA": [
+          "hearth-panorama"
+        ]
+      }
+    }
+  ]
+}

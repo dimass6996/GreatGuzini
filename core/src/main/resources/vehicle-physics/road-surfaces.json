@@ -1,0 +1,7 @@
+{
+  "asphalt": {"label":"Асфальт","longitudinal":1.04,"lateral":1.12,"sliding":0.74,"rolling":0.014,"sound":"tarmac"},
+  "soil": {"label":"Укатанный грунт","longitudinal":0.76,"lateral":0.78,"sliding":0.65,"rolling":0.034,"sound":"dirt"},
+  "grass": {"label":"Трава","longitudinal":0.62,"lateral":0.64,"sliding":0.64,"rolling":0.052,"sound":"grass"},
+  "mud": {"label":"Грязь","longitudinal":0.40,"lateral":0.42,"sliding":0.58,"rolling":0.101,"sound":"mud"},
+  "gravel": {"label":"Гравий","longitudinal":0.74,"lateral":0.75,"sliding":0.67,"rolling":0.046,"sound":"gravel"}
+}

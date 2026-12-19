@@ -60,6 +60,7 @@ public final class ArtContract {
         for(Plane sheet:world.planes()) if(sheet.id().equals(part.id())) {
             solids.add(new Box(sheet.x0(),sheet.base(),sheet.z0(),sheet.x1(),sheet.base()+sheet.rise()+sheet.thickness(),sheet.z1()));
         }
+        for(Closure panel:world.closures()) if(panel.id().equals(part.id())) solids.add(panel.bounds());
         if(solids.isEmpty()) return Optional.empty();
         Box b=solids.getFirst();
         for(Box q:solids) b=new Box(Math.min(b.x0(),q.x0()),Math.min(b.y0(),q.y0()),Math.min(b.z0(),q.z0()),
@@ -83,6 +84,7 @@ public final class ArtContract {
     public static List<Slot> slots(Element e) {
         return switch(e) {
             case Wall w -> List.of(Slot.EXTERIOR,Slot.INTERIOR,Slot.END,Slot.REVEAL);
+            case GablePanel g -> List.of(Slot.EXTERIOR,Slot.INTERIOR,Slot.END);
             case Deck d -> List.of(Slot.FLOOR,Slot.CEILING,Slot.END);
             case Roof r -> List.of(Slot.ROOF,Slot.CEILING,Slot.END);
             case Foundation f -> List.of(Slot.FOUNDATION,Slot.END);

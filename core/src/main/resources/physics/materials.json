@@ -1,0 +1,13 @@
+{
+  "asphalt": {"friction": 0.90, "restitution": 0.12, "rolling": 0.020, "spinning": 0.018},
+  "soil":    {"friction": 0.70, "restitution": 0.14, "rolling": 0.055, "spinning": 0.035},
+  "grass":   {"friction": 0.55, "restitution": 0.18, "rolling": 0.040, "spinning": 0.030},
+  "mud":     {"friction": 0.40, "restitution": 0.03, "rolling": 0.10,  "spinning": 0.06},
+  "sand":    {"friction": 0.60, "restitution": 0.04, "rolling": 0.100, "spinning": 0.065},
+  "gravel":  {"friction": 0.76, "restitution": 0.18, "rolling": 0.070, "spinning": 0.045},
+  "stone":   {"friction": 0.80, "restitution": 0.22, "rolling": 0.028, "spinning": 0.020},
+  "wood":    {"friction": 0.48, "restitution": 0.28, "rolling": 0.024, "spinning": 0.018},
+  "metal":   {"friction": 0.44, "restitution": 0.32, "rolling": 0.012, "spinning": 0.012},
+  "rubber":  {"friction": 1.00, "restitution": 0.86, "rolling": 0.035, "spinning": 0.035},
+  "ice":     {"friction": 0.055,"restitution": 0.15, "rolling": 0.002, "spinning": 0.002}
+}

@@ -4,7 +4,9 @@ import com.badlogic.gdx.ApplicationListener;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Application;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration;
 import village.building.BuildingKitLab;
+import village.building.art.CountrysideArtLab;
 import village.building.core.BuildingCoreLab;
+import village.building.core.GameplayBuildingLab;
 import village.gallery.AssetGallery;
 import village.nature.NaturePrototype;
 import village.nature.NatureQuality;
@@ -33,6 +35,7 @@ public final class DesktopLauncher {
         boolean geologyDebug = false;
         boolean terrainReview = false;
         boolean bareTerrain = false;
+        boolean windowed = false;
         String artMode = null;
         String cliffPreset = null;
         int width = 1280;
@@ -50,6 +53,7 @@ public final class DesktopLauncher {
                 width = Integer.parseInt(resolution[0]);
                 height = Integer.parseInt(resolution[1]);
                 if (width < 800 || height < 500) throw new IllegalArgumentException("Minimum window size is 800x500");
+                windowed = true;
             }
             else if (arg.equals("--model-details")) detailCaptures = true;
             else if (arg.equals("--region-tours")) regionTours = true;
@@ -97,27 +101,82 @@ public final class DesktopLauncher {
         NatureQuality quality = NatureQuality.load(qualityName);
         ApplicationListener testScene = switch (scene) {
             case "gallery" -> new AssetGallery(models, captures, category, detailCaptures);
+            case "modular-gallery" -> new GameplayBuildingLab(captures,true);
+            case "gameplay-building" -> new GameplayBuildingLab(captures);
             case "building-core" -> new BuildingCoreLab(captures, view);
             case "building" -> new BuildingKitLab(models, captures, view);
+            case "countryside-building" -> new GameplayBuildingLab(captures, false, true);
+            case "high-tech-lab" -> new GameplayBuildingLab(captures,false,false,GameplayBuildingLab.Review.HIGH_TECH_LAB);
+            case "high-tech-build" -> new GameplayBuildingLab(captures,false,false,GameplayBuildingLab.Review.HIGH_TECH_BUILD);
+            case "high-tech-baseline" -> new GameplayBuildingLab(captures,false,true,GameplayBuildingLab.Review.HIGH_TECH_BASELINE);
+            case "brick-collection-lab" -> new GameplayBuildingLab(captures,false,false,GameplayBuildingLab.Review.BRICK_LAB);
+            case "brick-collection-build" -> new GameplayBuildingLab(captures,false,false,GameplayBuildingLab.Review.BRICK_BUILD);
+            case "architecture-asset-lab" -> new GameplayBuildingLab(captures,false,false,GameplayBuildingLab.Review.IMPORT_LAB);
+            case "architecture-asset-build" -> new GameplayBuildingLab(captures,false,false,GameplayBuildingLab.Review.IMPORT_BUILD);
+            case "architecture-asset-restore" -> new GameplayBuildingLab(captures,false,false,GameplayBuildingLab.Review.IMPORT_RESTORE);
+            case "architecture-asset-baseline" -> new GameplayBuildingLab(captures,false,true,GameplayBuildingLab.Review.IMPORT_BASELINE);
+            case "architecture-collections" -> new GameplayBuildingLab(captures,false,true,GameplayBuildingLab.Review.COLLECTION_BUILD);
+            case "architecture-restore" -> new GameplayBuildingLab(
+                java.util.Objects.requireNonNull(captures,"Architecture restore requires --capture=<dir>"),
+                false,true,GameplayBuildingLab.Review.COLLECTION_RESTORE);
+            case "collection-study" -> new GameplayBuildingLab(captures,false,true,GameplayBuildingLab.Review.COLLECTION_STUDY);
+            case "building-catalog" -> new GameplayBuildingLab(captures, false, true, GameplayBuildingLab.Review.CATALOG_BUILD);
+            case "building-catalog-restore" -> new GameplayBuildingLab(
+                java.util.Objects.requireNonNull(captures, "Catalog restore requires --capture=<dir>"),
+                false, true, GameplayBuildingLab.Review.CATALOG_RESTORE);
+            case "countryside-art" -> new CountrysideArtLab(captures, true);
+            case "countryside-phase-a" -> new CountrysideArtLab(captures, false);
             case "building-art" -> new BuildingKitLab(models, captures, view, true);
             case "nature" -> new NaturePrototype(models, captures, view, quality);
             case "region" -> new RegionReview(models, captures, view, quality, regionTours, forestStudy, cliffPreset,
                 cliffBaseline, cliffDebug, geologyReview, geologyBaseline, geologyDebug, terrainReview, bareTerrain, artMode);
-            default -> throw new IllegalArgumentException("Expected --scene=gallery, nature, region, building, building-art or building-core");
+            case "world-building" -> new RegionReview(models,captures,view,quality,false,false,null,false,false,
+                false,false,false,false,false,null,true);
+            case "world-physics-audit" -> RegionReview.physicsAudit(models,captures,quality);
+            case "physics-core" -> new village.physics.lab.PhysicsCoreLab(captures);
+            case "physical-hands" -> new village.character.CharacterPhysicsLab(models,captures,true);
+            case "character-physics" -> new village.character.CharacterPhysicsLab(models,captures);
+            case "character-customization" -> new village.character.CharacterCustomizationLab(captures);
+            case "vehicle-physics" -> new village.vehicle.VehiclePhysicsLab(models,captures);
+            case "vehicle-preparation" -> new village.vehicle.VehiclePreparationLab(models,captures);
+            case "character-creator" -> new village.character.CharacterCreator(models,captures);
+            default -> throw new IllegalArgumentException("Expected --scene=gallery, nature, region, building, building-art, building-core, gameplay-building, modular-gallery, architecture-asset-lab, architecture-asset-build, countryside-phase-a, countryside-art, countryside-building, building-catalog or building-catalog-restore");
         };
         Lwjgl3ApplicationConfiguration config = new Lwjgl3ApplicationConfiguration();
-        config.setTitle(scene.equals("building-core") ? "VILLAGE | Building Core Lab"
+        config.setTitle(scene.equals("modular-gallery") ? "VILLAGE | Modular Stair Gallery"
+            : scene.equals("gameplay-building") ? "VILLAGE | Gameplay Building Lab"
+            : scene.equals("building-core") ? "VILLAGE | Building Core Lab"
+            : scene.equals("world-building") ? "VILLAGE | World Building Playtest · R2"
+            : scene.equals("world-physics-audit") ? "VILLAGE | World Physics Audit Lab"
+            : scene.equals("physics-core") ? "VILLAGE | Physics Core Lab"
+            : scene.equals("physical-hands") ? "ДЕРЕВНЯ | Полигон физических рук"
+            : scene.equals("character-physics") ? "ДЕРЕВНЯ | Полигон персонажей"
+            : scene.equals("character-customization") ? "VILLAGE | Character Customization Lab"
+            : scene.equals("vehicle-physics") ? "ДЕРЕВНЯ | Автополигон"
+            : scene.equals("vehicle-preparation") ? "ДЕРЕВНЯ | Гараж ВАЗ-2106"
+            : scene.equals("character-creator") ? "ДЕРЕВНЯ | Редактор персонажа"
+            : scene.startsWith("high-tech-") ? "VILLAGE | High-Tech Collection"
+            : scene.startsWith("brick-collection-") ? "VILLAGE | Brick Collection Lab"
+            : scene.startsWith("architecture-asset-") ? "VILLAGE | Architecture Asset Lab"
+            : scene.startsWith("architecture-") ? "VILLAGE | Architecture Collections"
+            : scene.startsWith("building-catalog") ? "VILLAGE | Building Catalog"
+            : scene.equals("countryside-building") ? "VILLAGE | Countryside Building Lab"
             : scene.startsWith("building") ? "VILLAGE | Building Kit Lab" : "VILLAGE");
-        if (scene.equals("region")) {
+        if (scene.equals("region") || scene.equals("world-building") || scene.equals("world-physics-audit")
+            || scene.equals("physical-hands") || scene.equals("character-physics") || scene.equals("character-customization") || scene.equals("character-creator") || scene.equals("vehicle-preparation") || scene.equals("vehicle-physics")) {
             config.setOpenGLEmulation(Lwjgl3ApplicationConfiguration.GLEmulation.GL30, 3, 2);
         }
-        config.setWindowedMode(width, height);
+        if (captures == null && !windowed) {
+            config.setFullscreenMode(Lwjgl3ApplicationConfiguration.getDisplayMode());
+        } else {
+            config.setWindowedMode(width, height);
+        }
         config.setWindowSizeLimits(800, 500, -1, -1);
         config.setBackBufferConfig(8, 8, 8, 8, 24, 0, scene.equals("gallery") ? 4 : quality.msaa());
-        config.disableAudio(true);
+        config.disableAudio(!scene.equals("vehicle-physics"));
         config.setInitialVisible(captures == null);
         config.useVsync(captures == null);
         config.setForegroundFPS(captures == null ? 60 : 0);
-        new Lwjgl3Application(testScene, config);
+        new Lwjgl3Application(captures == null ? new FullscreenShortcut(testScene, width, height) : testScene, config);
     }
 }

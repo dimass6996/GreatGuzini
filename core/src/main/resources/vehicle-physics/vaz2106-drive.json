@@ -1,0 +1,38 @@
+{
+  "vehicle": "vaz-2106",
+  "drive": "REAR",
+  "axleSplitZ": 0.21,
+  "unladenCenter": [0, 0.665, 0.335],
+  "passengerMass": 75,
+  "passengerCenterLift": 0.25,
+  "sweepHull": {"center":[0,0.64,-0.01],"size":[1.68,0.52,4.14]},
+  "chassis": [
+    {"id":"lower-body","center":[0,0.64,0.319],"size":[1.68,0.52,3.482]},
+    {"id":"cabin","center":[0,1.30,-0.10],"size":[1.48,0.75,2.38]},
+    {"id":"roof","center":[0,1.82,-0.13],"size":[1.33,0.30,1.62]},
+    {"id":"boot-floor","center":[0,0.5205,-1.751],"size":[1.68,0.281,0.658]},
+    {"id":"boot-back","center":[0,0.7645,-2.05],"size":[1.68,0.291,0.06]},
+    {"id":"boot-left","center":[0.798,0.812,-1.751],"size":[0.084,0.399,0.658]},
+    {"id":"boot-right","center":[-0.798,0.812,-1.751],"size":[0.084,0.399,0.658]},
+    {"id":"boot-front","center":[0,0.817,-1.388],"size":[1.58,0.41,0.068]}
+  ],
+  "suspension": {
+    "rest": 0.405, "compression": 0.224, "droop": 0.165, "nominalSag": 0.108,
+    "frontSpring": 30500, "rearSpring": 27700, "bumpDamping": 2650, "reboundDamping": 3475,
+    "bumpStop": 63000, "loadCap": 16500
+  },
+  "power": {
+    "idleRpm": 870, "redlineRpm": 6100, "torqueNm": 131, "idleTorqueFraction": 0.55,
+    "peakRpm": 3450, "gears": [3.67,2.10,1.36,1.00,0.82], "reverse": 3.53,
+    "finalDrive": 4.30, "efficiency": 0.88, "shiftUp": 5150, "shiftDown": 1880,
+    "shiftSeconds": 0.24, "topSpeed": 35, "reverseSpeed": 7.8, "creepSpeed": 2.15, "shiftRoadGate": 0.68
+  },
+  "handling": {
+    "serviceBrakeNm": 4600, "frontBrakeShare": 0.64, "handbrakeNm": 2820, "lockedLateral": 0.60,
+    "drag": 0.53, "airAngularDamping": 0.31, "longitudinalStiffness": 6100,
+    "lateralStiffness": 2200, "wheelInertia": 1.45, "maxSteer": 34,
+    "fastSteer": 10, "steerFadeSpeed": 23, "steerResponse": 6.4,
+    "gasResponse": 4.9, "brakeResponse": 10.8, "directionSwitchSpeed": 0.55,
+    "ccdRadius": 0.215, "sweepSpeed": 11.0
+  }
+}

@@ -5,6 +5,7 @@ dependencies {
     implementation project(':core')
     implementation "com.badlogicgames.gdx:gdx-backend-lwjgl3:${rootProject.gdxVersion}"
     runtimeOnly "com.badlogicgames.gdx:gdx-platform:${rootProject.gdxVersion}:natives-desktop"
+    runtimeOnly "com.badlogicgames.gdx:gdx-bullet-platform:${rootProject.gdxVersion}:natives-desktop"
 }
 
 def projectRoot = rootProject.projectDir
@@ -104,5 +105,145 @@ captureTask('captureBuildingArt', 'Capture matched architectural presets, interi
 
 captureTask('runBuildingCore', 'Open the interactive construction prototype.',
     ['--scene=building-core'])
+captureTask('runPhysicsCore', 'Open the interactive Bullet Physics Core Lab.',
+    ['--scene=physics-core', '--quality=low'])
+captureTask('capturePhysicsCore', 'Capture and benchmark the seven Bullet test zones.',
+    ['--scene=physics-core', '--size=1280x720', '--quality=low', '--capture=game/captures/physics-core'])
+captureTask('runCharacterCustomization', 'Open the interactive Character Customization Lab.',
+    ['--scene=character-customization', '--quality=low'])
+captureTask('captureCharacterCustomization', 'Capture the three outfits and benchmark the animated lineup.',
+    ['--scene=character-customization', '--size=1280x720', '--quality=low', '--capture=game/captures/character-customization'])
+captureTask('runVehiclePreparation', 'Open the interactive Vehicle Preparation Lab.',
+    ['--scene=vehicle-preparation', '--quality=low'])
+captureTask('captureVehiclePreparation', 'Capture the vehicle, cabin, seat fit and performance.',
+    ['--scene=vehicle-preparation', '--size=1280x720', '--quality=low', '--capture=game/captures/vehicle-preparation'])
+captureTask('captureVehiclePolish', 'Capture the current vehicle art, materials and seating.',
+    ['--scene=vehicle-preparation', '--size=1280x720', '--quality=low', '--capture=game/captures/vehicle-polish/after'])
+captureTask('runVehiclePhysics', 'Drive the existing VAZ-2106 on the Bullet proving ground.',
+    ['--scene=vehicle-physics', '--quality=low'])
+captureTask('captureVehiclePhysics', 'Capture real driving, contacts and performance.',
+    ['--scene=vehicle-physics', '--size=1280x720', '--quality=low', '--capture=game/captures/vehicle-physics'])
+captureTask('runCharacterPhysics', 'Open the interactive Character Physics Lab.',
+    ['--scene=character-physics', '--quality=low'])
+captureTask('captureCharacterPhysics', 'Capture ragdoll tests and real-engine performance.',
+    ['--scene=character-physics', '--size=1280x720', '--quality=low', '--capture=game/captures/character-physics'])
+captureTask('captureActiveBalance', 'Exercise active walking and balance in Character Physics Lab.',
+    ['--scene=character-physics', '--size=1280x720', '--quality=low', '--capture=game/captures/character-physics/active']).configure {
+    systemProperty 'village.character.activeReplay', 'true'
+}
+captureTask('captureMuscleControl', 'Exercise muscle control and physical animations in Character Physics Lab.',
+    ['--scene=character-physics', '--size=1280x720', '--quality=low', '--capture=game/captures/character-physics/muscles']).configure {
+    systemProperty 'village.character.activeReplay', 'true'
+}
+captureTask('captureLocomotionStabilization', 'Run the long routes, jumps and door clearance checks.',
+    ['--scene=character-physics', '--size=1280x720', '--quality=low', '--capture=game/captures/character-physics/stabilization']).configure {
+    systemProperty 'village.character.activeReplay', 'true'
+}
+captureTask('runCharacterCreator', 'Open the Character Creator.', ['--scene=character-creator'])
+captureTask('captureCharacterCreator', 'Exercise the creator interface and capture character previews.',
+    ['--scene=character-creator', '--size=1280x720', '--capture=game/captures/character-creator-polish/after'])
+captureTask('captureCharacterCreatorArms', 'Check arm clearance across five body types and four animations.',
+    ['--scene=character-creator', '--size=1280x720', '--capture=game/captures/character-creator-arms/after']).configure {
+    systemProperty 'village.creator.replay', 'arms'
+}
 captureTask('captureBuildingCore', 'Verify and profile the five construction prototypes and interactive operations.',
     ['--scene=building-core', '--capture=game/captures/building-core'])
+
+captureTask('runGameplayBuilding', 'Open the first-person Gameplay Building Lab.',
+    ['--scene=gameplay-building'])
+captureTask('captureGameplayBuilding', 'Replay first-person construction and profile the lab.',
+    ['--scene=gameplay-building', '--capture=game/captures/gameplay-building'])
+
+captureTask('runModularGallery', 'Inspect the four stair footprints on their own test site.',
+    ['--scene=modular-gallery'])
+
+captureTask('runCountrysideArt', 'Open the Countryside Phase A material and module study.',
+    ['--scene=countryside-art'])
+captureTask('captureCountrysideArt', 'Render the Countryside Phase A review views at 1280 × 720.',
+    ['--scene=countryside-phase-a', '--capture=game/captures/countryside-phase-a'])
+
+captureTask('captureCountrysideDetail', 'Render the Countryside material and detail comparison at 1280 × 720.',
+    ['--scene=countryside-art', '--capture=game/captures/countryside-detail/after'])
+
+captureTask('runCountrysideBuilding', 'Open first-person building with the Countryside collection.',
+    ['--scene=countryside-building'])
+captureTask('captureCountrysideBuilding', 'Check the Countryside collection with the gameplay replays.',
+    ['--scene=countryside-building', '--capture=game/captures/countryside-detail/building'])
+
+captureTask('runBuildingCatalog', 'Build with the universal piece catalog and Countryside variants.',
+    ['--scene=building-catalog'])
+captureTask('captureBuildingCatalog', 'Build four houses using the catalog at 1280 × 720.',
+    ['--scene=building-catalog', '--capture=game/captures/building-catalog'])
+captureTask('restoreBuildingCatalog', 'Restart libGDX and verify the saved catalog variants.',
+    ['--scene=building-catalog-restore', '--capture=game/captures/building-catalog'])
+tasks.named('restoreBuildingCatalog') {
+    dependsOn('captureBuildingCatalog')
+}
+
+captureTask('captureCollectionStudy', 'Review Classic, Modern and Industrial representative fragments.',
+    ['--scene=collection-study', '--capture=game/captures/architecture-collections/study'])
+
+captureTask('runArchitectureCollections', 'Build with all four architectural collections.',
+    ['--scene=architecture-collections'])
+captureTask('captureArchitectureCollections', 'Build and verify the four architecture collection houses.',
+    ['--scene=architecture-collections', '--capture=game/captures/architecture-collections/buildings'])
+captureTask('restoreArchitectureCollections', 'Restart and verify the four collections persist.',
+    ['--scene=architecture-restore', '--capture=game/captures/architecture-collections/buildings'])
+tasks.named('restoreArchitectureCollections') { dependsOn('captureArchitectureCollections') }
+
+captureTask('captureAssistedLocomotion', 'Record animation and physical gait from fixed review angles.',
+    ['--scene=character-physics', '--quality=low',
+     '--size=' + providers.gradleProperty('locomotionSize').getOrElse('1280x720'),
+     '--capture=' + providers.gradleProperty('locomotionOutput').getOrElse('game/captures/character-physics/assisted/frames')]).configure {
+    systemProperty 'village.character.locomotionReview', providers.gradleProperty('locomotionViews').getOrElse('all')
+    systemProperty 'village.character.traceOnly', providers.gradleProperty('locomotionTraceOnly').getOrElse('false')
+}
+
+captureTask('captureHybridLocomotion', 'Record the hybrid controller in Character Physics Lab.',
+    ['--scene=character-physics', '--quality=low',
+     '--size=' + providers.gradleProperty('locomotionSize').getOrElse('1280x720'),
+     '--capture=' + providers.gradleProperty('locomotionOutput').getOrElse('game/captures/character-physics/hybrid/frames')]).configure {
+    systemProperty 'village.character.locomotionReview', providers.gradleProperty('locomotionViews').getOrElse('all')
+    systemProperty 'village.character.hybridReview', 'true'
+    systemProperty 'village.character.traceOnly', providers.gradleProperty('locomotionTraceOnly').getOrElse('false')
+}
+
+captureTask('captureVehicleInteraction', 'Replay keyboard and mouse controls through a complete vehicle interaction.',
+    ['--scene=vehicle-physics', '--quality=low',
+     '--size=' + providers.gradleProperty('interactionSize').getOrElse('1280x720'),
+     '--capture=' + providers.gradleProperty('interactionOutput').getOrElse('game/captures/vehicle-interaction')]).configure {
+    systemProperty 'village.vehicle.contextReview', 'true'
+    systemProperty 'village.vehicle.contextTraceOnly', providers.gradleProperty('interactionTraceOnly').getOrElse('false')
+    systemProperty 'village.vehicle.contextHudOnly', providers.gradleProperty('interactionHudOnly').getOrElse('false')
+}
+
+captureTask('captureCharacterVehicle', 'Check the shared vehicle interaction in Character Physics Lab.',
+    ['--scene=character-physics', '--quality=low',
+     '--size=' + providers.gradleProperty('interactionSize').getOrElse('1280x720'),
+     '--capture=' + providers.gradleProperty('interactionOutput').getOrElse('game/captures/vehicle-interaction/character-lab')]).configure {
+    systemProperty 'village.character.vehicleInput', 'true'
+}
+
+captureTask('captureFirstPerson', 'Record the local first person view in Character Physics Lab.',
+    ['--scene=character-physics', '--quality=low',
+     '--size=' + providers.gradleProperty('firstPersonSize').getOrElse('1280x720'),
+     '--capture=' + providers.gradleProperty('firstPersonOutput').getOrElse('game/captures/character-physics/first-person/frames')]).configure {
+    systemProperty 'village.character.firstPersonReview', 'true'
+    systemProperty 'village.character.firstPersonViews', providers.gradleProperty('firstPersonViews').getOrElse('all')
+    systemProperty 'village.character.firstPersonSamples', providers.gradleProperty('firstPersonSamples').getOrElse('false')
+    systemProperty 'village.character.firstPersonTrace', providers.gradleProperty('firstPersonTrace').getOrElse('false')
+}
+
+captureTask('runPhysicalHands', 'Open the interactive Physical Hands Lab.',
+    ['--scene=physical-hands', '--quality=low'] +
+        providers.gradleProperty('handsSize').map { ["--size=${it}"] }.getOrElse([]))
+captureTask('capturePhysicalHands', 'Replay input and render the Physical Hands Lab.',
+    ['--scene=physical-hands', '--quality=low',
+     '--size=' + providers.gradleProperty('handsSize').getOrElse('1280x720'),
+     '--capture=' + providers.gradleProperty('handsOutput').getOrElse('build/physical-hands')]).configure {
+    systemProperty 'village.character.handsCargoReview', providers.gradleProperty('handsCargoReview').getOrElse('false')
+    systemProperty 'village.character.handsTraceOnly', providers.gradleProperty('handsTraceOnly').getOrElse('false')
+    systemProperty 'village.character.handsFrom', providers.gradleProperty('handsFrom').getOrElse('0')
+    systemProperty 'village.character.handsUntil', providers.gradleProperty('handsUntil').getOrElse('2147483647')
+    systemProperty 'village.character.handsHudOnly', providers.gradleProperty('handsHudOnly').getOrElse('false')
+}

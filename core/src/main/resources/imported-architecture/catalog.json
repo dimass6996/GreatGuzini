@@ -1,0 +1,261 @@
+{
+  "id": "imported-town",
+  "name": "Imported Town",
+  "geometry": "panel",
+  "types": [
+    "WALL",
+    "NARROW_WALL",
+    "HALF_WALL",
+    "SMALL_WALL",
+    "WINDOW_WALL",
+    "DOOR_WALL",
+    "NARROW_DOOR_WALL",
+    "WINDOW",
+    "FOUNDATION",
+    "HALF_FOUNDATION",
+    "SMALL_FOUNDATION",
+    "FLOOR",
+    "HALF_FLOOR",
+    "SMALL_FLOOR",
+    "SHED",
+    "HALF_SHED",
+    "RIDGE",
+    "FLAT",
+    "HALF_FLAT",
+    "STRAIGHT",
+    "COMPACT",
+    "TURN",
+    "SWITCHBACK",
+    "COLUMN",
+    "HALF_COLUMN",
+    "RAIL",
+    "SHORT_RAIL",
+    "GABLE_PANEL",
+    "DOOR"
+  ],
+  "styles": [
+    {
+      "id": "timber",
+      "name": "Seahill Timber",
+      "material": "timber",
+      "interior": "D5B48C",
+      "roof": "76564C",
+      "fittings": {
+        "WALL": [
+          "timber-wall"
+        ],
+        "NARROW_WALL": [
+          "timber-narrow_wall"
+        ],
+        "HALF_WALL": [
+          "timber-half_wall"
+        ],
+        "SMALL_WALL": [
+          "timber-small_wall"
+        ],
+        "WINDOW_WALL": [
+          "timber-window_wall"
+        ],
+        "DOOR_WALL": [
+          "timber-door_wall"
+        ],
+        "NARROW_DOOR_WALL": [
+          "timber-narrow_door_wall"
+        ],
+        "WINDOW": [
+          "timber-window"
+        ],
+        "FOUNDATION": [
+          "planks",
+          "plinth"
+        ],
+        "HALF_FOUNDATION": [
+          "planks",
+          "plinth"
+        ],
+        "SMALL_FOUNDATION": [
+          "planks",
+          "plinth"
+        ],
+        "FLOOR": [
+          "planks"
+        ],
+        "HALF_FLOOR": [
+          "planks"
+        ],
+        "SMALL_FLOOR": [
+          "planks"
+        ],
+        "SHED": [
+          "slate",
+          "slate-cap"
+        ],
+        "HALF_SHED": [
+          "slate",
+          "slate-cap"
+        ],
+        "RIDGE": [
+          "slate",
+          "slate-cap"
+        ],
+        "FLAT": [
+          "flat"
+        ],
+        "HALF_FLAT": [
+          "flat"
+        ],
+        "STRAIGHT": [
+          "stair-tread",
+          "planks",
+          "column"
+        ],
+        "COMPACT": [
+          "stair-tread",
+          "planks",
+          "column"
+        ],
+        "TURN": [
+          "stair-tread",
+          "planks",
+          "column"
+        ],
+        "SWITCHBACK": [
+          "stair-tread",
+          "planks",
+          "column"
+        ],
+        "COLUMN": [
+          "column"
+        ],
+        "HALF_COLUMN": [
+          "column"
+        ],
+        "RAIL": [
+          "rail"
+        ],
+        "SHORT_RAIL": [
+          "rail"
+        ],
+        "GABLE_PANEL": [
+          "timber-infill",
+          "timber-infill-flat"
+        ],
+        "DOOR": [
+          "door"
+        ]
+      }
+    },
+    {
+      "id": "brick",
+      "name": "Seahill Brick",
+      "material": "brick",
+      "interior": "D5B48C",
+      "roof": "76564C",
+      "fittings": {
+        "WALL": [
+          "brick-wall"
+        ],
+        "NARROW_WALL": [
+          "brick-narrow_wall"
+        ],
+        "HALF_WALL": [
+          "brick-half_wall"
+        ],
+        "SMALL_WALL": [
+          "brick-small_wall"
+        ],
+        "WINDOW_WALL": [
+          "brick-window_wall"
+        ],
+        "DOOR_WALL": [
+          "brick-door_wall"
+        ],
+        "NARROW_DOOR_WALL": [
+          "brick-narrow_door_wall"
+        ],
+        "WINDOW": [
+          "brick-window"
+        ],
+        "FOUNDATION": [
+          "parquet",
+          "plinth"
+        ],
+        "HALF_FOUNDATION": [
+          "parquet",
+          "plinth"
+        ],
+        "SMALL_FOUNDATION": [
+          "parquet",
+          "plinth"
+        ],
+        "FLOOR": [
+          "parquet"
+        ],
+        "HALF_FLOOR": [
+          "parquet"
+        ],
+        "SMALL_FLOOR": [
+          "parquet"
+        ],
+        "SHED": [
+          "clay",
+          "clay-cap"
+        ],
+        "HALF_SHED": [
+          "clay",
+          "clay-cap"
+        ],
+        "RIDGE": [
+          "clay",
+          "clay-cap"
+        ],
+        "FLAT": [
+          "flat"
+        ],
+        "HALF_FLAT": [
+          "flat"
+        ],
+        "STRAIGHT": [
+          "stair-tread",
+          "parquet",
+          "column"
+        ],
+        "COMPACT": [
+          "stair-tread",
+          "parquet",
+          "column"
+        ],
+        "TURN": [
+          "stair-tread",
+          "parquet",
+          "column"
+        ],
+        "SWITCHBACK": [
+          "stair-tread",
+          "parquet",
+          "column"
+        ],
+        "COLUMN": [
+          "column"
+        ],
+        "HALF_COLUMN": [
+          "column"
+        ],
+        "RAIL": [
+          "rail"
+        ],
+        "SHORT_RAIL": [
+          "rail"
+        ],
+        "GABLE_PANEL": [
+          "brick-infill",
+          "brick-infill-flat"
+        ],
+        "DOOR": [
+          "door"
+        ]
+      }
+    }
+  ],
+  "default": "timber"
+}

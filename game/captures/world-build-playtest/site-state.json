@@ -1,0 +1,9 @@
+{
+  "site": "R2",
+  "name": "East Bay",
+  "worldBuildingOnly": true,
+  "clearedHousePlaceholder": true,
+  "existingHouseCollision": false,
+  "restoreSource": "master-plan-before-playtest.json",
+  "manualSave": "build/world-building/R2.json"
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "countryside.window",
+    "collection": "countryside",
+    "target": "window",
+    "model": "window.glb",
+    "original": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0",
+    "fit": [
+      1,
+      1.79,
+      0.3
+    ],
+    "triangles": 272,
+    "slots": [
+      "casing",
+      "molding-bead",
+      "sill",
+      "interior-stool",
+      "interior-trim",
+      "interior-bead",
+      "glass",
+      "frame"
+    ]
+  },
+  {
+    "id": "countryside.panorama",
+    "collection": "countryside",
+    "target": "panorama",
+    "model": "panorama.glb",
+    "original": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0",
+    "fit": [
+      2,
+      2.2,
+      0.3
+    ],
+    "triangles": 360,
+    "slots": [
+      "casing",
+      "molding-bead",
+      "sill",
+      "interior-stool",
+      "interior-trim",
+      "interior-bead",
+      "glass",
+      "frame"
+    ]
+  },
+  {
+    "id": "countryside.partition-window",
+    "collection": "countryside",
+    "target": "window",
+    "model": "partition-window.glb",
+    "original": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0",
+    "fit": [
+      1,
+      1.79,
+      0.1
+    ],
+    "triangles": 272,
+    "slots": [
+      "casing",
+      "molding-bead",
+      "sill",
+      "interior-stool",
+      "interior-trim",
+      "interior-bead",
+      "glass",
+      "frame"
+    ]
+  },
+  {
+    "id": "countryside.partition-panorama",
+    "collection": "countryside",
+    "target": "panorama",
+    "model": "partition-panorama.glb",
+    "original": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0",
+    "fit": [
+      2,
+      2.2,
+      0.1
+    ],
+    "triangles": 360,
+    "slots": [
+      "casing",
+      "molding-bead",
+      "sill",
+      "interior-stool",
+      "interior-trim",
+      "interior-bead",
+      "glass",
+      "frame"
+    ]
+  },
+  {
+    "id": "countryside.door",
+    "collection": "countryside",
+    "target": "door",
+    "model": "door.glb",
+    "original": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorway.glb",
+    "license": "CC0",
+    "fit": [
+      1,
+      2.1,
+      0.3
+    ],
+    "triangles": 324,
+    "slots": [
+      "leaf",
+      "hardware",
+      "frame",
+      "casing",
+      "molding-bead",
+      "interior-trim",
+      "interior-bead"
+    ],
+    "hinge": "left"
+  },
+  {
+    "id": "countryside.door-right",
+    "collection": "countryside",
+    "target": "door",
+    "model": "door-right.glb",
+    "original": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorway.glb",
+    "license": "CC0",
+    "fit": [
+      1,
+      2.1,
+      0.3
+    ],
+    "triangles": 324,
+    "slots": [
+      "leaf",
+      "hardware",
+      "frame",
+      "casing",
+      "molding-bead",
+      "interior-trim",
+      "interior-bead"
+    ],
+    "hinge": "right"
+  },
+  {
+    "id": "countryside.partition-door",
+    "collection": "countryside",
+    "target": "door",
+    "model": "partition-door.glb",
+    "original": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorway.glb",
+    "license": "CC0",
+    "fit": [
+      1,
+      2.1,
+      0.1
+    ],
+    "triangles": 324,
+    "slots": [
+      "leaf",
+      "hardware",
+      "frame",
+      "casing",
+      "molding-bead",
+      "interior-trim",
+      "interior-bead"
+    ],
+    "hinge": "left"
+  },
+  {
+    "id": "countryside.partition-door-right",
+    "collection": "countryside",
+    "target": "door",
+    "model": "partition-door-right.glb",
+    "original": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorway.glb",
+    "license": "CC0",
+    "fit": [
+      1,
+      2.1,
+      0.1
+    ],
+    "triangles": 324,
+    "slots": [
+      "leaf",
+      "hardware",
+      "frame",
+      "casing",
+      "molding-bead",
+      "interior-trim",
+      "interior-bead"
+    ],
+    "hinge": "right"
+  },
+  {
+    "id": "countryside.gate",
+    "collection": "countryside",
+    "target": "garage",
+    "model": "gate.glb",
+    "original": "tools/assets/countryside_details.py",
+    "license": "VILLAGE original",
+    "fit": [
+      3,
+      2.5,
+      0.3
+    ],
+    "triangles": 392,
+    "slots": [
+      "interior-trim",
+      "interior-bead",
+      "casing",
+      "molding-bead",
+      "frame",
+      "leaf",
+      "gate-pull",
+      "hardware"
+    ]
+  },
+  {
+    "id": "countryside.post",
+    "collection": "countryside",
+    "target": "column",
+    "model": "post.glb",
+    "original": "game/assets/unpacked/KayKit_Restaurant_Bits_1.0_FREE-75f75f0a1ae569f3/KayKit_Restaurant_Bits_1.0_FREE/Assets/gltf/pillar_A.gltf",
+    "license": "CC0",
+    "fit": [
+      0.24,
+      2.75,
+      0.24
+    ],
+    "triangles": 44,
+    "slots": [
+      "structure",
+      "iron-cap"
+    ]
+  },
+  {
+    "id": "countryside.low-post",
+    "collection": "countryside",
+    "target": "column",
+    "model": "low-post.glb",
+    "original": "game/assets/unpacked/KayKit_Restaurant_Bits_1.0_FREE-75f75f0a1ae569f3/KayKit_Restaurant_Bits_1.0_FREE/Assets/gltf/pillar_A.gltf",
+    "license": "CC0",
+    "fit": [
+      0.24,
+      1.5,
+      0.24
+    ],
+    "triangles": 44,
+    "slots": [
+      "structure",
+      "iron-cap"
+    ]
+  }
+]

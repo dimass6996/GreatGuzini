@@ -70,6 +70,19 @@ final class RegionBatch implements RenderableProvider, AutoCloseable {
     int visibleTiles() { return visibleTiles; }
     int tileCount() { return tiles.size(); }
 
+    void auditStaticMeshes(java.util.function.Predicate<BoundingBox> include, java.util.function.Consumer<Renderable> visitor) {
+        var buffer = new Array<Renderable>();
+        var pool = new Pool<Renderable>() {
+            @Override protected Renderable newObject() { return new Renderable(); }
+        };
+        for (Tile tile : tiles) if (tile.contents() instanceof ModelInstance model && include.test(tile.bounds())) {
+            model.getRenderables(buffer, pool);
+            for (Renderable part : buffer) visitor.accept(part);
+            pool.freeAll(buffer);
+            buffer.clear();
+        }
+    }
+
     @Override public void getRenderables(Array<Renderable> out, Pool<Renderable> pool) {
         visibleTiles = 0;
         visibleInstances = 0;

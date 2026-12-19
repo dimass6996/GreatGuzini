@@ -1,0 +1,4 @@
+mode,renderer,width,height,samples,mean_ms,p95_ms,fps,draws_min,draws_max,rss_mib,heap_used_mib
+empty,Mesa Intel(R) Graphics (RPL-P),1280,720,180,17.549,17.649,56.98,419,419,628.4,25.7
+four-occupants,Mesa Intel(R) Graphics (RPL-P),1280,720,180,17.568,17.928,56.92,570,570,667.2,142.7
+steering-four-occupants,Mesa Intel(R) Graphics (RPL-P),1280,720,180,17.703,18.037,56.49,570,570,668.3,152.7

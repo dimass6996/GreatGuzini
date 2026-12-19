@@ -56,11 +56,25 @@ class ConstructionTest {
             Hole.DOOR,Motion.HINGE_LEFT,1)),"DOOR_SWING");
     }
 
-    @Test void projectedDuctUnderUpperSlabCannotLeaveStairFloating() {
+    @Test void stairWithoutFloorSupportIsRejected() {
         var scene=demo(1);
         var plan=scene.plan();
         var bad=new Stair("main-stair",0,new Grid(30,4),Dir.SOUTH,3,17,250,Flight.STRAIGHT,8,true);
-        rejected(scene,Command.place(plan,bad),"STAIR_LANDING");
+        rejected(scene,Command.place(plan,bad),"STAIR_SUPPORT");
+    }
+
+    @Test void modularStairFootprintsAreSquareAndHaveEvenHalfModuleDimensions() {
+        int half=PlayCatalog.half(standard);
+        for(var bay:List.of(StairBay.STRAIGHT,StairBay.COMPACT,StairBay.CORNER,StairBay.SWITCHBACK)) {
+            int cells=bay==StairBay.COMPACT?2:4;
+            for(Dir direction:Dir.values()) {
+                Area footprint=ModuleStairs.footprint(standard,new Grid(12,18),direction,bay);
+                assertEquals(cells*half,footprint.w(),bay.name());
+                assertEquals(cells*half,footprint.d(),bay.name());
+                assertEquals(0,Math.floorMod(footprint.x(),PlayCatalog.module(standard)));
+                assertEquals(0,Math.floorMod(footprint.z(),PlayCatalog.module(standard)));
+            }
+        }
     }
 
     @Test void railWithoutSupportRejected() {

@@ -1,0 +1,9 @@
+{
+  "carrot-crate.glb": {
+    "source": "KayKit Restaurant Bits 1.0 FREE",
+    "file": "Assets/gltf/crate_carrots.gltf",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/restaurant-bits",
+    "conversion": "Blender 4.5.6 glTF import and self-contained GLB export"
+  }
+}

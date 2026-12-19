@@ -1,0 +1,300 @@
+{
+  "categories": [
+    {
+      "name": "Foundations",
+      "types": [
+        "FOUNDATION",
+        "HALF_FOUNDATION",
+        "SMALL_FOUNDATION"
+      ]
+    },
+    {
+      "name": "Floors & decks",
+      "types": [
+        "FLOOR",
+        "HALF_FLOOR",
+        "SMALL_FLOOR"
+      ]
+    },
+    {
+      "name": "Walls",
+      "types": [
+        "WALL",
+        "NARROW_WALL"
+      ]
+    },
+    {
+      "name": "Walls with openings",
+      "types": [
+        "WINDOW_WALL",
+        "PANORAMA_WALL",
+        "DOOR_WALL",
+        "NARROW_DOOR_WALL",
+        "GARAGE_WALL"
+      ]
+    },
+    {
+      "name": "Windows",
+      "types": [
+        "WINDOW",
+        "PANORAMA"
+      ]
+    },
+    {
+      "name": "Doors & gates",
+      "types": [
+        "DOOR",
+        "GATE"
+      ]
+    },
+    {
+      "name": "Stairs",
+      "types": [
+        "STRAIGHT",
+        "COMPACT",
+        "TURN",
+        "SWITCHBACK",
+        "MINI_STAIR"
+      ]
+    },
+    {
+      "name": "Roofs",
+      "types": [
+        "SHED",
+        "FLAT",
+        "HALF_SHED",
+        "HALF_FLAT",
+        "RIDGE",
+        "GABLE_PANEL"
+      ]
+    },
+    {
+      "name": "Posts & beams",
+      "types": [
+        "COLUMN",
+        "HALF_COLUMN"
+      ]
+    },
+    {
+      "name": "Railings",
+      "types": [
+        "RAIL",
+        "SHORT_RAIL"
+      ]
+    },
+    {
+      "name": "Half-size & access",
+      "types": [
+        "HALF_WALL",
+        "SMALL_WALL",
+        "STEPS",
+        "RAMP"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "countryside",
+      "name": "Countryside",
+      "default": "honey",
+      "geometry": "log",
+      "tintFittings": true,
+      "fittings": {
+        "WINDOW": [
+          "countryside.window",
+          "countryside.partition-window"
+        ],
+        "PANORAMA": [
+          "countryside.panorama",
+          "countryside.partition-panorama"
+        ],
+        "DOOR": [
+          "countryside.door",
+          "countryside.door-right",
+          "countryside.partition-door",
+          "countryside.partition-door-right"
+        ],
+        "GATE": [
+          "countryside.gate"
+        ],
+        "COLUMN": [
+          "countryside.post"
+        ],
+        "HALF_COLUMN": [
+          "countryside.low-post"
+        ]
+      },
+      "styles": [
+        {
+          "id": "natural",
+          "name": "Natural ash",
+          "material": "countryside.wood.natural",
+          "interior": "eaddc7",
+          "roof": "8C6652"
+        },
+        {
+          "id": "honey",
+          "name": "Honey pine",
+          "material": "countryside.wood.honey",
+          "interior": "e5d8c1",
+          "roof": "7b504a"
+        },
+        {
+          "id": "dark",
+          "name": "Dark walnut",
+          "material": "countryside.wood.dark",
+          "interior": "d2c2aa",
+          "roof": "514440"
+        }
+      ]
+    },
+    {
+      "id": "classic",
+      "name": "Classic",
+      "default": "terracotta",
+      "geometry": "brick",
+      "fittings": {
+        "WINDOW": [
+          "classic.window",
+          "classic.window-partition"
+        ],
+        "PANORAMA": [
+          "classic.panorama",
+          "classic.panorama-partition"
+        ],
+        "DOOR": [
+          "classic.door",
+          "classic.door-right",
+          "classic.door-partition",
+          "classic.door-partition-right"
+        ],
+        "GATE": [
+          "classic.gate"
+        ],
+        "COLUMN": [
+          "classic.column"
+        ],
+        "HALF_COLUMN": [
+          "classic.low-column"
+        ]
+      },
+      "styles": [
+        {
+          "id": "terracotta",
+          "name": "Terracotta brick",
+          "material": "classic.terracotta",
+          "interior": "E1D2B9",
+          "roof": "495663"
+        },
+        {
+          "id": "limestone",
+          "name": "Light sand brick",
+          "material": "classic.limestone",
+          "interior": "EDE0CA",
+          "roof": "7D4D3D"
+        },
+        {
+          "id": "umber",
+          "name": "Dark umber brick",
+          "material": "classic.umber",
+          "interior": "D3C5B3",
+          "roof": "5A5963"
+        }
+      ]
+    },
+    {
+      "id": "modern",
+      "name": "Modern",
+      "default": "ivory",
+      "geometry": "modern",
+      "fittings": {
+        "WINDOW": [
+          "modern.window",
+          "modern.window-partition"
+        ],
+        "PANORAMA": [
+          "modern.panorama",
+          "modern.panorama-partition"
+        ],
+        "DOOR": [
+          "modern.door",
+          "modern.door-right",
+          "modern.door-partition",
+          "modern.door-partition-right"
+        ],
+        "GATE": [
+          "modern.gate"
+        ],
+        "COLUMN": [
+          "modern.column"
+        ],
+        "HALF_COLUMN": [
+          "modern.low-column"
+        ]
+      },
+      "styles": [
+        {
+          "id": "ivory",
+          "name": "Ivory render",
+          "material": "modern.ivory",
+          "interior": "EFEBE2",
+          "roof": "A1A7A9"
+        },
+        {
+          "id": "graphite",
+          "name": "Graphite panels",
+          "material": "modern.graphite",
+          "interior": "D3D3C8",
+          "roof": "606C76"
+        }
+      ]
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial",
+      "default": "teal",
+      "geometry": "corrugated",
+      "fittings": {
+        "WINDOW": [
+          "industrial.window",
+          "industrial.window-partition"
+        ],
+        "PANORAMA": [
+          "industrial.panorama",
+          "industrial.panorama-partition"
+        ],
+        "DOOR": [
+          "industrial.door",
+          "industrial.door-right",
+          "industrial.door-partition",
+          "industrial.door-partition-right"
+        ],
+        "GATE": [
+          "industrial.gate"
+        ],
+        "COLUMN": [
+          "industrial.column"
+        ],
+        "HALF_COLUMN": [
+          "industrial.low-column"
+        ]
+      },
+      "styles": [
+        {
+          "id": "teal",
+          "name": "Juniper enamel",
+          "material": "industrial.teal",
+          "interior": "A9B6AD",
+          "roof": "5F6C6D"
+        },
+        {
+          "id": "zinc",
+          "name": "Satin zinc",
+          "material": "industrial.zinc",
+          "interior": "D7DDD6",
+          "roof": "829497"
+        }
+      ]
+    }
+  ]
+}

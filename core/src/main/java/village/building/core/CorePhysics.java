@@ -22,11 +22,12 @@ public final class CorePhysics {
         this.standard=standard;
         this.world=world;
         for(Body body:world.bodies()) {
-            var b=body.box();
+            var b=body.function()==Function.STAIR?body.box().extendXZ(standard.radius()/2):body.box();
             for(int x=bucket(b.x0());x<=bucket(b.x1());x++) for(int z=bucket(b.z0());z<=bucket(b.z1());z++)
                 index.computeIfAbsent(key(x,z),ignored->new ArrayList<>()).add(body);
         }
-        doors=world.portals().stream().filter(p->p.opening().passage()).toList();
+        doors=world.portals().stream().filter(p->p.opening().passage() && p.opening().leaf()).toList();
+        for(Portal p:doors) if(p.opening().open()) opened.add(p.opening().id());
     }
 
     private static int bucket(double x) { return (int)Math.floor(x/BUCKET); }
@@ -42,7 +43,9 @@ public final class CorePhysics {
         double limit=previous+mm(standard.stepMm())+CONTACT;
         for(Body body:index.getOrDefault(key(bucket(x),bucket(z)),List.of())) {
             var b=body.box();
-            if(body.walkable() && b.y1()<=limit && b.covers(x,z)) base=Math.max(base,b.y1());
+            // The foot reaches ahead of the body centre on treads shorter than the collision radius.
+            Box support=body.function()==Function.STAIR?b.extendXZ(standard.radius()/2):b;
+            if(body.walkable() && b.y1()<=limit && support.covers(x,z)) base=Math.max(base,b.y1());
         }
         for(Plane sheet:world.planes()) if(sheet.ramp() && sheet.covers(x,z)) {
             double top=sheet.bottom(x,z)+sheet.thickness();
@@ -75,13 +78,13 @@ public final class CorePhysics {
             if(low<actor.y1()-EPS && high>actor.y0()+EPS) return false;
         }
         for(Closure panel:world.closures()) {
-            double lo=panel.alongX()?actor.z0():actor.x0(),hi=panel.alongX()?actor.z1():actor.x1();
-            if(lo>=panel.axis()+panel.half() || hi<=panel.axis()-panel.half()) continue;
+            if(panel.id().equals(ignore) || actor.y1()<=panel.base()+EPS) continue;
+            double lo=(panel.alongX()?actor.z0():actor.x0())-panel.axis();
+            double hi=(panel.alongX()?actor.z1():actor.x1())-panel.axis();
+            if(lo>=panel.half() || hi<=-panel.half()) continue;
             double a=Math.max(panel.start(),panel.alongX()?actor.x0():actor.z0());
             double b=Math.min(panel.end(),panel.alongX()?actor.x1():actor.z1());
-            double ridge=(panel.roof().runStart()+panel.roof().runEnd())/2;
-            if(b>a && actor.y1()>panel.roof().base() && actor.y0()<Math.max(panel.top(a),Math.max(panel.top(b),
-               panel.top(Math.max(a,Math.min(b,ridge)))))) return false;
+            if(b>a && actor.y0()<panel.maxTop(a,b,Math.max(lo,-panel.half()),Math.min(hi,panel.half()))) return false;
         }
         if(doors) for(Portal portal:this.doors) {
             Box leaf=portal.leaf(open(portal.opening().id()));

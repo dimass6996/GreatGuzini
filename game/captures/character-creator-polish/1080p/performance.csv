@@ -1,0 +1,2 @@
+renderer,width,height,samples,mean_ms,p95_ms,fps,min_draw_calls,max_draw_calls
+Mesa Intel(R) Graphics (RPL-P),1920,1080,180,24.9669,28.7662,40.05,186,186

@@ -1,0 +1,2 @@
+view,pieces,fps,mean_ms,p95_ms,min_draws,max_draws,construction_triangles,visible_chunks,vertex_bytes
+00-after-restart,151,57.53,17.383,17.957,343,343,96792,31,32558016

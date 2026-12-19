@@ -1,0 +1,17 @@
+A 9 foundations, complete shell and interior partition; entered open door using character collision
+E rejected WALL: Wall junction occupies an opening [piece-35-wall]
+C annex assembled; walked through the opened shared edge
+E rejected WALL: Wall overlaps an occupied edge [piece-51-wall]
+E rejected SMALL_FLOOR: Stair clearance blocked by a slab; leave a separate opening [piece-63-deck]
+B full and half slabs installed around an explicit opening; stair preserved all slabs; ascent and descent passed
+A/C + B coexist in the same blueprint
+Preserved IDs, geometry, attachment IDs and open door state across file round trip
+D linked slope footings and walked up the ramp
+E rejected FLAT: Needs a wall, column or adjacent supported module
+E rejected supporting foundation removal: Wall requires floor along its grid edge [piece-3-wall]
+E rejected FLAT: Needs a wall, column or adjacent supported module
+E rejected SMALL_FLOOR: Stair clearance blocked by a slab; leave a separate opening [piece-16-deck]
+Three-bay roof across two rows: slopes and raised ridge joined, the ends remained open
+Placed three independent gable panels and changed the center panel finish without editing the roof
+Countryside wide glazing and garage leaf mounted via the normal build menu
+Placed 126 modules; rejected 7 attempts

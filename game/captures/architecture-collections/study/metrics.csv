@@ -1,0 +1,4 @@
+view,pieces,fps,mean_ms,p95_ms,min_draws,max_draws,construction_triangles,visible_chunks,vertex_bytes
+classic-fragment,8,57.41,17.417,18.027,52,52,14844,8,2744832
+modern-fragment,9,57.32,17.447,18.038,54,54,1838,8,277632
+industrial-fragment,8,57.23,17.473,18.023,52,52,3432,8,555264

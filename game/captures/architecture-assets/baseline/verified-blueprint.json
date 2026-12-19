@@ -1,0 +1,2351 @@
+{
+"schema": 4,
+"id": "Building plot",
+"revision": 109,
+"elevationMm": 0,
+"labSite": "meadow",
+"elements": [
+	[ "level", "level-0", 0 ],
+	[
+		"foundation",
+		"piece-1-base",
+		[ 0, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-1-deck",
+		0,
+		[ 0, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-1",
+		"FOUNDATION",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[ "piece-1-base", "piece-1-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-2-base",
+		[ 6, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-2-deck",
+		0,
+		[ 6, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-2",
+		"FOUNDATION",
+		0,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-2-base", "piece-2-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-3-base",
+		[ 12, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-3-deck",
+		0,
+		[ 12, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-3",
+		"FOUNDATION",
+		0,
+		[ 12, 0 ],
+		"SOUTH",
+		[ "piece-3-base", "piece-3-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-4-base",
+		[ 0, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-4-deck",
+		0,
+		[ 0, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-4",
+		"FOUNDATION",
+		0,
+		[ 0, 6 ],
+		"SOUTH",
+		[ "piece-4-base", "piece-4-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-5-base",
+		[ 6, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-5-deck",
+		0,
+		[ 6, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-5",
+		"FOUNDATION",
+		0,
+		[ 6, 6 ],
+		"SOUTH",
+		[ "piece-5-base", "piece-5-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-6-base",
+		[ 12, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-6-deck",
+		0,
+		[ 12, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-6",
+		"FOUNDATION",
+		0,
+		[ 12, 6 ],
+		"SOUTH",
+		[ "piece-6-base", "piece-6-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"wall",
+		"piece-7-wall",
+		0,
+		[
+			[ 0, 0 ],
+			[ 6, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-7-opening", "piece-7-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", 1, true, true ],
+	[
+		"piece",
+		"piece-7",
+		"DOOR_WALL",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[ "piece-7-wall", "piece-7-opening" ],
+		"",
+		"countryside.honey.door_wall"
+	],
+	[
+		"wall",
+		"piece-8-wall",
+		0,
+		[
+			[ 0, 12 ],
+			[ 6, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-8",
+		"WALL",
+		0,
+		[ 0, 12 ],
+		"NORTH",
+		[ "piece-8-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-9-wall",
+		0,
+		[
+			[ 6, 0 ],
+			[ 12, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-9-opening", "piece-9-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-9",
+		"WINDOW_WALL",
+		0,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-9-wall", "piece-9-opening" ],
+		"",
+		"countryside.honey.window_wall"
+	],
+	[
+		"wall",
+		"piece-10-wall",
+		0,
+		[
+			[ 6, 12 ],
+			[ 12, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-10",
+		"WALL",
+		0,
+		[ 6, 12 ],
+		"NORTH",
+		[ "piece-10-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-11-wall",
+		0,
+		[
+			[ 12, 0 ],
+			[ 18, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-11",
+		"WALL",
+		0,
+		[ 12, 0 ],
+		"SOUTH",
+		[ "piece-11-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-12-wall",
+		0,
+		[
+			[ 12, 12 ],
+			[ 18, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-12",
+		"WALL",
+		0,
+		[ 12, 12 ],
+		"NORTH",
+		[ "piece-12-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-13-wall",
+		0,
+		[
+			[ 0, 0 ],
+			[ 0, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-13",
+		"WALL",
+		0,
+		[ 0, 0 ],
+		"EAST",
+		[ "piece-13-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-14-wall",
+		0,
+		[
+			[ 18, 0 ],
+			[ 18, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-14",
+		"WALL",
+		0,
+		[ 18, 0 ],
+		"WEST",
+		[ "piece-14-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-15-wall",
+		0,
+		[
+			[ 0, 6 ],
+			[ 0, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-15",
+		"WALL",
+		0,
+		[ 0, 6 ],
+		"EAST",
+		[ "piece-15-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-16-wall",
+		0,
+		[
+			[ 18, 6 ],
+			[ 18, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-16",
+		"WALL",
+		0,
+		[ 18, 6 ],
+		"WEST",
+		[ "piece-16-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[ "insert", "piece-17-frame", "piece-9-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-17",
+		"WINDOW",
+		0,
+		[ 6, 0 ],
+		"SOUTH",
+		[ "piece-17-frame" ],
+		"piece-9-opening",
+		"countryside.honey.window"
+	],
+	[
+		"piece",
+		"piece-18",
+		"DOOR",
+		0,
+		[ 0, 0 ],
+		"SOUTH",
+		[],
+		"piece-7-opening",
+		"countryside.honey.door"
+	],
+	[
+		"roof",
+		"piece-19-roof",
+		0,
+		[ 0, 0, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-19",
+		"SHED",
+		0,
+		[ 0, 0 ],
+		"EAST",
+		[ "piece-19-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-20-roof",
+		0,
+		[ 12, 0, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-20",
+		"SHED",
+		0,
+		[ 12, 0 ],
+		"WEST",
+		[ "piece-20-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-21-roof",
+		0,
+		[ 6, 0, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-21",
+		"RIDGE",
+		0,
+		[ 6, 0 ],
+		"EAST",
+		[ "piece-21-roof" ],
+		"",
+		"countryside.honey.ridge"
+	],
+	[
+		"roof",
+		"piece-22-roof",
+		0,
+		[ 0, 6, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-22",
+		"SHED",
+		0,
+		[ 0, 6 ],
+		"EAST",
+		[ "piece-22-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-23-roof",
+		0,
+		[ 12, 6, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-23",
+		"SHED",
+		0,
+		[ 12, 6 ],
+		"WEST",
+		[ "piece-23-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-24-roof",
+		0,
+		[ 6, 6, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-24",
+		"RIDGE",
+		0,
+		[ 6, 6 ],
+		"EAST",
+		[ "piece-24-roof" ],
+		"",
+		"countryside.honey.ridge"
+	],
+	[
+		"gable-panel",
+		"piece-25-panel",
+		"piece-7-wall",
+		"piece-19-roof",
+		[
+			[ 0, 0 ],
+			[ 6, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-25",
+		"GABLE_PANEL",
+		0,
+		[ 0, 0 ],
+		"EAST",
+		[ "piece-25-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-26-panel",
+		"piece-8-wall",
+		"piece-22-roof",
+		[
+			[ 0, 12 ],
+			[ 6, 12 ]
+		]
+	],
+	[
+		"piece",
+		"piece-26",
+		"GABLE_PANEL",
+		0,
+		[ 0, 12 ],
+		"EAST",
+		[ "piece-26-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-27-panel",
+		"piece-9-wall",
+		"piece-21-roof",
+		[
+			[ 6, 0 ],
+			[ 12, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-27",
+		"GABLE_PANEL",
+		0,
+		[ 6, 0 ],
+		"EAST",
+		[ "piece-27-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-28-panel",
+		"piece-10-wall",
+		"piece-24-roof",
+		[
+			[ 6, 12 ],
+			[ 12, 12 ]
+		]
+	],
+	[
+		"piece",
+		"piece-28",
+		"GABLE_PANEL",
+		0,
+		[ 6, 12 ],
+		"EAST",
+		[ "piece-28-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-29-panel",
+		"piece-11-wall",
+		"piece-20-roof",
+		[
+			[ 12, 0 ],
+			[ 18, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-29",
+		"GABLE_PANEL",
+		0,
+		[ 12, 0 ],
+		"EAST",
+		[ "piece-29-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-30-panel",
+		"piece-12-wall",
+		"piece-23-roof",
+		[
+			[ 12, 12 ],
+			[ 18, 12 ]
+		]
+	],
+	[
+		"piece",
+		"piece-30",
+		"GABLE_PANEL",
+		0,
+		[ 12, 12 ],
+		"EAST",
+		[ "piece-30-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"foundation",
+		"piece-31-base",
+		[ 0, -3, 6, 3 ]
+	],
+	[
+		"deck",
+		"piece-31-deck",
+		0,
+		[ 0, -3, 6, 3 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-31",
+		"HALF_FOUNDATION",
+		0,
+		[ 0, -3 ],
+		"SOUTH",
+		[ "piece-31-base", "piece-31-deck" ],
+		"",
+		"countryside.honey.half_foundation"
+	],
+	[
+		"foundation",
+		"piece-32-base",
+		[ 6, -3, 6, 3 ]
+	],
+	[
+		"deck",
+		"piece-32-deck",
+		0,
+		[ 6, -3, 6, 3 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-32",
+		"HALF_FOUNDATION",
+		0,
+		[ 6, -3 ],
+		"SOUTH",
+		[ "piece-32-base", "piece-32-deck" ],
+		"",
+		"countryside.honey.half_foundation"
+	],
+	[
+		"rail",
+		"piece-33-rail",
+		0,
+		[
+			[ 6, -3 ],
+			[ 12, -3 ]
+		],
+		"piece-32-deck"
+	],
+	[
+		"piece",
+		"piece-33",
+		"RAIL",
+		0,
+		[ 6, -3 ],
+		"SOUTH",
+		[ "piece-33-rail" ],
+		"",
+		"countryside.honey.rail"
+	],
+	[
+		"foundation",
+		"piece-34-base",
+		[ 24, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-34-deck",
+		0,
+		[ 24, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-34",
+		"FOUNDATION",
+		0,
+		[ 24, 0 ],
+		"SOUTH",
+		[ "piece-34-base", "piece-34-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-35-base",
+		[ 30, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-35-deck",
+		0,
+		[ 30, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-35",
+		"FOUNDATION",
+		0,
+		[ 30, 0 ],
+		"SOUTH",
+		[ "piece-35-base", "piece-35-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-36-base",
+		[ 36, 0, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-36-deck",
+		0,
+		[ 36, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-36",
+		"FOUNDATION",
+		0,
+		[ 36, 0 ],
+		"SOUTH",
+		[ "piece-36-base", "piece-36-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-37-base",
+		[ 24, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-37-deck",
+		0,
+		[ 24, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-37",
+		"FOUNDATION",
+		0,
+		[ 24, 6 ],
+		"SOUTH",
+		[ "piece-37-base", "piece-37-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-38-base",
+		[ 30, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-38-deck",
+		0,
+		[ 30, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-38",
+		"FOUNDATION",
+		0,
+		[ 30, 6 ],
+		"SOUTH",
+		[ "piece-38-base", "piece-38-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-39-base",
+		[ 36, 6, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-39-deck",
+		0,
+		[ 36, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-39",
+		"FOUNDATION",
+		0,
+		[ 36, 6 ],
+		"SOUTH",
+		[ "piece-39-base", "piece-39-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-40-base",
+		[ 24, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-40-deck",
+		0,
+		[ 24, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-40",
+		"FOUNDATION",
+		0,
+		[ 24, 12 ],
+		"SOUTH",
+		[ "piece-40-base", "piece-40-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-41-base",
+		[ 30, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-41-deck",
+		0,
+		[ 30, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-41",
+		"FOUNDATION",
+		0,
+		[ 30, 12 ],
+		"SOUTH",
+		[ "piece-41-base", "piece-41-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-42-base",
+		[ 36, 12, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-42-deck",
+		0,
+		[ 36, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-42",
+		"FOUNDATION",
+		0,
+		[ 36, 12 ],
+		"SOUTH",
+		[ "piece-42-base", "piece-42-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-43-base",
+		[ 24, 18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-43-deck",
+		0,
+		[ 24, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-43",
+		"FOUNDATION",
+		0,
+		[ 24, 18 ],
+		"SOUTH",
+		[ "piece-43-base", "piece-43-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-44-base",
+		[ 30, 18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-44-deck",
+		0,
+		[ 30, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-44",
+		"FOUNDATION",
+		0,
+		[ 30, 18 ],
+		"SOUTH",
+		[ "piece-44-base", "piece-44-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"foundation",
+		"piece-45-base",
+		[ 36, 18, 6, 6 ]
+	],
+	[
+		"deck",
+		"piece-45-deck",
+		0,
+		[ 36, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-45",
+		"FOUNDATION",
+		0,
+		[ 36, 18 ],
+		"SOUTH",
+		[ "piece-45-base", "piece-45-deck" ],
+		"",
+		"countryside.honey.foundation"
+	],
+	[
+		"wall",
+		"piece-46-wall",
+		0,
+		[
+			[ 24, 0 ],
+			[ 30, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-46-opening", "piece-46-wall", 2, 2, 0, 2100, 0, "DOOR", "HINGE_LEFT", 1, true, false ],
+	[
+		"piece",
+		"piece-46",
+		"DOOR_WALL",
+		0,
+		[ 24, 0 ],
+		"SOUTH",
+		[ "piece-46-wall", "piece-46-opening" ],
+		"",
+		"countryside.honey.door_wall"
+	],
+	[
+		"wall",
+		"piece-47-wall",
+		0,
+		[
+			[ 24, 24 ],
+			[ 30, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-47",
+		"WALL",
+		0,
+		[ 24, 24 ],
+		"NORTH",
+		[ "piece-47-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-48-wall",
+		0,
+		[
+			[ 30, 0 ],
+			[ 36, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-48-opening", "piece-48-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-48",
+		"WINDOW_WALL",
+		0,
+		[ 30, 0 ],
+		"SOUTH",
+		[ "piece-48-wall", "piece-48-opening" ],
+		"",
+		"countryside.honey.window_wall"
+	],
+	[
+		"wall",
+		"piece-49-wall",
+		0,
+		[
+			[ 30, 24 ],
+			[ 36, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-49",
+		"WALL",
+		0,
+		[ 30, 24 ],
+		"NORTH",
+		[ "piece-49-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-50-wall",
+		0,
+		[
+			[ 36, 0 ],
+			[ 42, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-50",
+		"WALL",
+		0,
+		[ 36, 0 ],
+		"SOUTH",
+		[ "piece-50-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-51-wall",
+		0,
+		[
+			[ 36, 24 ],
+			[ 42, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-51",
+		"WALL",
+		0,
+		[ 36, 24 ],
+		"NORTH",
+		[ "piece-51-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-52-wall",
+		0,
+		[
+			[ 24, 0 ],
+			[ 24, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-52",
+		"WALL",
+		0,
+		[ 24, 0 ],
+		"EAST",
+		[ "piece-52-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-53-wall",
+		0,
+		[
+			[ 42, 0 ],
+			[ 42, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-53",
+		"WALL",
+		0,
+		[ 42, 0 ],
+		"WEST",
+		[ "piece-53-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-54-wall",
+		0,
+		[
+			[ 24, 6 ],
+			[ 24, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-54",
+		"WALL",
+		0,
+		[ 24, 6 ],
+		"EAST",
+		[ "piece-54-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-55-wall",
+		0,
+		[
+			[ 42, 6 ],
+			[ 42, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-55",
+		"WALL",
+		0,
+		[ 42, 6 ],
+		"WEST",
+		[ "piece-55-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-56-wall",
+		0,
+		[
+			[ 24, 12 ],
+			[ 24, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-56",
+		"WALL",
+		0,
+		[ 24, 12 ],
+		"EAST",
+		[ "piece-56-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-57-wall",
+		0,
+		[
+			[ 42, 12 ],
+			[ 42, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-57",
+		"WALL",
+		0,
+		[ 42, 12 ],
+		"WEST",
+		[ "piece-57-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-58-wall",
+		0,
+		[
+			[ 24, 18 ],
+			[ 24, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-58",
+		"WALL",
+		0,
+		[ 24, 18 ],
+		"EAST",
+		[ "piece-58-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-59-wall",
+		0,
+		[
+			[ 42, 18 ],
+			[ 42, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-59",
+		"WALL",
+		0,
+		[ 42, 18 ],
+		"WEST",
+		[ "piece-59-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[ "insert", "piece-60-frame", "piece-48-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-60",
+		"WINDOW",
+		0,
+		[ 30, 0 ],
+		"SOUTH",
+		[ "piece-60-frame" ],
+		"piece-48-opening",
+		"countryside.honey.window"
+	],
+	[
+		"piece",
+		"piece-61",
+		"DOOR",
+		0,
+		[ 24, 0 ],
+		"SOUTH",
+		[],
+		"piece-46-opening",
+		"countryside.honey.door"
+	],
+	[ "level", "level-1", 1 ],
+	[
+		"deck",
+		"piece-62-deck",
+		1,
+		[ 24, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-62",
+		"FLOOR",
+		1,
+		[ 24, 0 ],
+		"SOUTH",
+		[ "piece-62-deck" ],
+		"",
+		"countryside.honey.floor"
+	],
+	[
+		"deck",
+		"piece-63-deck",
+		1,
+		[ 36, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-63",
+		"FLOOR",
+		1,
+		[ 36, 0 ],
+		"SOUTH",
+		[ "piece-63-deck" ],
+		"",
+		"countryside.honey.floor"
+	],
+	[
+		"deck",
+		"piece-64-deck",
+		1,
+		[ 30, 0, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-64",
+		"FLOOR",
+		1,
+		[ 30, 0 ],
+		"SOUTH",
+		[ "piece-64-deck" ],
+		"",
+		"countryside.honey.floor"
+	],
+	[
+		"deck",
+		"piece-65-deck",
+		1,
+		[ 24, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-65",
+		"FLOOR",
+		1,
+		[ 24, 6 ],
+		"SOUTH",
+		[ "piece-65-deck" ],
+		"",
+		"countryside.honey.floor"
+	],
+	[
+		"deck",
+		"piece-66-deck",
+		1,
+		[ 36, 6, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-66",
+		"FLOOR",
+		1,
+		[ 36, 6 ],
+		"SOUTH",
+		[ "piece-66-deck" ],
+		"",
+		"countryside.honey.floor"
+	],
+	[
+		"deck",
+		"piece-67-deck",
+		1,
+		[ 30, 6, 3, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-67",
+		"HALF_FLOOR",
+		1,
+		[ 30, 6 ],
+		"EAST",
+		[ "piece-67-deck" ],
+		"",
+		"countryside.honey.half_floor"
+	],
+	[
+		"deck",
+		"piece-68-deck",
+		1,
+		[ 24, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-68",
+		"FLOOR",
+		1,
+		[ 24, 12 ],
+		"EAST",
+		[ "piece-68-deck" ],
+		"",
+		"countryside.honey.floor"
+	],
+	[
+		"deck",
+		"piece-69-deck",
+		1,
+		[ 36, 12, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-69",
+		"FLOOR",
+		1,
+		[ 36, 12 ],
+		"EAST",
+		[ "piece-69-deck" ],
+		"",
+		"countryside.honey.floor"
+	],
+	[
+		"deck",
+		"piece-70-deck",
+		1,
+		[ 30, 12, 3, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-70",
+		"HALF_FLOOR",
+		1,
+		[ 30, 12 ],
+		"EAST",
+		[ "piece-70-deck" ],
+		"",
+		"countryside.honey.half_floor"
+	],
+	[
+		"deck",
+		"piece-71-deck",
+		1,
+		[ 24, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-71",
+		"FLOOR",
+		1,
+		[ 24, 18 ],
+		"EAST",
+		[ "piece-71-deck" ],
+		"",
+		"countryside.honey.floor"
+	],
+	[
+		"deck",
+		"piece-72-deck",
+		1,
+		[ 36, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-72",
+		"FLOOR",
+		1,
+		[ 36, 18 ],
+		"EAST",
+		[ "piece-72-deck" ],
+		"",
+		"countryside.honey.floor"
+	],
+	[
+		"deck",
+		"piece-73-deck",
+		1,
+		[ 30, 18, 6, 6 ],
+		"ROOM"
+	],
+	[
+		"piece",
+		"piece-73",
+		"FLOOR",
+		1,
+		[ 30, 18 ],
+		"EAST",
+		[ "piece-73-deck" ],
+		"",
+		"countryside.honey.floor"
+	],
+	[
+		"stair",
+		"piece-74-stair",
+		0,
+		[ 30, 6 ],
+		"SOUTH",
+		3,
+		17,
+		281,
+		"STRAIGHT",
+		8,
+		true,
+		"STRAIGHT"
+	],
+	[
+		"piece",
+		"piece-74",
+		"STRAIGHT",
+		0,
+		[ 30, 6 ],
+		"SOUTH",
+		[ "piece-74-stair" ],
+		"",
+		"countryside.honey.straight"
+	],
+	[
+		"wall",
+		"piece-75-wall",
+		1,
+		[
+			[ 24, 0 ],
+			[ 30, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-75-opening", "piece-75-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-75",
+		"WINDOW_WALL",
+		1,
+		[ 24, 0 ],
+		"SOUTH",
+		[ "piece-75-wall", "piece-75-opening" ],
+		"",
+		"countryside.honey.window_wall"
+	],
+	[ "insert", "piece-76-frame", "piece-75-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-76",
+		"WINDOW",
+		1,
+		[ 24, 0 ],
+		"SOUTH",
+		[ "piece-76-frame" ],
+		"piece-75-opening",
+		"countryside.honey.window"
+	],
+	[
+		"wall",
+		"piece-77-wall",
+		1,
+		[
+			[ 24, 24 ],
+			[ 30, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-77",
+		"WALL",
+		1,
+		[ 24, 24 ],
+		"NORTH",
+		[ "piece-77-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-78-wall",
+		1,
+		[
+			[ 30, 0 ],
+			[ 36, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-78",
+		"WALL",
+		1,
+		[ 30, 0 ],
+		"SOUTH",
+		[ "piece-78-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-79-wall",
+		1,
+		[
+			[ 30, 24 ],
+			[ 36, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-79",
+		"WALL",
+		1,
+		[ 30, 24 ],
+		"NORTH",
+		[ "piece-79-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-80-wall",
+		1,
+		[
+			[ 36, 0 ],
+			[ 42, 0 ]
+		],
+		true,
+		0,
+		0
+	],
+	[ "opening", "piece-80-opening", "piece-80-wall", 2, 2, 780, 1790, 0, "WINDOW", "NONE", 1, true, false ],
+	[
+		"piece",
+		"piece-80",
+		"WINDOW_WALL",
+		1,
+		[ 36, 0 ],
+		"SOUTH",
+		[ "piece-80-wall", "piece-80-opening" ],
+		"",
+		"countryside.honey.window_wall"
+	],
+	[ "insert", "piece-81-frame", "piece-80-opening", "kenney-window" ],
+	[
+		"piece",
+		"piece-81",
+		"WINDOW",
+		1,
+		[ 36, 0 ],
+		"SOUTH",
+		[ "piece-81-frame" ],
+		"piece-80-opening",
+		"countryside.honey.window"
+	],
+	[
+		"wall",
+		"piece-82-wall",
+		1,
+		[
+			[ 36, 24 ],
+			[ 42, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-82",
+		"WALL",
+		1,
+		[ 36, 24 ],
+		"NORTH",
+		[ "piece-82-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-83-wall",
+		1,
+		[
+			[ 24, 0 ],
+			[ 24, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-83",
+		"WALL",
+		1,
+		[ 24, 0 ],
+		"EAST",
+		[ "piece-83-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-84-wall",
+		1,
+		[
+			[ 42, 0 ],
+			[ 42, 6 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-84",
+		"WALL",
+		1,
+		[ 42, 0 ],
+		"WEST",
+		[ "piece-84-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-85-wall",
+		1,
+		[
+			[ 24, 6 ],
+			[ 24, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-85",
+		"WALL",
+		1,
+		[ 24, 6 ],
+		"EAST",
+		[ "piece-85-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-86-wall",
+		1,
+		[
+			[ 42, 6 ],
+			[ 42, 12 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-86",
+		"WALL",
+		1,
+		[ 42, 6 ],
+		"WEST",
+		[ "piece-86-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-87-wall",
+		1,
+		[
+			[ 24, 12 ],
+			[ 24, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-87",
+		"WALL",
+		1,
+		[ 24, 12 ],
+		"EAST",
+		[ "piece-87-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-88-wall",
+		1,
+		[
+			[ 42, 12 ],
+			[ 42, 18 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-88",
+		"WALL",
+		1,
+		[ 42, 12 ],
+		"WEST",
+		[ "piece-88-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-89-wall",
+		1,
+		[
+			[ 24, 18 ],
+			[ 24, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-89",
+		"WALL",
+		1,
+		[ 24, 18 ],
+		"EAST",
+		[ "piece-89-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"wall",
+		"piece-90-wall",
+		1,
+		[
+			[ 42, 18 ],
+			[ 42, 24 ]
+		],
+		true,
+		0,
+		0
+	],
+	[
+		"piece",
+		"piece-90",
+		"WALL",
+		1,
+		[ 42, 18 ],
+		"WEST",
+		[ "piece-90-wall" ],
+		"",
+		"countryside.honey.wall"
+	],
+	[
+		"roof",
+		"piece-91-roof",
+		1,
+		[ 24, 0, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-91",
+		"SHED",
+		1,
+		[ 24, 0 ],
+		"EAST",
+		[ "piece-91-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-92-roof",
+		1,
+		[ 36, 0, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-92",
+		"SHED",
+		1,
+		[ 36, 0 ],
+		"WEST",
+		[ "piece-92-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-93-roof",
+		1,
+		[ 30, 0, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-93",
+		"RIDGE",
+		1,
+		[ 30, 0 ],
+		"EAST",
+		[ "piece-93-roof" ],
+		"",
+		"countryside.honey.ridge"
+	],
+	[
+		"roof",
+		"piece-94-roof",
+		1,
+		[ 24, 6, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-94",
+		"SHED",
+		1,
+		[ 24, 6 ],
+		"EAST",
+		[ "piece-94-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-95-roof",
+		1,
+		[ 36, 6, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-95",
+		"SHED",
+		1,
+		[ 36, 6 ],
+		"WEST",
+		[ "piece-95-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-96-roof",
+		1,
+		[ 30, 6, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-96",
+		"RIDGE",
+		1,
+		[ 30, 6 ],
+		"EAST",
+		[ "piece-96-roof" ],
+		"",
+		"countryside.honey.ridge"
+	],
+	[
+		"roof",
+		"piece-97-roof",
+		1,
+		[ 24, 12, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-97",
+		"SHED",
+		1,
+		[ 24, 12 ],
+		"EAST",
+		[ "piece-97-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-98-roof",
+		1,
+		[ 36, 12, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-98",
+		"SHED",
+		1,
+		[ 36, 12 ],
+		"WEST",
+		[ "piece-98-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-99-roof",
+		1,
+		[ 30, 12, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-99",
+		"RIDGE",
+		1,
+		[ 30, 12 ],
+		"EAST",
+		[ "piece-99-roof" ],
+		"",
+		"countryside.honey.ridge"
+	],
+	[
+		"roof",
+		"piece-100-roof",
+		1,
+		[ 24, 18, 6, 6 ],
+		"SHED",
+		"EAST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-100",
+		"SHED",
+		1,
+		[ 24, 18 ],
+		"EAST",
+		[ "piece-100-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-101-roof",
+		1,
+		[ 36, 18, 6, 6 ],
+		"SHED",
+		"WEST",
+		1100,
+		0,
+		180,
+		0
+	],
+	[
+		"piece",
+		"piece-101",
+		"SHED",
+		1,
+		[ 36, 18 ],
+		"WEST",
+		[ "piece-101-roof" ],
+		"",
+		"countryside.honey.shed"
+	],
+	[
+		"roof",
+		"piece-102-roof",
+		1,
+		[ 30, 18, 6, 6 ],
+		"GABLE",
+		"EAST",
+		550,
+		0,
+		180,
+		1100
+	],
+	[
+		"piece",
+		"piece-102",
+		"RIDGE",
+		1,
+		[ 30, 18 ],
+		"EAST",
+		[ "piece-102-roof" ],
+		"",
+		"countryside.honey.ridge"
+	],
+	[
+		"gable-panel",
+		"piece-103-panel",
+		"piece-75-wall",
+		"piece-91-roof",
+		[
+			[ 24, 0 ],
+			[ 30, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-103",
+		"GABLE_PANEL",
+		1,
+		[ 24, 0 ],
+		"EAST",
+		[ "piece-103-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-104-panel",
+		"piece-77-wall",
+		"piece-100-roof",
+		[
+			[ 24, 24 ],
+			[ 30, 24 ]
+		]
+	],
+	[
+		"piece",
+		"piece-104",
+		"GABLE_PANEL",
+		1,
+		[ 24, 24 ],
+		"EAST",
+		[ "piece-104-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-105-panel",
+		"piece-78-wall",
+		"piece-93-roof",
+		[
+			[ 30, 0 ],
+			[ 36, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-105",
+		"GABLE_PANEL",
+		1,
+		[ 30, 0 ],
+		"EAST",
+		[ "piece-105-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-106-panel",
+		"piece-79-wall",
+		"piece-102-roof",
+		[
+			[ 30, 24 ],
+			[ 36, 24 ]
+		]
+	],
+	[
+		"piece",
+		"piece-106",
+		"GABLE_PANEL",
+		1,
+		[ 30, 24 ],
+		"EAST",
+		[ "piece-106-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-107-panel",
+		"piece-80-wall",
+		"piece-92-roof",
+		[
+			[ 36, 0 ],
+			[ 42, 0 ]
+		]
+	],
+	[
+		"piece",
+		"piece-107",
+		"GABLE_PANEL",
+		1,
+		[ 36, 0 ],
+		"EAST",
+		[ "piece-107-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	],
+	[
+		"gable-panel",
+		"piece-108-panel",
+		"piece-82-wall",
+		"piece-101-roof",
+		[
+			[ 36, 24 ],
+			[ 42, 24 ]
+		]
+	],
+	[
+		"piece",
+		"piece-108",
+		"GABLE_PANEL",
+		1,
+		[ 36, 24 ],
+		"EAST",
+		[ "piece-108-panel" ],
+		"",
+		"countryside.honey.gable_panel"
+	]
+],
+"paint": [],
+"graphics": []
+}

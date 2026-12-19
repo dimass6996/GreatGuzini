@@ -1,0 +1,48 @@
+{
+  "woodVariants": [
+    {
+      "id": "countryside.wood.natural",
+      "label": "Natural ash",
+      "timber": "d2b392",
+      "frame": "B58A61",
+      "trim": "C89F75",
+      "deck": "A77952",
+      "ceiling": "EAD1AD",
+      "end": "A87354"
+    },
+    {
+      "id": "countryside.wood.honey",
+      "label": "Honey pine",
+      "timber": "d8a571",
+      "frame": "986743",
+      "trim": "B98555",
+      "deck": "A57752",
+      "ceiling": "E4BB8B",
+      "end": "81583D"
+    },
+    {
+      "id": "countryside.wood.dark",
+      "label": "Dark walnut",
+      "timber": "9d7357",
+      "frame": "70503B",
+      "trim": "8A6048",
+      "deck": "80624B",
+      "ceiling": "C4A88B",
+      "end": "654736"
+    }
+  ],
+  "stone": {
+    "tint": "a9a69a",
+    "source": "game/assets/unpacked/Stylized Nature MegaKit[Standard] (1)-298f6732b872e4cf/Textures/Rocks_Diffuse.png"
+  },
+  "roof": {
+    "tint": "7b504a",
+    "source": "game/assets/unpacked/kenney_city-kit-industrial_2.0-5b381164e5760f38/Models/GLB format/Textures/colormap.png"
+  },
+  "plaster": {
+    "tint": "e5d8c1"
+  },
+  "sourcePalette": "game/assets/unpacked/KayKit_Furniture_Bits_1.0_FREE-e6d75f34c5545486/KayKit_Furniture_Bits_1.0_FREE/Assets/texture/furniturebits_texture.png",
+  "sourceFibers": "game/assets/unpacked/Stylized Nature MegaKit[Standard] (1)-298f6732b872e4cf/Textures/Bark_NormalTree.png",
+  "sourceLicenses": "CC0 1.0"
+}

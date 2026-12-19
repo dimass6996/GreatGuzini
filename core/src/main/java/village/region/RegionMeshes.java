@@ -22,6 +22,7 @@ final class RegionMeshes {
     static final long LANDSCAPE = COLORED | Usage.TextureCoordinates;
     static final long SOLID = Usage.Position | Usage.Normal;
     private static final int TILE = 28;
+    static int auditTileMetres() { return TILE * RegionGround.STEP; }
     private static final Color WATER_EDGE = RegionGround.linear("66aeb1");
     private static final Color WATER_DEEP = RegionGround.linear("377a98");
     private static final Color FOAM = RegionGround.linear("d0eced");

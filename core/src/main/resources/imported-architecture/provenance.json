@@ -1,0 +1,1136 @@
+{
+  "timber-wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber.glb"
+    ],
+    "operation": "Repeat and fit full height source wall; painted UVs and vertex colors retained",
+    "triangles": 28056,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.15,
+        0.0
+      ],
+      [
+        1.5,
+        0.15,
+        2.75
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "timber-narrow_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber.glb"
+    ],
+    "operation": "Repeat and fit full height source wall; painted UVs and vertex colors retained",
+    "triangles": 18704,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.15,
+        0.0
+      ],
+      [
+        0.75,
+        0.15,
+        2.75
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "timber-half_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber.glb"
+    ],
+    "operation": "Repeat and fit full height source wall; painted UVs and vertex colors retained",
+    "triangles": 28056,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.15,
+        0.0
+      ],
+      [
+        1.5,
+        0.15,
+        1.5
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "timber-small_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber.glb"
+    ],
+    "operation": "Repeat and fit full height source wall; painted UVs and vertex colors retained",
+    "triangles": 18704,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.15,
+        0.0
+      ],
+      [
+        0.75,
+        0.15,
+        1.5
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "timber-window_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber_window_open.glb",
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber.glb"
+    ],
+    "operation": "Preserve authored aperture and reveals; fit jamb/sill/head intervals and join donor wall wings",
+    "triangles": 27824,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.15,
+        0.0
+      ],
+      [
+        1.5,
+        0.15,
+        2.75
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "timber-door_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber_doorway.glb",
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber.glb"
+    ],
+    "operation": "Preserve authored aperture and reveals; fit jamb/sill/head intervals and join donor wall wings",
+    "triangles": 26256,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.15,
+        0.0
+      ],
+      [
+        1.5,
+        0.15,
+        2.75
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "timber-narrow_door_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber_doorway.glb"
+    ],
+    "operation": "Preserve authored aperture and reveals; fit jamb/sill/head intervals and join donor wall wings",
+    "triangles": 7552,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.15,
+        0.0
+      ],
+      [
+        0.75,
+        0.15,
+        2.75
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "timber-window": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber_window.glb"
+    ],
+    "operation": "Extract the original painted frame, glazing and lead lattice by material and source aperture bounds",
+    "triangles": 1592,
+    "boundsBlender": [
+      [
+        -0.507,
+        -0.052,
+        0.0
+      ],
+      [
+        0.507,
+        0.056,
+        1.832
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_glass",
+      "town_wall_out_painted_wood",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "timber-infill": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber.glb"
+    ],
+    "operation": "Trim an authored timber or masonry wall to the matching roof diagonal",
+    "triangles": 4844,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.15,
+        0.0
+      ],
+      [
+        0.5,
+        0.15,
+        1.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "timber-infill-flat": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber.glb"
+    ],
+    "operation": "Unit authored wall for the constant-height region of the separately placed panel",
+    "triangles": 9352,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.15,
+        0.0
+      ],
+      [
+        0.5,
+        0.15,
+        1.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "brick-wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick.glb"
+    ],
+    "operation": "Repeat and fit full height source wall; painted UVs and vertex colors retained",
+    "triangles": 31128,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.15,
+        0.0
+      ],
+      [
+        1.5,
+        0.15,
+        2.75
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "brick-narrow_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick.glb"
+    ],
+    "operation": "Repeat and fit full height source wall; painted UVs and vertex colors retained",
+    "triangles": 20752,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.15,
+        0.0
+      ],
+      [
+        0.75,
+        0.15,
+        2.75
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "brick-half_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick.glb"
+    ],
+    "operation": "Repeat and fit full height source wall; painted UVs and vertex colors retained",
+    "triangles": 31128,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.15,
+        0.0
+      ],
+      [
+        1.5,
+        0.15,
+        1.5
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "brick-small_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick.glb"
+    ],
+    "operation": "Repeat and fit full height source wall; painted UVs and vertex colors retained",
+    "triangles": 20752,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.15,
+        0.0
+      ],
+      [
+        0.75,
+        0.15,
+        1.5
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "brick-window_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick_window_open.glb",
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick.glb"
+    ],
+    "operation": "Preserve authored aperture and reveals; fit jamb/sill/head intervals and join donor wall wings",
+    "triangles": 30392,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.15,
+        0.0
+      ],
+      [
+        1.5,
+        0.15,
+        2.75
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "brick-door_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick_doorway.glb",
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick.glb"
+    ],
+    "operation": "Preserve authored aperture and reveals; fit jamb/sill/head intervals and join donor wall wings",
+    "triangles": 28564,
+    "boundsBlender": [
+      [
+        -1.5,
+        -0.15,
+        0.0
+      ],
+      [
+        1.5,
+        0.15,
+        2.75
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "brick-narrow_door_wall": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick_doorway.glb"
+    ],
+    "operation": "Preserve authored aperture and reveals; fit jamb/sill/head intervals and join donor wall wings",
+    "triangles": 7812,
+    "boundsBlender": [
+      [
+        -0.75,
+        -0.15,
+        0.0
+      ],
+      [
+        0.75,
+        0.15,
+        2.75
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "brick-window": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick_window.glb"
+    ],
+    "operation": "Extract the original painted frame, glazing and lead lattice by material and source aperture bounds",
+    "triangles": 1590,
+    "boundsBlender": [
+      [
+        -0.507,
+        -0.052,
+        0.0
+      ],
+      [
+        0.507,
+        0.056,
+        1.832
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_glass",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_painted_wood",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "brick-infill": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick.glb"
+    ],
+    "operation": "Trim an authored timber or masonry wall to the matching roof diagonal",
+    "triangles": 5414,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.15,
+        0.0
+      ],
+      [
+        0.5,
+        0.15,
+        1.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "brick-infill-flat": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick.glb"
+    ],
+    "operation": "Unit authored wall for the constant-height region of the separately placed panel",
+    "triangles": 10376,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.15,
+        0.0
+      ],
+      [
+        0.5,
+        0.15,
+        1.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "plinth": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/floor_foundation_stone.glb"
+    ],
+    "operation": "Fit donor to the module montage axes, retaining the source art and UVs",
+    "triangles": 5376,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -1.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas"
+    ]
+  },
+  "planks": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/floor_in_planks_light.glb"
+    ],
+    "operation": "Fit donor to the module montage axes, retaining the source art and UVs",
+    "triangles": 6076,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.25
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_floor_in_joint"
+    ]
+  },
+  "parquet": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/floor_in_parquet.glb"
+    ],
+    "operation": "Fit donor to the module montage axes, retaining the source art and UVs",
+    "triangles": 6192,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.25
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_floor_in_joint"
+    ]
+  },
+  "clay": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/roof_clay.glb"
+    ],
+    "operation": "Fit donor to the module montage axes, retaining the source art and UVs",
+    "triangles": 7684,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.20562
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_roof_joint"
+    ]
+  },
+  "slate": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/roof_slate.glb"
+    ],
+    "operation": "Fit donor to the module montage axes, retaining the source art and UVs",
+    "triangles": 6243,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.14687
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_roof_joint"
+    ]
+  },
+  "clay-cap": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/roof_ridge_clay.glb"
+    ],
+    "operation": "Fit donor to the module montage axes, retaining the source art and UVs",
+    "triangles": 2384,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.15365,
+        0.03125
+      ],
+      [
+        0.5,
+        0.15365,
+        0.1849
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas"
+    ]
+  },
+  "slate-cap": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/roof_ridge_slate.glb"
+    ],
+    "operation": "Fit donor to the module montage axes, retaining the source art and UVs",
+    "triangles": 2384,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.15365,
+        0.03125
+      ],
+      [
+        0.5,
+        0.15365,
+        0.1849
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas"
+    ]
+  },
+  "door": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/door_round.glb"
+    ],
+    "operation": "Fit donor to the module montage axes, retaining the source art and UVs",
+    "triangles": 24248,
+    "boundsBlender": [
+      [
+        0.0,
+        -0.021,
+        0.0
+      ],
+      [
+        0.969,
+        0.021,
+        2.49
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas"
+    ]
+  },
+  "rail": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/prop_fence_rail.glb"
+    ],
+    "operation": "Fit donor to the module montage axes, retaining the source art and UVs",
+    "triangles": 2280,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.048,
+        0.0
+      ],
+      [
+        0.5,
+        0.048,
+        1.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas"
+    ]
+  },
+  "column": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/post_timber.glb"
+    ],
+    "operation": "Fit donor to the module montage axes, retaining the source art and UVs",
+    "triangles": 4236,
+    "boundsBlender": [
+      [
+        -0.12,
+        -0.12,
+        0.0
+      ],
+      [
+        0.12,
+        0.12,
+        1.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas"
+    ]
+  },
+  "flat": {
+    "sources": [
+      "kenney_building-kit/Models/GLB format/roof-flat-patch-large.glb"
+    ],
+    "operation": "Fit the original flat panel to the standard tile",
+    "triangles": 44,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.25
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "colormap"
+    ]
+  },
+  "roof-liner": {
+    "sources": [
+      "Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Floor_WoodLight.gltf"
+    ],
+    "operation": "Reuse authored boards for the weatherproof underside of a sloped roof",
+    "triangles": 32,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.015
+      ],
+      [
+        0.5,
+        0.5,
+        -0.0
+      ]
+    ],
+    "materials": [
+      "MI_WoodTrim"
+    ]
+  },
+  "corner-wood": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/post_timber.glb"
+    ],
+    "operation": "Fit the original timber post to a validated exterior corner seat",
+    "triangles": 4236,
+    "boundsBlender": [
+      [
+        -0.15,
+        -0.15,
+        0.0
+      ],
+      [
+        0.15,
+        0.15,
+        1.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas"
+    ]
+  },
+  "corner-stone": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/post_pillar_stone.glb"
+    ],
+    "operation": "Fit the original cut-stone post to a validated exterior corner seat",
+    "triangles": 5028,
+    "boundsBlender": [
+      [
+        -0.15,
+        -0.15,
+        0.0
+      ],
+      [
+        0.15,
+        0.15,
+        1.0
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_structure_joint"
+    ]
+  },
+  "stair-tread": {
+    "sources": [
+      "Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Stair_Interior_Solid.gltf"
+    ],
+    "operation": "Extract the original straight timber tread; attach each reused tread to an existing Core step",
+    "triangles": 12,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -1.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "materials": [
+      "MI_WoodTrim"
+    ]
+  },
+  "original-timber": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_timber_window.glb"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 10172,
+    "boundsBlender": [
+      [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.25,
+        1.5
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_glass",
+      "town_wall_out_painted_wood",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "original-brick": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/wall_out_brick_doorway.glb"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 7812,
+    "boundsBlender": [
+      [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.25,
+        1.5
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_wall_out_lime_mortar",
+      "town_wall_out_smooth_plaster"
+    ]
+  },
+  "original-seahill-roof": {
+    "sources": [
+      "Seahill_Towns_Complete_v1.1.0/Seahill_Towns_Complete/Models/GLB/roof_clay.glb"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 9712,
+    "boundsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.875
+      ],
+      [
+        0.5,
+        0.75,
+        0.5625
+      ]
+    ],
+    "materials": [
+      "town_SculptAtlas",
+      "town_roof_joint"
+    ]
+  },
+  "original-quaternius": {
+    "sources": [
+      "Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Flat.gltf"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 96,
+    "boundsBlender": [
+      [
+        -1.0,
+        -0.09245,
+        0.0
+      ],
+      [
+        1.0,
+        0.31404,
+        3.12269
+      ]
+    ],
+    "materials": [
+      "MI_Brick",
+      "MI_Plaster",
+      "MI_WoodTrim"
+    ]
+  },
+  "original-quaternius-stair": {
+    "sources": [
+      "Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Stair_Interior_Solid.gltf"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 306,
+    "boundsBlender": [
+      [
+        -0.8844,
+        -0.35784,
+        -0.01815
+      ],
+      [
+        0.8844,
+        4.35183,
+        3.02782
+      ]
+    ],
+    "materials": [
+      "MI_WoodTrim"
+    ]
+  },
+  "original-kenney": {
+    "sources": [
+      "kenney_building-kit/Models/GLB format/wall-window-square-detailed.glb"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 130,
+    "boundsBlender": [
+      [
+        -0.1,
+        -1.0,
+        0.0
+      ],
+      [
+        0.1,
+        1.0,
+        2.4
+      ]
+    ],
+    "materials": [
+      "colormap",
+      "glass"
+    ]
+  },
+  "quaternius-wall": {
+    "sources": [
+      "Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Straight.gltf"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 86,
+    "boundsBlender": [
+      [
+        -1.0,
+        -0.09245,
+        -0.0021
+      ],
+      [
+        1.0,
+        0.31404,
+        3.12269
+      ]
+    ],
+    "materials": [
+      "MI_Plaster",
+      "MI_WoodTrim"
+    ]
+  },
+  "quaternius-doorway": {
+    "sources": [
+      "Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Door_Flat.gltf"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 92,
+    "boundsBlender": [
+      [
+        -1.0,
+        -0.09245,
+        0.0
+      ],
+      [
+        1.0,
+        0.31404,
+        3.12269
+      ]
+    ],
+    "materials": [
+      "MI_Plaster",
+      "MI_RockTrim",
+      "MI_WoodTrim"
+    ]
+  },
+  "quaternius-clay": {
+    "sources": [
+      "Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTile_2x1.gltf"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 612,
+    "boundsBlender": [
+      [
+        -1.64851,
+        -1.48327,
+        -0.34156
+      ],
+      [
+        1.64851,
+        0.46891,
+        2.31731
+      ]
+    ],
+    "materials": [
+      "MI_RoundTiles",
+      "MI_WoodTrim"
+    ]
+  },
+  "quaternius-floor": {
+    "sources": [
+      "Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Floor_WoodLight.gltf"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 32,
+    "boundsBlender": [
+      [
+        -1.0,
+        -1.0,
+        -0.01
+      ],
+      [
+        1.0,
+        1.0,
+        0.01
+      ]
+    ],
+    "materials": [
+      "MI_WoodTrim"
+    ]
+  },
+  "kenney-wall": {
+    "sources": [
+      "kenney_building-kit/Models/GLB format/wall.glb"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 10,
+    "boundsBlender": [
+      [
+        -0.05,
+        -1.0,
+        0.0
+      ],
+      [
+        0.05,
+        1.0,
+        2.4
+      ]
+    ],
+    "materials": [
+      "colormap"
+    ]
+  },
+  "kenney-doorway": {
+    "sources": [
+      "kenney_building-kit/Models/GLB format/wall-doorway-square.glb"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 64,
+    "boundsBlender": [
+      [
+        -0.1,
+        -1.0,
+        -0.0
+      ],
+      [
+        0.1,
+        1.0,
+        2.4
+      ]
+    ],
+    "materials": [
+      "colormap"
+    ]
+  },
+  "kenney-floor": {
+    "sources": [
+      "kenney_building-kit/Models/GLB format/floor.glb"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 12,
+    "boundsBlender": [
+      [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.1
+      ]
+    ],
+    "materials": [
+      "colormap"
+    ]
+  },
+  "kenney-roof": {
+    "sources": [
+      "kenney_building-kit/Models/GLB format/roof-flat-square.glb"
+    ],
+    "operation": "Original donor in meter scale and orientation; inspection specimen",
+    "triangles": 84,
+    "boundsBlender": [
+      [
+        -1.19726,
+        -1.19726,
+        0.0
+      ],
+      [
+        1.19726,
+        1.19726,
+        0.4
+      ]
+    ],
+    "materials": [
+      "colormap"
+    ]
+  }
+}

@@ -1,0 +1,766 @@
+[
+  {
+    "id": "classic.window",
+    "target": "window",
+    "model": "classic.window.glb",
+    "fit": [
+      1,
+      1.79,
+      0.3
+    ],
+    "triangles": 244,
+    "collection": "classic",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "sill.001",
+      "frame",
+      "glass"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "classic.panorama",
+    "target": "panorama",
+    "model": "classic.panorama.glb",
+    "fit": [
+      2,
+      2.2,
+      0.3
+    ],
+    "triangles": 332,
+    "collection": "classic",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "sill.001",
+      "frame",
+      "glass"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "classic.door",
+    "target": "door",
+    "model": "classic.door.glb",
+    "fit": [
+      1,
+      2.1,
+      0.3
+    ],
+    "triangles": 304,
+    "collection": "classic",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead",
+      "leaf",
+      "metal.001",
+      "frame",
+      "sill"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorway.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "left"
+  },
+  {
+    "id": "classic.door-right",
+    "target": "door",
+    "model": "classic.door-right.glb",
+    "fit": [
+      1,
+      2.1,
+      0.3
+    ],
+    "triangles": 304,
+    "collection": "classic",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead",
+      "leaf",
+      "metal.001",
+      "frame",
+      "sill"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorway.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "right"
+  },
+  {
+    "id": "classic.window-partition",
+    "target": "window",
+    "model": "classic.window-partition.glb",
+    "fit": [
+      1,
+      1.79,
+      0.1
+    ],
+    "triangles": 244,
+    "collection": "classic",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "sill.001",
+      "frame",
+      "glass"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "classic.panorama-partition",
+    "target": "panorama",
+    "model": "classic.panorama-partition.glb",
+    "fit": [
+      2,
+      2.2,
+      0.1
+    ],
+    "triangles": 332,
+    "collection": "classic",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "sill.001",
+      "frame",
+      "glass"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "classic.door-partition",
+    "target": "door",
+    "model": "classic.door-partition.glb",
+    "fit": [
+      1,
+      2.1,
+      0.1
+    ],
+    "triangles": 304,
+    "collection": "classic",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead",
+      "leaf",
+      "metal.001",
+      "frame",
+      "sill"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorway.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "left"
+  },
+  {
+    "id": "classic.door-partition-right",
+    "target": "door",
+    "model": "classic.door-partition-right.glb",
+    "fit": [
+      1,
+      2.1,
+      0.1
+    ],
+    "triangles": 304,
+    "collection": "classic",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead",
+      "leaf",
+      "metal.001",
+      "frame",
+      "sill"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorway.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "right"
+  },
+  {
+    "id": "classic.gate",
+    "target": "garage",
+    "model": "classic.gate.glb",
+    "fit": [
+      3,
+      2.5,
+      0.3
+    ],
+    "triangles": 296,
+    "collection": "classic",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead",
+      "frame",
+      "metal",
+      "leaf",
+      "sill"
+    ],
+    "source": "tools/assets/architecture_collections.py",
+    "license": "VILLAGE original / approved project asset"
+  },
+  {
+    "id": "classic.column",
+    "target": "column",
+    "model": "classic.column.glb",
+    "fit": [
+      0.24,
+      2.75,
+      0.24
+    ],
+    "triangles": 68,
+    "collection": "classic",
+    "slots": [
+      "trim",
+      "trim.001",
+      "sill"
+    ],
+    "source": "game/assets/unpacked/KayKit_Restaurant_Bits_1.0_FREE-75f75f0a1ae569f3/KayKit_Restaurant_Bits_1.0_FREE/Assets/gltf/pillar_A.gltf",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "classic.low-column",
+    "target": "column",
+    "model": "classic.low-column.glb",
+    "fit": [
+      0.24,
+      1.5,
+      0.24
+    ],
+    "triangles": 68,
+    "collection": "classic",
+    "slots": [
+      "trim",
+      "trim.001",
+      "sill"
+    ],
+    "source": "game/assets/unpacked/KayKit_Restaurant_Bits_1.0_FREE-75f75f0a1ae569f3/KayKit_Restaurant_Bits_1.0_FREE/Assets/gltf/pillar_A.gltf",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "modern.window",
+    "target": "window",
+    "model": "modern.window.glb",
+    "fit": [
+      1,
+      1.79,
+      0.3
+    ],
+    "triangles": 148,
+    "collection": "modern",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "glass",
+      "frame"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindow.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "modern.panorama",
+    "target": "panorama",
+    "model": "modern.panorama.glb",
+    "fit": [
+      2,
+      2.2,
+      0.3
+    ],
+    "triangles": 192,
+    "collection": "modern",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "glass",
+      "frame"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindow.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "modern.door",
+    "target": "door",
+    "model": "modern.door.glb",
+    "fit": [
+      1,
+      2.1,
+      0.3
+    ],
+    "triangles": 244,
+    "collection": "modern",
+    "slots": [
+      "leaf",
+      "metal.001",
+      "door-glass",
+      "frame",
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorwayFront.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "left"
+  },
+  {
+    "id": "modern.door-right",
+    "target": "door",
+    "model": "modern.door-right.glb",
+    "fit": [
+      1,
+      2.1,
+      0.3
+    ],
+    "triangles": 244,
+    "collection": "modern",
+    "slots": [
+      "leaf",
+      "metal.001",
+      "door-glass",
+      "frame",
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorwayFront.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "right"
+  },
+  {
+    "id": "modern.window-partition",
+    "target": "window",
+    "model": "modern.window-partition.glb",
+    "fit": [
+      1,
+      1.79,
+      0.1
+    ],
+    "triangles": 148,
+    "collection": "modern",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "glass",
+      "frame"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindow.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "modern.panorama-partition",
+    "target": "panorama",
+    "model": "modern.panorama-partition.glb",
+    "fit": [
+      2,
+      2.2,
+      0.1
+    ],
+    "triangles": 192,
+    "collection": "modern",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "glass",
+      "frame"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindow.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "modern.door-partition",
+    "target": "door",
+    "model": "modern.door-partition.glb",
+    "fit": [
+      1,
+      2.1,
+      0.1
+    ],
+    "triangles": 244,
+    "collection": "modern",
+    "slots": [
+      "leaf",
+      "metal.001",
+      "door-glass",
+      "frame",
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorwayFront.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "left"
+  },
+  {
+    "id": "modern.door-partition-right",
+    "target": "door",
+    "model": "modern.door-partition-right.glb",
+    "fit": [
+      1,
+      2.1,
+      0.1
+    ],
+    "triangles": 244,
+    "collection": "modern",
+    "slots": [
+      "leaf",
+      "metal.001",
+      "door-glass",
+      "frame",
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorwayFront.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "right"
+  },
+  {
+    "id": "modern.gate",
+    "target": "garage",
+    "model": "modern.gate.glb",
+    "fit": [
+      3,
+      2.5,
+      0.3
+    ],
+    "triangles": 196,
+    "collection": "modern",
+    "slots": [
+      "frame",
+      "metal",
+      "leaf",
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead"
+    ],
+    "source": "tools/assets/architecture_collections.py",
+    "license": "VILLAGE original / approved project asset"
+  },
+  {
+    "id": "modern.column",
+    "target": "column",
+    "model": "modern.column.glb",
+    "fit": [
+      0.24,
+      2.75,
+      0.24
+    ],
+    "triangles": 68,
+    "collection": "modern",
+    "slots": [
+      "trim",
+      "trim.001",
+      "sill"
+    ],
+    "source": "game/assets/unpacked/KayKit_Restaurant_Bits_1.0_FREE-75f75f0a1ae569f3/KayKit_Restaurant_Bits_1.0_FREE/Assets/gltf/pillar_A.gltf",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "modern.low-column",
+    "target": "column",
+    "model": "modern.low-column.glb",
+    "fit": [
+      0.24,
+      1.5,
+      0.24
+    ],
+    "triangles": 68,
+    "collection": "modern",
+    "slots": [
+      "trim",
+      "trim.001",
+      "sill"
+    ],
+    "source": "game/assets/unpacked/KayKit_Restaurant_Bits_1.0_FREE-75f75f0a1ae569f3/KayKit_Restaurant_Bits_1.0_FREE/Assets/gltf/pillar_A.gltf",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "industrial.window",
+    "target": "window",
+    "model": "industrial.window.glb",
+    "fit": [
+      1,
+      1.79,
+      0.3
+    ],
+    "triangles": 256,
+    "collection": "industrial",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "frame",
+      "glass"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "industrial.panorama",
+    "target": "panorama",
+    "model": "industrial.panorama.glb",
+    "fit": [
+      2,
+      2.2,
+      0.3
+    ],
+    "triangles": 344,
+    "collection": "industrial",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "frame",
+      "glass"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "industrial.door",
+    "target": "door",
+    "model": "industrial.door.glb",
+    "fit": [
+      1,
+      2.1,
+      0.3
+    ],
+    "triangles": 284,
+    "collection": "industrial",
+    "slots": [
+      "metal.001",
+      "leaf",
+      "door-glass",
+      "frame",
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorwayFront.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "left"
+  },
+  {
+    "id": "industrial.door-right",
+    "target": "door",
+    "model": "industrial.door-right.glb",
+    "fit": [
+      1,
+      2.1,
+      0.3
+    ],
+    "triangles": 284,
+    "collection": "industrial",
+    "slots": [
+      "metal.001",
+      "leaf",
+      "door-glass",
+      "frame",
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorwayFront.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "right"
+  },
+  {
+    "id": "industrial.window-partition",
+    "target": "window",
+    "model": "industrial.window-partition.glb",
+    "fit": [
+      1,
+      1.79,
+      0.1
+    ],
+    "triangles": 256,
+    "collection": "industrial",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "frame",
+      "glass"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "industrial.panorama-partition",
+    "target": "panorama",
+    "model": "industrial.panorama-partition.glb",
+    "fit": [
+      2,
+      2.2,
+      0.1
+    ],
+    "triangles": 344,
+    "collection": "industrial",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "sill",
+      "trim",
+      "bead",
+      "frame",
+      "glass"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/wallWindowSlide.glb",
+    "license": "CC0 1.0 derivative"
+  },
+  {
+    "id": "industrial.door-partition",
+    "target": "door",
+    "model": "industrial.door-partition.glb",
+    "fit": [
+      1,
+      2.1,
+      0.1
+    ],
+    "triangles": 284,
+    "collection": "industrial",
+    "slots": [
+      "metal.001",
+      "leaf",
+      "door-glass",
+      "frame",
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorwayFront.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "left"
+  },
+  {
+    "id": "industrial.door-partition-right",
+    "target": "door",
+    "model": "industrial.door-partition-right.glb",
+    "fit": [
+      1,
+      2.1,
+      0.1
+    ],
+    "triangles": 284,
+    "collection": "industrial",
+    "slots": [
+      "metal.001",
+      "leaf",
+      "door-glass",
+      "frame",
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead"
+    ],
+    "source": "game/assets/unpacked/kenney_furniture-kit-e67652d0932cee41/Models/GLTF format/doorwayFront.glb",
+    "license": "CC0 1.0 derivative",
+    "hinge": "right"
+  },
+  {
+    "id": "industrial.gate",
+    "target": "garage",
+    "model": "industrial.gate.glb",
+    "fit": [
+      3,
+      2.5,
+      0.3
+    ],
+    "triangles": 284,
+    "collection": "industrial",
+    "slots": [
+      "trim.001",
+      "bead.001",
+      "trim",
+      "bead",
+      "frame",
+      "metal",
+      "leaf"
+    ],
+    "source": "tools/assets/architecture_collections.py",
+    "license": "VILLAGE original / approved project asset"
+  },
+  {
+    "id": "industrial.column",
+    "target": "column",
+    "model": "industrial.column.glb",
+    "fit": [
+      0.24,
+      2.75,
+      0.24
+    ],
+    "triangles": 68,
+    "collection": "industrial",
+    "slots": [
+      "metal",
+      "metal.001",
+      "frame"
+    ],
+    "source": "tools/assets/architecture_collections.py",
+    "license": "VILLAGE original / approved project asset"
+  },
+  {
+    "id": "industrial.low-column",
+    "target": "column",
+    "model": "industrial.low-column.glb",
+    "fit": [
+      0.24,
+      1.5,
+      0.24
+    ],
+    "triangles": 68,
+    "collection": "industrial",
+    "slots": [
+      "metal",
+      "metal.001",
+      "frame"
+    ],
+    "source": "tools/assets/architecture_collections.py",
+    "license": "VILLAGE original / approved project asset"
+  }
+]

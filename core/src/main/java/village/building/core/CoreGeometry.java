@@ -34,6 +34,7 @@ public final class CoreGeometry {
         public boolean alongX() { return wall.edge().alongX(); }
         public V point(double u,double y,double depth) { return alongX()?new V(u,y,plane+depth):new V(plane+depth,y,u); }
         public Box leaf(boolean open) {
+            if(!opening.leaf()) return null;
             if(!open) return hall(.016,.022);
             if(opening.motion()==Motion.LIFT) return null;
             double width=end-start-.036, u=opening.motion()==Motion.HINGE_RIGHT?end-.03:start+.03;
@@ -47,7 +48,7 @@ public final class CoreGeometry {
     }
     public record Step(Box solid,V middle,boolean landing,Dir tangent) {}
     public record StairLayout(Stair stair,List<Step> steps,V bottom,V top,Box lowerPad,Box upperPad,
-                              Set<Grid> cutout,List<V> samples,List<Claim> clear) {}
+                              Set<Grid> supportCells,List<V> samples,List<Claim> clear) {}
     public record Plane(String id,double x0,double z0,double x1,double z1,double base,double thickness,
                         Dir axis,double rise,RoofForm form,boolean ramp,double runStart,double runEnd) {
         public double bottom(double x,double z) {
@@ -59,14 +60,53 @@ public final class CoreGeometry {
         boolean covers(double x,double z) { return x>=x0-EPS && x<=x1+EPS && z>=z0-EPS && z<=z1+EPS; }
     }
 
-    /** Constructive vertical closure between a roof section and its bearing wall. */
-    public record Closure(String wall,Plane roof,boolean alongX,double axis,double start,double end,double half) {
-        public double top(double along) {return alongX?roof.bottom(along,axis):roof.bottom(axis,along);}
+    /** Independently installed panel between a wall top and an adjacent roof profile. */
+    public record Closure(String id,String wall,Plane roof,boolean alongX,double axis,double start,double end,double half,double base) {
+        public double top(double along) {return top(along,0);}
+        public double top(double along,double depth) {
+            double height=alongX?roof.bottom(along,axis+depth):roof.bottom(axis+depth,along);
+            return Math.max(height,base);
+        }
+        public List<Double> stations() {
+            double ridge=(roof.runStart()+roof.runEnd())*.5;
+            return roof.form()==RoofForm.GABLE && alongX==(roof.axis().x!=0) && ridge>start && ridge<end
+                ?List.of(start,ridge,end):List.of(start,end);
+        }
+        public double maxTop(double from,double to,double low,double high) {
+            double max=base;
+            for(double d:new double[]{low,high}) {
+                max=Math.max(max,Math.max(top(from,d),top(to,d)));
+                for(double span:stations()) if(span>from && span<to) max=Math.max(max,top(span,d));
+            }
+            return max;
+        }
+        public Box bounds() {
+            double high=maxTop(start,end,-half,half);
+            V a=point(start,base,-half),b=point(end,high,half);
+            return new Box(a.x(),a.y(),a.z(),b.x(),b.y(),b.z());
+        }
+        public boolean contains(V q) {
+            double along=alongX?q.x():q.z(), depth=(alongX?q.z():q.x())-axis;
+            return along>=start-EPS && along<=end+EPS && Math.abs(depth)<=half+EPS
+                && q.y()>=base-EPS && q.y()<=top(along,depth)+EPS;
+        }
         public V point(double u,double y,double n) {return alongX?new V(u,y,axis+n):new V(axis+n,y,u);}
     }
 
+    public record WindowRun(Portal span,List<Portal> sections) {}
+
     public record World(List<Body> bodies,List<Plane> planes,List<Closure> closures,List<Portal> portals,List<Point> points,List<Claim> claims,
-                        Map<Integer,Map<Grid,Deck>> floors,Map<String,StairLayout> stairs,Ground ground) {}
+                        Map<Integer,Map<Grid,Deck>> floors,Map<String,StairLayout> stairs,Ground ground,List<WindowRun> windowRuns) {
+        public World(List<Body> bodies,List<Plane> planes,List<Closure> closures,List<Portal> portals,List<Point> points,List<Claim> claims,
+                     Map<Integer,Map<Grid,Deck>> floors,Map<String,StairLayout> stairs,Ground ground) {
+            this(bodies,planes,closures,portals,points,claims,floors,stairs,ground,List.of());
+        }
+
+        WindowRun windowRun(String opening) {
+            return windowRuns.stream().filter(run->run.sections().stream().anyMatch(p->p.opening().id().equals(opening)))
+                .findFirst().orElse(null);
+        }
+    }
 
     private final BuildingStandard s;
     private final Ground ground;
@@ -74,6 +114,10 @@ public final class CoreGeometry {
     public CoreGeometry(BuildingStandard standard, Ground ground) { this.s=standard;this.ground=ground; }
 
     public World derive(Blueprint plan) {
+        return derive(plan,false);
+    }
+
+    World derive(Blueprint plan,boolean joinWindows) {
         List<Body> bodies=new ArrayList<>();
         List<Plane> planes=new ArrayList<>();
         List<Closure> closures=new ArrayList<>();
@@ -81,12 +125,11 @@ public final class CoreGeometry {
         List<Claim> claims=new ArrayList<>();
         List<Portal> portals=new ArrayList<>();
         Map<String,StairLayout> stairs=new LinkedHashMap<>();
-        Map<Integer,Map<Grid,Deck>> floors=collectFloors(plan);
+        var layers=floorLayers(plan);
+        var floors=storeyFloors(layers);
         for(Stair staircase:plan.all(Stair.class)) {
             var layout=stair(plan,staircase);
             stairs.put(staircase.id(),layout);
-            var upper=floors.get(staircase.from()+1);
-            if(upper!=null) layout.cutout.forEach(upper::remove);
             for(Step step:layout.steps) {
                 bodies.add(new Body(staircase.id(),Function.STAIR,step.solid,true));
             }
@@ -95,10 +138,10 @@ public final class CoreGeometry {
             points.add(new Point(staircase.id(),layout.top));
             claims.addAll(layout.clear);
         }
-        for(var level:floors.entrySet()) {
-            double y=s.y(plan.elevationMm(),level.getKey());
+        for(var layer:layers.entrySet()) {
+            double y=s.y(plan.elevationMm(),layer.getKey().level())+mm(layer.getKey().offsetMm());
             Map<Deck,Set<Grid>> grouped=new LinkedHashMap<>();
-            level.getValue().forEach((grid,deck)->grouped.computeIfAbsent(deck,ignored->new HashSet<>()).add(grid));
+            layer.getValue().forEach((grid,deck)->grouped.computeIfAbsent(deck,ignored->new HashSet<>()).add(grid));
             grouped.forEach((deck,cells)->{
                 for(Area a:merge(cells)) bodies.add(new Body(deck.id(),Function.SLAB,box(a,y-mm(s.slabMm()),y),true));
             });
@@ -116,8 +159,15 @@ public final class CoreGeometry {
         Map<String,List<Opening>> openings=new HashMap<>();
         for(Opening opening:plan.all(Opening.class)) openings.computeIfAbsent(opening.wall(),ignored->new ArrayList<>()).add(opening);
         List<Wall> walls=plan.all(Wall.class);
+        var windowRuns=joinWindows?WindowRuns.find(s,plan,walls,openings):List.<WindowRun>of();
+        var joined=new HashMap<String,Portal>();
+        for(WindowRun run:windowRuns) {
+            Portal span=run.span();
+            if(span.opening().leaf()) bodies.add(new Body(span.opening().id(),Function.GLASS,span.hall(0,.008),false));
+            for(Portal portal:run.sections()) joined.put(portal.opening().id(),portal);
+        }
         for(Wall wall:walls) {
-            double y=s.y(plan.elevationMm(),wall.level());
+            double y=s.y(plan.elevationMm(),wall.level())+wall.base();
             double start=coordinate(wall,wall.edge().a()), end=coordinate(wall,wall.edge().b());
             double cursor=start;
             double half=s.halfWall(wall.exterior());
@@ -126,15 +176,21 @@ public final class CoreGeometry {
             points.add(new Point(wall.id(),point(wall,end,y,axis)));
             var hosted=openings.getOrDefault(wall.id(),List.of()).stream().sorted(Comparator.comparingInt(Opening::along)).toList();
             for(Opening opening:hosted) {
-                double a=start+s.m(opening.along()), b=a+s.m(opening.width());
+                double windowOffset=wall.edge().length()==PlayCatalog.half(s) && opening.kind()==Hole.DOOR
+                    ?(end-start-s.m(opening.width()))/2:s.m(opening.along());
+                double a=start+windowOffset, b=a+s.m(opening.width());
                 double sill=y+mm(opening.sillMm()), head=sill+mm(opening.heightMm());
-                wallBox(bodies,wall,axis,half,cursor,y,a,y+s.clear());
+                Portal section=joined.get(opening.id());
+                if(section!=null) {
+                    a=section.start();b=section.end();sill=section.bottom();head=section.top();
+                }
+                wallBox(bodies,wall,axis,half,cursor,y,a,y+wall.height(s));
                 wallBox(bodies,wall,axis,half,a,y,b,sill);
-                wallBox(bodies,wall,axis,half,a,head,b,y+s.clear());
+                wallBox(bodies,wall,axis,half,a,head,b,y+wall.height(s));
                 var portal=new Portal(opening,wall,a,b,axis,sill,head,half);
                 portals.add(portal);
                 if(opening.passage()) claims.add(new Claim(opening.id(),portal.hall(.02,half+.64),"approach"));
-                else {
+                else if(opening.leaf() && section==null) {
                     double m=mm(opening.mountMm());
                     Box gl=wall.edge().alongX()?new Box(a,sill,axis+m-.008,b,head,axis+m+.008)
                         :new Box(axis+m-.008,sill,a,axis+m+.008,head,b);
@@ -144,15 +200,16 @@ public final class CoreGeometry {
                 points.add(new Point(opening.id(),portal.point(b,head,0)));
                 cursor=b;
             }
-            wallBox(bodies,wall,axis,half,cursor,y,end,y+s.clear());
+            wallBox(bodies,wall,axis,half,cursor,y,end,y+wall.height(s));
         }
         connections(plan,walls,bodies,points);
         for(Column c:plan.all(Column.class)) {
             double x=s.m(c.at().x()), z=s.m(c.at().z()),y=s.y(plan.elevationMm(),c.level());
             double r=s.halfWall(true)*.8;
-            bodies.add(new Body(c.id(),Function.SUPPORT,new Box(x-r,y,z-r,x+r,y+s.clear(),z+r),false));
+            bodies.add(new Body(c.id(),Function.SUPPORT,new Box(x-r,y,z-r,x+r,y+c.height(s),z+r),false));
         }
         for(Rail rail:plan.all(Rail.class)) rails(bodies,rail,s.y(plan.elevationMm(),rail.level()));
+        Map<String,Plane> sections=new HashMap<>();
         for(Roof roof:plan.all(Roof.class)) {
             var area=roof.area();
             double e=mm(roof.overhangMm())+s.halfWall(true);
@@ -162,31 +219,31 @@ public final class CoreGeometry {
             boolean east=adjacent.stream().anyMatch(r->r.area().x()==area.east() && overlap(r.area().z(),r.area().south(),area.z(),area.south()));
             boolean north=adjacent.stream().anyMatch(r->r.area().south()==area.z() && overlap(r.area().x(),r.area().east(),area.x(),area.east()));
             boolean south=adjacent.stream().anyMatch(r->r.area().z()==area.south() && overlap(r.area().x(),r.area().east(),area.x(),area.east()));
-            double base=s.y(plan.elevationMm(),roof.level())+s.clear();
+            double base=s.y(plan.elevationMm(),roof.level())+s.clear()+mm(roof.liftMm());
             Plane section=new Plane(roof.id(),x-(west?0:e),z-(north?0:e),X+(east?0:e),Z+(south?0:e),base,
                 mm(roof.thicknessMm()),roof.uphill(),mm(roof.riseMm()),roof.form(),false,roof.uphill().x!=0?x:z,roof.uphill().x!=0?X:Z);
             planes.add(section);
+            sections.put(roof.id(),section);
             if(west) lip(planes,roof,adjacent,section,false,false,e);
             if(east) lip(planes,roof,adjacent,section,false,true,e);
             if(north) lip(planes,roof,adjacent,section,true,false,e);
             if(south) lip(planes,roof,adjacent,section,true,true,e);
-            if(roof.form()!=RoofForm.FLAT) for(Wall wall:walls) {
-                if(wall.level()!=roof.level()) continue;
-                boolean alongX=wall.edge().alongX();
-                double line=axis(wall);
-                if(alongX?line!=z && line!=Z:line!=x && line!=X) continue;
-                double start=Math.max(alongX?x:z,coordinate(wall,wall.edge().a()));
-                double end=Math.min(alongX?X:Z,coordinate(wall,wall.edge().b()));
-                if(end-start<=EPS) continue;
-                var panel=new Closure(wall.id(),section,alongX,line,start,end,s.halfWall(wall.exterior()));
-                if(Math.max(panel.top(start),Math.max(panel.top(end),panel.top((start+end)/2)))>base+EPS)
-                    closures.add(panel);
-            }
             points.add(new Point(roof.id(),new V((x+X)/2,base+mm(roof.riseMm()),(z+Z)/2)));
+        }
+        for(GablePanel part:plan.all(GablePanel.class)) {
+            Wall wall=plan.get(part.wall(),Wall.class);
+            Plane roof=sections.get(part.roof());
+            if(wall==null || roof==null) continue;
+            Edge edge=part.edge();
+            double base=s.y(plan.elevationMm(),wall.level())+wall.top(s);
+            var shape=new Closure(part.id(),wall.id(),roof,edge.alongX(),axis(wall),mm(RoofProfiles.start(edge)*s.tickMm()),
+                mm(RoofProfiles.end(edge)*s.tickMm()),s.halfWall(wall.exterior()),base);
+            closures.add(shape);
+            points.add(new Point(part.id(),shape.point((shape.start()+shape.end())*.5,base,0)));
         }
         for(Access access:plan.all(Access.class)) exterior(plan,access,bodies,planes,claims);
         return new World(List.copyOf(bodies),List.copyOf(planes),List.copyOf(closures),List.copyOf(portals),List.copyOf(points),
-            List.copyOf(claims),floors,Map.copyOf(stairs),ground);
+            List.copyOf(claims),floors,Map.copyOf(stairs),ground,windowRuns);
     }
 
     /** Complete the eave on the exposed pieces of a partially shared edge. */
@@ -235,20 +292,35 @@ public final class CoreGeometry {
         return top;
     }
 
-    Map<Integer,Map<Grid,Deck>> collectFloors(Blueprint plan) {
-        Map<Integer,Map<Grid,Deck>> floors=new LinkedHashMap<>();
+    private record FloorLayer(int level,int offsetMm) {}
+
+    private static Map<FloorLayer,Map<Grid,Deck>> floorLayers(Blueprint plan) {
+        Map<FloorLayer,Map<Grid,Deck>> layers=new LinkedHashMap<>();
+        Map<String,Set<Grid>> holes=new HashMap<>();
+        for(Void hole:plan.all(Void.class))
+            holes.computeIfAbsent(hole.deck(),ignored->new HashSet<>()).addAll(hole.area().cells());
+        // The latest piece supplies the visible surface and collider in a shared cell.
+        // Keep both pieces in the blueprint so removal exposes the one beneath.
         for(Deck deck:plan.all(Deck.class)) {
-            var at=floors.computeIfAbsent(deck.level(),ignored->new LinkedHashMap<>());
-            for(Grid cell:deck.area().cells()) at.put(cell,deck);
+            var at=layers.computeIfAbsent(new FloorLayer(deck.level(),deck.offsetMm()),ignored->new LinkedHashMap<>());
+            var cutout=holes.getOrDefault(deck.id(),Set.of());
+            for(Grid cell:deck.area().cells()) if(!cutout.contains(cell)) at.put(cell,deck);
         }
-        for(Void hole:plan.all(Void.class)) {
-            var deck=plan.get(hole.deck(),Deck.class);
-            if(deck!=null) hole.area().cells().forEach(floors.get(deck.level())::remove);
-        }
+        return layers;
+    }
+
+    private static Map<Integer,Map<Grid,Deck>> storeyFloors(Map<FloorLayer,Map<Grid,Deck>> layers) {
+        Map<Integer,Map<Grid,Deck>> floors=new LinkedHashMap<>();
+        layers.forEach((layer,cells)->{if(layer.offsetMm()==0) floors.put(layer.level(),cells);});
         return floors;
     }
 
+    Map<Integer,Map<Grid,Deck>> collectFloors(Blueprint plan) {
+        return storeyFloors(floorLayers(plan));
+    }
+
     public StairLayout stair(Blueprint b,Stair flight) {
+        if(flight.bay()!=StairBay.TECHNICAL) return ModuleStairs.layout(s,b,flight);
         double width=s.m(flight.widthTicks()), tread=mm(flight.treadMm());
         double y=s.y(b.elevationMm(),flight.from()), rise=s.storey()/flight.risers();
         List<Step> steps=new ArrayList<>();
@@ -298,7 +370,8 @@ public final class CoreGeometry {
     private void stairRails(List<Body> bodies,StairLayout layout) {
         for(Step step:layout.steps) {
             if(step.landing) {
-                landingRails(bodies,layout.stair,step.solid.y1());
+                if(layout.stair.bay()==StairBay.TECHNICAL) landingRails(bodies,layout.stair,step.solid.y1());
+                else ModuleStairs.landingRails(s,bodies,layout.stair,step);
                 continue;
             }
             Box b=step.solid;
@@ -352,9 +425,11 @@ public final class CoreGeometry {
 
     private void exterior(Blueprint plan,Access access,List<Body> bodies,List<Plane> planes,List<Claim> claims) {
         Deck deck=plan.get(access.deck(),Deck.class);
+        Wall wall=plan.get(access.deck(),Wall.class);
         double width=s.m(access.widthTicks()), length=s.m(access.lengthTicks());
         V toe=local(access.start(),access.up(),width/2,0,0);
-        double floor=s.y(plan.elevationMm(),deck.level()), low=ground.height(toe.x,toe.z);
+        double floor=deck!=null?s.y(plan.elevationMm(),deck.level())+mm(deck.offsetMm()):s.y(plan.elevationMm(),wall.level())+wall.top(s);
+        double low=ground.height(toe.x,toe.z);
         Box b=localBox(access.start(),access.up(),0,low,0,width,floor,length);
         if(access.ramp()) planes.add(new Plane(access.id(),b.x0,b.z0,b.x1,b.z1,low-.10,.10,access.up(),floor-low,RoofForm.SHED,true,access.up().x!=0?b.x0:b.z0,access.up().x!=0?b.x1:b.z1));
         else {
@@ -380,7 +455,9 @@ public final class CoreGeometry {
                 double x=s.m(connection.x()),z=s.m(connection.z()),y=s.y(p.elevationMm(),a.level());
                 double halfX=s.halfWall(vertical.exterior()),halfZ=s.halfWall(horizontal.exterior());
                 String source=horizontal.exterior()?horizontal.id():vertical.id();
-                bodies.add(new Body(source,Function.WALL,new Box(x-halfX,y,z-halfZ,x+halfX,y+s.clear(),z+halfZ),false));
+                double bottom=y+Math.max(a.base(),b.base()), top=y+Math.min(a.top(s),b.top(s));
+                if(top-bottom<=EPS) continue;
+                bodies.add(new Body(source,Function.WALL,new Box(x-halfX,bottom,z-halfZ,x+halfX,top,z+halfZ),false));
                 points.add(new Point(source,new V(x,y,z)));
             }
         }

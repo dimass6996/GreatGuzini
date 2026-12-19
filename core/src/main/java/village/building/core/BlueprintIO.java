@@ -19,7 +19,7 @@ import static village.building.core.Construction.*;
 import village.building.core.Construction.Void;
 
 public final class BlueprintIO {
-    public static final int SCHEMA=1;
+    public static final int SCHEMA=6;
 
     private BlueprintIO() {}
 
@@ -68,20 +68,22 @@ public final class BlueprintIO {
     private static List<?> encode(Element e) {
         return switch(e) {
             case Level q -> List.of("level",q.id(),q.number());
-            case Wall q -> List.of("wall",q.id(),q.level(),edge(q.edge()),q.exterior());
+            case Wall q -> List.of("wall",q.id(),q.level(),edge(q.edge()),q.exterior(),q.heightMm(),q.baseMm());
             case Opening q -> List.of("opening",q.id(),q.wall(),q.along(),q.width(),q.sillMm(),q.heightMm(),q.mountMm(),
-                q.kind().name(),q.motion().name(),q.inward());
+                q.kind().name(),q.motion().name(),q.inward(),q.leaf(),q.open());
             case Insert q -> List.of("insert",q.id(),q.opening(),q.asset());
-            case Deck q -> List.of("deck",q.id(),q.level(),area(q.area()),q.use().name());
+            case Deck q -> List.of("deck",q.id(),q.level(),area(q.area()),q.use().name(),q.offsetMm());
             case Void q -> List.of("void",q.id(),q.deck(),area(q.area()));
             case Foundation q -> List.of("foundation",q.id(),area(q.area()));
             case Stair q -> List.of("stair",q.id(),q.from(),grid(q.start()),q.dir().name(),q.widthTicks(),q.risers(),
-                q.treadMm(),q.layout().name(),q.firstRisers(),q.rails());
-            case Column q -> List.of("column",q.id(),q.level(),grid(q.at()),q.support());
+                q.treadMm(),q.layout().name(),q.firstRisers(),q.rails(),q.bay().name(),q.offsetMm());
+            case Column q -> List.of("column",q.id(),q.level(),grid(q.at()),q.support(),q.heightMm());
             case Rail q -> List.of("rail",q.id(),q.level(),edge(q.edge()),q.support());
             case Roof q -> List.of("roof",q.id(),q.level(),area(q.area()),q.form().name(),q.uphill().name(),
-                q.riseMm(),q.overhangMm(),q.thicknessMm());
+                q.riseMm(),q.overhangMm(),q.thicknessMm(),q.liftMm());
+            case GablePanel q -> List.of("gable-panel",q.id(),q.wall(),q.roof(),edge(q.edge()));
             case Access q -> List.of("access",q.id(),q.deck(),grid(q.start()),q.up().name(),q.widthTicks(),q.lengthTicks(),q.ramp());
+            case Piece q -> List.of("piece",q.id(),q.definition(),q.level(),grid(q.anchor()),q.direction().name(),q.owned(),q.mount(),q.variant());
             case Addition q -> List.of("addition",q.id(),q.type().name(),q.structure());
         };
     }
@@ -91,7 +93,8 @@ public final class BlueprintIO {
     }
 
     private static Blueprint decode(JsonValue d) {
-        if(d.getInt("schema")!=SCHEMA) throw new IllegalArgumentException("Unsupported construction format");
+        int schema=d.getInt("schema");
+        if(schema<1 || schema>SCHEMA) throw new IllegalArgumentException("Unsupported construction format");
         Map<String,Element> elements=new LinkedHashMap<>();
         for(JsonValue a:d.get("elements")) {
             Element part=decodeElement(a);
@@ -105,7 +108,8 @@ public final class BlueprintIO {
         List<Bands> graphics=new ArrayList<>();
         for(JsonValue a:d.get("graphics")) graphics.add(new Bands(a.getBoolean(0),a.getInt(1),a.getInt(2),a.getInt(3),
             a.getInt(4),a.getInt(5),a.getInt(6),a.getInt(7),a.getString(8)));
-        return new Blueprint(d.getString("id"),d.getLong("revision"),d.getInt("elevationMm"),elements,paint,graphics);
+        var blueprint=new Blueprint(d.getString("id"),d.getLong("revision"),d.getInt("elevationMm"),elements,paint,graphics);
+        return schema==1?ExplicitOpenings.fromLegacy(blueprint):blueprint;
     }
 
     private static Grid readGrid(JsonValue v) { return new Grid(v.getInt(0),v.getInt(1)); }
@@ -116,20 +120,23 @@ public final class BlueprintIO {
         String id=a.getString(1);
         return switch(a.getString(0)) {
             case "level" -> new Level(id,a.getInt(2));
-            case "wall" -> new Wall(id,a.getInt(2),readEdge(a.get(3)),a.getBoolean(4));
+            case "wall" -> new Wall(id,a.getInt(2),readEdge(a.get(3)),a.getBoolean(4),a.size>5?a.getInt(5):0,a.size>6?a.getInt(6):0);
             case "opening" -> new Opening(id,a.getString(2),a.getInt(3),a.getInt(4),a.getInt(5),a.getInt(6),a.getInt(7),
-                Hole.valueOf(a.getString(8)),Motion.valueOf(a.getString(9)),a.getInt(10));
+                Hole.valueOf(a.getString(8)),Motion.valueOf(a.getString(9)),a.getInt(10),a.size<=11 || a.getBoolean(11),a.size>12 && a.getBoolean(12));
             case "insert" -> new Insert(id,a.getString(2),a.getString(3));
-            case "deck" -> new Deck(id,a.getInt(2),readArea(a.get(3)),DeckUse.valueOf(a.getString(4)));
+            case "deck" -> new Deck(id,a.getInt(2),readArea(a.get(3)),DeckUse.valueOf(a.getString(4)),a.size>5?a.getInt(5):0);
             case "void" -> new Void(id,a.getString(2),readArea(a.get(3)));
             case "foundation" -> new Foundation(id,readArea(a.get(2)));
             case "stair" -> new Stair(id,a.getInt(2),readGrid(a.get(3)),Dir.valueOf(a.getString(4)),a.getInt(5),
-                a.getInt(6),a.getInt(7),Flight.valueOf(a.getString(8)),a.getInt(9),a.getBoolean(10));
-            case "column" -> new Column(id,a.getInt(2),readGrid(a.get(3)),a.getString(4));
+                a.getInt(6),a.getInt(7),Flight.valueOf(a.getString(8)),a.getInt(9),a.getBoolean(10),
+                a.size>11?StairBay.valueOf(a.getString(11)):StairBay.TECHNICAL,a.size>12?a.getInt(12):0);
+            case "column" -> new Column(id,a.getInt(2),readGrid(a.get(3)),a.getString(4),a.size>5?a.getInt(5):0);
             case "rail" -> new Rail(id,a.getInt(2),readEdge(a.get(3)),a.getString(4));
             case "roof" -> new Roof(id,a.getInt(2),readArea(a.get(3)),RoofForm.valueOf(a.getString(4)),Dir.valueOf(a.getString(5)),
-                a.getInt(6),a.getInt(7),a.getInt(8));
+                a.getInt(6),a.getInt(7),a.getInt(8),a.size>9?a.getInt(9):0);
+            case "gable-panel" -> new GablePanel(id,a.getString(2),a.getString(3),readEdge(a.get(4)));
             case "access" -> new Access(id,a.getString(2),readGrid(a.get(3)),Dir.valueOf(a.getString(4)),a.getInt(5),a.getInt(6),a.getBoolean(7));
+            case "piece" -> new Piece(id,a.getString(2),a.getInt(3),readGrid(a.get(4)),Dir.valueOf(a.getString(5)),List.of(a.get(6).asStringArray()),a.getString(7),a.size>8?a.getString(8):"");
             case "addition" -> new Addition(id,Annex.valueOf(a.getString(2)),List.of(a.get(3).asStringArray()));
             default -> throw new IllegalArgumentException("Unknown construction element "+a.getString(0));
         };

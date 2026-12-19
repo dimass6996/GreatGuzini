@@ -1,0 +1,436 @@
+{
+  "hearth-wall": {
+    "triangles": 7366,
+    "extentsBlender": [
+      [
+        -1.5,
+        -0.159,
+        0.0
+      ],
+      [
+        1.5,
+        0.182,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Mortar",
+      "Plaster",
+      "Brick",
+      "Wood"
+    ]
+  },
+  "hearth-narrow_wall": {
+    "triangles": 3756,
+    "extentsBlender": [
+      [
+        -0.75,
+        -0.159,
+        0.0
+      ],
+      [
+        0.75,
+        0.182,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Mortar",
+      "Plaster",
+      "Brick",
+      "Wood"
+    ]
+  },
+  "hearth-half_wall": {
+    "triangles": 3906,
+    "extentsBlender": [
+      [
+        -1.5,
+        -0.159,
+        0.0
+      ],
+      [
+        1.5,
+        0.182,
+        1.5
+      ]
+    ],
+    "materials": [
+      "Mortar",
+      "Plaster",
+      "Brick",
+      "Wood"
+    ]
+  },
+  "hearth-small_wall": {
+    "triangles": 2006,
+    "extentsBlender": [
+      [
+        -0.75,
+        -0.159,
+        0.0
+      ],
+      [
+        0.75,
+        0.182,
+        1.5
+      ]
+    ],
+    "materials": [
+      "Mortar",
+      "Plaster",
+      "Brick",
+      "Wood"
+    ]
+  },
+  "hearth-window_wall": {
+    "triangles": 7644,
+    "extentsBlender": [
+      [
+        -1.5,
+        -0.246,
+        0.0
+      ],
+      [
+        1.5,
+        0.182,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Mortar",
+      "Plaster",
+      "Brick",
+      "Wood",
+      "Stone"
+    ]
+  },
+  "hearth-panorama_wall": {
+    "triangles": 5780,
+    "extentsBlender": [
+      [
+        -1.5,
+        -0.246,
+        0.0
+      ],
+      [
+        1.5,
+        0.182,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Mortar",
+      "Plaster",
+      "Brick",
+      "Wood",
+      "Stone"
+    ]
+  },
+  "hearth-door_wall": {
+    "triangles": 7056,
+    "extentsBlender": [
+      [
+        -1.5,
+        -0.204,
+        0.0
+      ],
+      [
+        1.5,
+        0.182,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Mortar",
+      "Plaster",
+      "Brick",
+      "Wood",
+      "Stone"
+    ]
+  },
+  "hearth-narrow_door_wall": {
+    "triangles": 3446,
+    "extentsBlender": [
+      [
+        -0.75,
+        -0.204,
+        0.0
+      ],
+      [
+        0.75,
+        0.182,
+        2.75
+      ]
+    ],
+    "materials": [
+      "Mortar",
+      "Plaster",
+      "Brick",
+      "Wood",
+      "Stone"
+    ]
+  },
+  "hearth-window": {
+    "triangles": 408,
+    "extentsBlender": [
+      [
+        -0.497,
+        -0.084,
+        0.003
+      ],
+      [
+        0.497,
+        0.056,
+        1.787
+      ]
+    ],
+    "materials": [
+      "Wood",
+      "Glass"
+    ]
+  },
+  "hearth-panorama": {
+    "triangles": 546,
+    "extentsBlender": [
+      [
+        -0.997,
+        -0.084,
+        0.003
+      ],
+      [
+        0.997,
+        0.056,
+        2.197
+      ]
+    ],
+    "materials": [
+      "Wood",
+      "Glass"
+    ]
+  },
+  "hearth-door": {
+    "triangles": 1348,
+    "extentsBlender": [
+      [
+        0.0,
+        -0.097,
+        0.018
+      ],
+      [
+        0.968,
+        0.097,
+        2.082
+      ]
+    ],
+    "materials": [
+      "Wood",
+      "Metal"
+    ]
+  },
+  "hearth-corner": {
+    "triangles": 968,
+    "extentsBlender": [
+      [
+        -0.225,
+        -0.2288,
+        0.008
+      ],
+      [
+        0.2288,
+        0.2112,
+        2.739
+      ]
+    ],
+    "materials": [
+      "Stone"
+    ]
+  },
+  "hearth-plinth": {
+    "triangles": 1244,
+    "extentsBlender": [
+      [
+        -0.501,
+        -0.501,
+        -0.248
+      ],
+      [
+        0.501,
+        0.525,
+        0.005
+      ]
+    ],
+    "materials": [
+      "Wood",
+      "Stone"
+    ]
+  },
+  "hearth-footing": {
+    "triangles": 2124,
+    "extentsBlender": [
+      [
+        -0.501,
+        -0.501,
+        -1.0
+      ],
+      [
+        0.501,
+        0.501,
+        0.0
+      ]
+    ],
+    "materials": [
+      "Stone"
+    ]
+  },
+  "hearth-deck": {
+    "triangles": 716,
+    "extentsBlender": [
+      [
+        -0.5,
+        -0.5,
+        -0.244
+      ],
+      [
+        0.5,
+        0.525,
+        0.005
+      ]
+    ],
+    "materials": [
+      "Wood"
+    ]
+  },
+  "hearth-roof": {
+    "triangles": 328,
+    "extentsBlender": [
+      [
+        -0.5,
+        -0.5,
+        0.002
+      ],
+      [
+        0.5,
+        0.5,
+        0.203
+      ]
+    ],
+    "materials": [
+      "Roof",
+      "Wood"
+    ]
+  },
+  "hearth-ridge": {
+    "triangles": 128,
+    "extentsBlender": [
+      [
+        -0.498,
+        -0.195,
+        0.012
+      ],
+      [
+        0.498,
+        0.195,
+        0.131
+      ]
+    ],
+    "materials": [
+      "Roof"
+    ]
+  },
+  "hearth-gable-rake": {
+    "triangles": 596,
+    "extentsBlender": [
+      [
+        -0.5,
+        -0.179,
+        0.0
+      ],
+      [
+        0.5,
+        0.1505,
+        1.0
+      ]
+    ],
+    "materials": [
+      "Mortar",
+      "Plaster",
+      "Brick",
+      "Wood"
+    ]
+  },
+  "hearth-gable-fill": {
+    "triangles": 2786,
+    "extentsBlender": [
+      [
+        -0.5,
+        -0.159,
+        0.0
+      ],
+      [
+        0.5,
+        0.15,
+        1.0
+      ]
+    ],
+    "materials": [
+      "Mortar",
+      "Plaster",
+      "Brick"
+    ]
+  },
+  "hearth-fascia": {
+    "triangles": 264,
+    "extentsBlender": [
+      [
+        -0.5,
+        -0.07,
+        -0.177
+      ],
+      [
+        0.5,
+        0.054,
+        0.07
+      ]
+    ],
+    "materials": [
+      "Wood"
+    ]
+  },
+  "hearth-stringcourse": {
+    "triangles": 264,
+    "extentsBlender": [
+      [
+        -0.498,
+        -0.106,
+        0.018
+      ],
+      [
+        0.49767,
+        0.02,
+        0.246
+      ]
+    ],
+    "materials": [
+      "Stone"
+    ]
+  },
+  "hearth-truss": {
+    "triangles": 104,
+    "extentsBlender": [
+      [
+        -0.5,
+        -0.095,
+        0.006
+      ],
+      [
+        0.5,
+        0.095,
+        0.998
+      ]
+    ],
+    "materials": [
+      "Wood"
+    ]
+  }
+}

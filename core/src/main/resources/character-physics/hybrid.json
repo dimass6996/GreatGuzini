@@ -1,0 +1,16 @@
+{
+  "walkSpeed": 2.0,
+  "runSpeed": 4.75,
+  "jumpHeight": 0.7,
+  "acceleration": 17,
+  "braking": 21,
+  "airAcceleration": 5,
+  "stepHeight": 0.26,
+  "fallSpeed": 6.35,
+  "collisionSpeed": 4.65,
+  "pushSpeed": 2.35,
+  "head": 0.24,
+  "trunk": 0.48,
+  "arms": 0.76,
+  "legs": 0.32
+}

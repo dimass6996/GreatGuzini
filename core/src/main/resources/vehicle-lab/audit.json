@@ -1,0 +1,129 @@
+{
+  "originals": [
+    {
+      "file": "game/Car model/d34ac0cb-5a19-4ec2-82f6-01eef520e16e/base_basic_pbr.glb",
+      "sha256": "2aafa6b2a1ba604562895df80f6a5ff7030b4e55fa6b1fec2bf4216893259e4e",
+      "triangles": 500000,
+      "vertices": 363442,
+      "uv_min": [
+        0.0010000000474974513,
+        0.0010000000474974513
+      ],
+      "uv_max": [
+        0.9990000128746033,
+        0.9990000128746033
+      ],
+      "nodes": 1,
+      "materials": 1,
+      "images": [
+        [
+          "texture_normal",
+          2048,
+          2048
+        ],
+        [
+          "texture_diffuse",
+          2048,
+          2048
+        ],
+        [
+          "texture_metallic-texture_roughness",
+          2048,
+          2048
+        ]
+      ]
+    },
+    {
+      "file": "game/Car model/d34ac0cb-5a19-4ec2-82f6-01eef520e16e/base_basic_shaded.glb",
+      "sha256": "9c91b26296370353bed8493aec4bd0bb0ad9b4d1577778bad7be0b66df3d934c",
+      "triangles": 500000,
+      "vertices": 363442,
+      "uv_min": [
+        0.0010000000474974513,
+        0.0010000000474974513
+      ],
+      "uv_max": [
+        0.9990000128746033,
+        0.9990000128746033
+      ],
+      "nodes": 1,
+      "materials": 1,
+      "images": [
+        [
+          "shaded",
+          2048,
+          2048
+        ]
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "file": "vaz2106-lod0.glb",
+      "triangles": 30465,
+      "vertices": 24095,
+      "draw_parts": 147,
+      "materials": 20,
+      "bounds_min": [
+        -1.1645,
+        -0.0033,
+        -2.2443
+      ],
+      "bounds_max": [
+        1.1645,
+        2.0851,
+        2.277
+      ],
+      "dimensions": [
+        2.3289,
+        2.0883,
+        4.5213
+      ]
+    },
+    {
+      "file": "vaz2106-lod1.glb",
+      "triangles": 16618,
+      "vertices": 14212,
+      "draw_parts": 147,
+      "materials": 20,
+      "bounds_min": [
+        -1.1635,
+        -0.0033,
+        -2.2429
+      ],
+      "bounds_max": [
+        1.1636,
+        2.0848,
+        2.2776
+      ],
+      "dimensions": [
+        2.3271,
+        2.0881,
+        4.5206
+      ]
+    },
+    {
+      "file": "vaz2106-lod2.glb",
+      "triangles": 10063,
+      "vertices": 8599,
+      "draw_parts": 140,
+      "materials": 20,
+      "bounds_min": [
+        -1.1596,
+        -0.0033,
+        -2.2393
+      ],
+      "bounds_max": [
+        1.1593,
+        2.0841,
+        2.2749
+      ],
+      "dimensions": [
+        2.3189,
+        2.0874,
+        4.5141
+      ]
+    }
+  ],
+  "source_preview_triangles": 20500
+}

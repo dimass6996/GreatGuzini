@@ -139,7 +139,7 @@ public final class CoreSurfaces {
             double at=alongX?(far?p.z1():p.z0()):(far?p.x1():p.x0());
             var cuts=new TreeSet<>(alongX?xs:zs);
             for(Plane other:world.planes()) {
-                if(other==p || other.ramp()!=p.ramp() || Math.abs(other.base()-p.base())>EPS) continue;
+                if(other==p || other.ramp()!=p.ramp() || Math.abs(other.thickness()-p.thickness())>EPS) continue;
                 double across=alongX?(far?other.z0():other.z1()):(far?other.x0():other.x1());
                 if(Math.abs(across-at)>EPS) continue;
                 for(double u:new double[]{alongX?other.x0():other.z0(),alongX?other.x1():other.z1()})
@@ -150,7 +150,10 @@ public final class CoreSurfaces {
                 double a=edges.get(i),b=edges.get(i+1),mid=(a+b)/2;
                 double side=far?EPS*10:-EPS*10;
                 boolean joined=world.planes().stream().anyMatch(other->other!=p && other.ramp()==p.ramp()
-                    && Math.abs(other.base()-p.base())<EPS && (alongX?other.covers(mid,at+side):other.covers(at+side,mid)));
+                    && Math.abs(other.thickness()-p.thickness())<EPS
+                    && Math.abs((alongX?other.bottom(mid,at):other.bottom(at,mid))
+                        -(alongX?p.bottom(mid,at):p.bottom(at,mid)))<.001
+                    && (alongX?other.covers(mid,at+side):other.covers(at+side,mid)));
                 if(joined) continue;
                 V q=alongX?planePoint(p,a,at):planePoint(p,at,a),r=alongX?planePoint(p,b,at):planePoint(p,at,b);
                 V topQ=up(q,p.thickness()),topR=up(r,p.thickness());
@@ -160,24 +163,38 @@ public final class CoreSurfaces {
     }
 
     private static void closure(Closure p,Blueprint plan,World w,BuildingStandard s,Map<Tile,List<Face>> output) {
-        var cuts=new TreeSet<Double>(List.of(p.start(),p.end()));
-        double ridge=(p.roof().runStart()+p.roof().runEnd())/2;
-        if(p.roof().form()==RoofForm.GABLE && ridge>p.start() && ridge<p.end()) cuts.add(ridge);
-        var points=new ArrayList<>(cuts);
+        var stations=p.stations();
         var wall=plan.get(p.wall(),Wall.class);
-        for(int i=1;i<points.size();i++) for(int side:new int[]{-1,1}) {
-            double a=points.get(i-1),b=points.get(i);
-            double off=p.half()*side,y=p.roof().base(),ya=p.top(a),yb=p.top(b);
-            if(Math.max(ya,yb)<=y+EPS) continue;
-            V start=p.point(a,y,off),end=p.point(b,y,off),top=p.point(b,yb,off),upper=p.point(a,ya,off);
-            V q=p.point((a+b)/2,y,off);
-            var cell=new Grid(s.cell(q.x()),s.cell(q.z()));
-            Slot slot=wall.exterior() && isOutside(w,wall.level(),cell)?Slot.EXTERIOR:Slot.INTERIOR;
-            List<V> vertices=new ArrayList<>(List.of(start,end));
-            if(yb>y+EPS) vertices.add(top);
-            if(ya>y+EPS) vertices.add(upper);
-            face(output,p.wall(),slot,p.alongX()==(side>0)?vertices:vertices.reversed());
+        double y=p.base();
+        for(int i=1;i<stations.size();i++) {
+            double a=stations.get(i-1),b=stations.get(i);
+            for(int side:new int[]{-1,1}) {
+                double d=p.half()*side,ya=p.top(a,d),yb=p.top(b,d);
+                if(Math.max(ya,yb)<=y+EPS) continue;
+                V q=p.point((a+b)/2,y,d);
+                var cell=new Grid(s.cell(q.x()),s.cell(q.z()));
+                Slot slot=wall.exterior() && isOutside(w,wall.level(),cell)?Slot.EXTERIOR:Slot.INTERIOR;
+                List<V> face=new ArrayList<>(List.of(p.point(a,y,d),p.point(b,y,d)));
+                if(yb>y+EPS) face.add(p.point(b,yb,d));
+                if(ya>y+EPS) face.add(p.point(a,ya,d));
+                face(output,p.id(),slot,p.alongX()==(side>0)?face:face.reversed());
+            }
         }
+        for(boolean end:new boolean[]{false,true}) {
+            double at=end?p.end():p.start(),left=p.top(at,-p.half()),right=p.top(at,p.half());
+            if(Math.max(left,right)<=y+EPS || neighboringPanel(w,p,end)) continue;
+            List<V> face=new ArrayList<>(List.of(p.point(at,y,-p.half()),p.point(at,y,p.half())));
+            if(right>y+EPS) face.add(p.point(at,right,p.half()));
+            if(left>y+EPS) face.add(p.point(at,left,-p.half()));
+            face(output,p.id(),Slot.END,p.alongX()==end?face.reversed():face);
+        }
+    }
+
+    private static boolean neighboringPanel(World w,Closure p,boolean end) {
+        double join=end?p.end():p.start();
+        return w.closures().stream().anyMatch(q->q!=p && p.alongX()==q.alongX() && Math.abs(p.axis()-q.axis())<=EPS
+            && Math.abs(p.half()-q.half())<=EPS && Math.abs(p.base()-q.base())<=EPS
+            && Math.abs(join-(end?q.start():q.end()))<=EPS && Math.abs(p.top(join)-q.top(join))<.001);
     }
 
     private static V planePoint(Plane p,double x,double z) { return new V(x,p.bottom(x,z),z); }

@@ -56,6 +56,7 @@ final class CoreLabRenderer implements AutoCloseable {
         varying float v_facade;
         uniform int u_layers;
         uniform float u_clip;
+        uniform float u_alpha;
         uniform float u_elevation;
         uniform vec4 u_facade[8];
         uniform vec4 u_pattern[8];
@@ -81,7 +82,7 @@ final class CoreLabRenderer implements AutoCloseable {
             vec3 n=normalize(v_normal);
             float light=max(0.0,dot(n,normalize(vec3(-0.45,0.82,-0.52))));
             float skylight=max(0.0,n.y);
-            gl_FragColor=vec4(color*(0.66+0.29*light+0.08*skylight),1.0);
+            gl_FragColor=vec4(color*(0.66+0.29*light+0.08*skylight),u_alpha);
         }
         """;
     private record Entry(List<Face> faces,List<Paint> finishes,Mesh mesh,BoundingBox bounds,int triangles) {}
@@ -92,7 +93,8 @@ final class CoreLabRenderer implements AutoCloseable {
     private final Map<Tile,Entry> cache=new HashMap<>();
     private final List<Scene> inserts=new ArrayList<>();
     private SceneAsset asset;
-    private Mesh site;
+    private Mesh site,preview;
+    private final boolean outdoor;
     private CoreGeometry.Ground ground;
     private int triangles,visible,uploads;
     private long vertexBytes;
@@ -100,8 +102,11 @@ final class CoreLabRenderer implements AutoCloseable {
     private int layers;
     private float elevation;
 
-    CoreLabRenderer(BuildingStandard standard,Camera camera) {
+    CoreLabRenderer(BuildingStandard standard,Camera camera) { this(standard,camera,false); }
+
+    CoreLabRenderer(BuildingStandard standard,Camera camera,boolean outdoor) {
         this.standard=standard;
+        this.outdoor=outdoor;
         shader=new ShaderProgram(VERTEX,FRAGMENT);
         if(!shader.isCompiled()) throw new IllegalStateException(shader.getLog());
         nativeRenderer.setCamera(camera);
@@ -111,13 +116,16 @@ final class CoreLabRenderer implements AutoCloseable {
 
     private final float[] widths=new float[32];
 
-    void rebuild(Blueprint p,World world) {
+    void rebuild(Blueprint p,World world) { rebuild(p, world, true); }
+
+    void rebuild(Blueprint p,World world,boolean technical) {
         uploads=0;
         if(ground!=world.ground()) {
             ground=world.ground();
             if(site!=null) site.dispose();
             site=createSite();
         }
+        if(!technical) return;
         Map<Tile,List<Face>> zones=build(standard,p,world);
         cache.entrySet().removeIf(item->{
             if(zones.containsKey(item.getKey())) return false;
@@ -213,7 +221,11 @@ final class CoreLabRenderer implements AutoCloseable {
         };
     }
 
-    void draw(Camera camera,float clip) {
+    void draw(Camera camera,float clip) { draw(camera, clip, true); }
+
+    void draw(Camera camera,float clip,boolean technical) { draw(camera,clip,technical,true); }
+
+    void draw(Camera camera,float clip,boolean technical,boolean drawSite) {
         triangles=0;visible=0;
         Gdx.gl.glEnable(GL20.GL_DEPTH_TEST);
         Gdx.gl.glEnable(GL20.GL_CULL_FACE);
@@ -223,6 +235,7 @@ final class CoreLabRenderer implements AutoCloseable {
         shader.setUniformMatrix("u_camera",camera.combined);
         shader.setUniformi("u_layers",layers);
         shader.setUniformf("u_clip",clip);
+        shader.setUniformf("u_alpha",1);
         shader.setUniformf("u_elevation",elevation);
         if(layers>0) {
             shader.setUniform4fv("u_facade[0]",planes,0,32);
@@ -230,16 +243,66 @@ final class CoreLabRenderer implements AutoCloseable {
             shader.setUniform4fv("u_width[0]",widths,0,32);
             shader.setUniform3fv("u_color[0]",colors,0,24);
         }
-        site.render(shader,GL20.GL_TRIANGLES);
+        if(drawSite) site.render(shader,GL20.GL_TRIANGLES);
+        if(!technical) {
+            Gdx.gl.glDisable(GL20.GL_CULL_FACE);
+            return;
+        }
         for(Entry entry:cache.values()) {
             if(entry.bounds.min.y>clip || !camera.frustum.boundsInFrustum(entry.bounds)) continue;
             entry.mesh.render(shader,GL20.GL_TRIANGLES);
             triangles+=entry.triangles;visible++;
         }
         if(!inserts.isEmpty()) {
+            nativeRenderer.setCamera(camera);
             nativeRenderer.update(0);
             nativeRenderer.renderColors();
         }
+        Gdx.gl.glDisable(GL20.GL_CULL_FACE);
+    }
+
+    void markPreview(PlayConstruction.Preview pending,Blueprint plan,World world) {
+        if(preview!=null) {preview.dispose();preview=null;}
+        if(pending==null || pending.snap()==null) return;
+        Color tint=pending.allowed()?Color.valueOf("55e4b7"):Color.valueOf("ff645a");
+        var data=new FloatArray();
+        var bodies=new ArrayList<>(pending.bodies());
+        Portal fit=pending.fixture();
+        if(fit!=null) {
+            bodies.add(new Body("ghost-fixture",Function.GLASS,fit.hall(.014,.028),false));
+        }
+        var geometry=new World(bodies,pending.planes(),pending.panels(),List.of(),List.of(),List.of(),world.floors(),Map.of(),world.ground());
+        var choice=pending.proposal()==null?plan:pending.proposal().candidate();
+        for(var tile:build(standard,choice,geometry).values()) for(Face f:tile) {
+            List<V> v=f.vertices();
+            for(int j=1;j<v.size()-1;j++) {
+                add(data,v.getFirst(),f.normal(),tint,false);
+                add(data,v.get(j),f.normal(),tint,false);
+                add(data,v.get(j+1),f.normal(),tint,false);
+            }
+        }
+        if(data.size>0) preview=mesh(data);
+    }
+
+    void drawPreview(Camera camera) {
+        if(preview==null) return;
+        Gdx.gl.glEnable(GL20.GL_DEPTH_TEST);
+        Gdx.gl.glEnable(GL20.GL_CULL_FACE);
+        Gdx.gl.glEnable(GL20.GL_BLEND);
+        Gdx.gl.glBlendFunc(GL20.GL_SRC_ALPHA,GL20.GL_ONE_MINUS_SRC_ALPHA);
+        Gdx.gl.glDepthFunc(GL20.GL_LEQUAL);
+        Gdx.gl.glEnable(GL20.GL_POLYGON_OFFSET_FILL);
+        Gdx.gl.glPolygonOffset(-1,-1);
+        Gdx.gl.glDepthMask(false);
+        shader.bind();
+        shader.setUniformMatrix("u_camera",camera.combined);
+        shader.setUniformf("u_clip",10000);
+        shader.setUniformi("u_layers",0);
+        shader.setUniformf("u_alpha",.57f);
+        preview.render(shader,GL20.GL_TRIANGLES);
+        Gdx.gl.glDepthMask(true);
+        Gdx.gl.glDepthFunc(GL20.GL_LESS);
+        Gdx.gl.glDisable(GL20.GL_POLYGON_OFFSET_FILL);
         Gdx.gl.glDisable(GL20.GL_CULL_FACE);
     }
 
@@ -251,7 +314,9 @@ final class CoreLabRenderer implements AutoCloseable {
     private Mesh createSite() {
         FloatArray data=new FloatArray();
         for(int z=-24;z<33;z++) for(int x=-26;x<34;x++) {
-            var c=((x+z)&1)==0?Color.valueOf("c4cbd0"):Color.valueOf("bdc6cc");
+            boolean even=((x+z)&1)==0;
+            var c=outdoor?(even?Color.valueOf("96ab82"):Color.valueOf("93a880"))
+                :(even?Color.valueOf("c4cbd0"):Color.valueOf("bdc6cc"));
             V a=new V(x,ground.height(x,z),z),b=new V(x,ground.height(x,z+1),z+1);
             V q=new V(x+1,ground.height(x+1,z+1),z+1),r=new V(x+1,ground.height(x+1,z),z);
             V n=new V(a.y()-r.y(),1,a.y()-b.y());
@@ -275,6 +340,7 @@ final class CoreLabRenderer implements AutoCloseable {
     @Override public void close() {
         cache.values().forEach(e->e.mesh.dispose());
         if(site!=null) site.dispose();
+        if(preview!=null) preview.dispose();
         shader.dispose();
         nativeRenderer.dispose();
         if(asset!=null) asset.dispose();

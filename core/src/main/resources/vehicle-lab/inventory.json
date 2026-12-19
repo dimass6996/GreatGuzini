@@ -1,0 +1,91 @@
+{
+  "source": "game/Car model/d34ac0cb-5a19-4ec2-82f6-01eef520e16e/base_basic_pbr.glb",
+  "sha256": "2aafa6b2a1ba604562895df80f6a5ff7030b4e55fa6b1fec2bf4216893259e4e",
+  "editable": "game/Car model/Prepared/Vaz2106.blend",
+  "levels": [
+    {
+      "file": "vaz2106-lod0.glb",
+      "triangles": 30465
+    },
+    {
+      "file": "vaz2106-lod1.glb",
+      "triangles": 16618
+    },
+    {
+      "file": "vaz2106-lod2.glb",
+      "triangles": 10063
+    }
+  ],
+  "pivots": {
+    "Hood": [
+      0,
+      1.072,
+      2.058
+    ],
+    "Trunk": [
+      0,
+      1.188,
+      -1.385
+    ],
+    "DoorFL": [
+      0.912,
+      0.78,
+      0.89
+    ],
+    "DoorFR": [
+      -0.912,
+      0.78,
+      0.89
+    ],
+    "DoorRL": [
+      0.912,
+      0.78,
+      -0.095
+    ],
+    "DoorRR": [
+      -0.912,
+      0.78,
+      -0.095
+    ],
+    "WheelFL": [
+      0.907,
+      0.389,
+      1.58
+    ],
+    "WheelFR": [
+      -0.907,
+      0.389,
+      1.58
+    ],
+    "WheelRL": [
+      0.907,
+      0.389,
+      -1.16
+    ],
+    "WheelRR": [
+      -0.907,
+      0.389,
+      -1.16
+    ],
+    "SeatDriver": [
+      0.452,
+      0.647,
+      0.17
+    ],
+    "SeatPassenger": [
+      -0.452,
+      0.647,
+      0.17
+    ],
+    "Steering": [
+      0.445,
+      1.073,
+      0.619
+    ],
+    "PedalRack": [
+      0.445,
+      0.455,
+      0.947
+    ]
+  }
+}

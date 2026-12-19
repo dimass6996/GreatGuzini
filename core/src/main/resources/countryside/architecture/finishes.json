@@ -1,0 +1,15 @@
+[
+  {"id":"classic.terracotta","label":"Terracotta brick","timber":"B66B53","frame":"857464","trim":"BAAA91","deck":"B39472","ceiling":"D7C8B2","end":"998778","mortar":"877569","foundation":"A7A092"},
+  {"id":"classic.limestone","label":"Light sand brick","timber":"D5B591","frame":"A08971","trim":"E0CBB0","deck":"B2A38E","ceiling":"E4D9C6","end":"B5A692","mortar":"9A8775","foundation":"C4BAA9"},
+  {"id":"classic.umber","label":"Dark umber brick","timber":"806053","frame":"73574D","trim":"BFB297","deck":"957761","ceiling":"D7C3A6","end":"988574","mortar":"6D6357","foundation":"8F897E"},
+  {"id":"modern.ivory","label":"Ivory render","timber":"ECE9DC","frame":"8F9290","trim":"D6DAD7","deck":"C6C1AE","ceiling":"E9E7DE","end":"BBBEB8","mortar":"AEB4B1","foundation":"B9BAB1"},
+  {"id":"modern.graphite","label":"Graphite panels","timber":"414B53","frame":"59676E","trim":"4E5B61","deck":"957860","ceiling":"D8D9D0","end":"8E999C","mortar":"3A4349","foundation":"A8ADAA"},
+  {"id":"industrial.teal","label":"Juniper enamel","timber":"5D8077","frame":"838F8D","trim":"AAB4AA","deck":"9A9D91","ceiling":"B7BBB0","end":"7F8989","mortar":"4A5F5B","foundation":"A0A299"},
+  {"id":"industrial.zinc","label":"Satin zinc","timber":"AAB9BB","frame":"586566","trim":"85999F","deck":"A3A69F","ceiling":"C7D0CC","end":"727F83","mortar":"77868B","foundation":"989D98"},
+  {"id":"brick-collection.terracotta","label":"Hearth Terracotta","timber":"99553E","frame":"9F6137","trim":"DEC095","deck":"A36A42","ceiling":"D7C8B2","end":"9D775A","mortar":"82634B"},
+  {"id":"high-tech.graphite","label":"Graphite","timber":"485154","frame":"353E43","trim":"404D52","deck":"AC8056","ceiling":"E4DAC9","end":"444948"},
+  {"id":"high-tech.warm-timber","label":"Warm Timber","timber":"DEB17C","frame":"353E43","trim":"404D52","deck":"AC8056","ceiling":"E4DAC9","end":"444948"},
+  {"id":"high-tech.architectural-stone","label":"Architectural Stone","timber":"85877F","frame":"353E43","trim":"404D52","deck":"85877F","ceiling":"E4DAC9","end":"444948"},
+  {"id":"high-tech.ivory-concrete","label":"Ivory Concrete","timber":"ECE2CE","frame":"404D52","trim":"ECE2CE","deck":"ECE2CE","ceiling":"E4DAC9","end":"444948"},
+  {"id":"high-tech.architectural-glass","label":"Architectural Glass","timber":"485154","frame":"353E43","trim":"404D52","deck":"AC8056","ceiling":"E4DAC9","end":"444948"}
+]

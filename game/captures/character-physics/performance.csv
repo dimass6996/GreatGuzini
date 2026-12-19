@@ -1,0 +1,5 @@
+characters,renderer,width,height,samples,fps,frame_mean_ms,frame_p95_ms,physics_mean_ms,draws_min,draws_max,mean_active_bodies
+1,Mesa Intel(R) Graphics (RPL-P),1280,720,80,58.13,17.201,17.534,0.7577,158,158,15.0
+4,Mesa Intel(R) Graphics (RPL-P),1280,720,80,56.34,17.748,19.184,1.9530,282,282,60.0
+8,Mesa Intel(R) Graphics (RPL-P),1280,720,80,56.79,17.609,19.204,4.0361,446,446,120.0
+12,Mesa Intel(R) Graphics (RPL-P),1280,720,80,55.80,17.920,20.697,4.9179,614,614,180.8
